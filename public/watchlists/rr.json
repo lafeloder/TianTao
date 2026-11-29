@@ -46720,6 +46720,82 @@
       "eligibility": null,
       "eligibility_status": "approved_combined_author_watchlist",
       "journal_name": "Management Science"
+    },
+    {
+      "id": "carlin-20261129-ssrn4056506",
+      "canonical_paper_id": "carlin-20261129-ssrn4056506",
+      "title": "All in a Day’s Work: What Do We Learn from Analysts’ Bloomberg Usage?",
+      "title_aliases": [
+        "Hard versus Soft Information Acquisition: Evidence from Analysts’ Bloomberg Usage",
+        "Security Analysis and the Collection of Hard and Soft Information",
+        "Analyzing the Analysts: Evidence from their Bloomberg Usage"
+      ],
+      "authors": [
+        "Azi Ben-Rephael",
+        "Bruce Carlin",
+        "Zhi Da",
+        "Ryan Israelsen"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": true,
+      "journal": "RFS",
+      "journal_name": "The Review of Financial Studies",
+      "status": "Reject & Resubmit",
+      "evidence_url": "https://carlin.rice.edu/working-papers/",
+      "paper_url": "https://academicweb.nd.edu/~zda/analyst_AWL.pdf",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4056506",
+      "source_author": "Bruce Carlin",
+      "first_seen": "2026-11-29",
+      "last_verified": "2026-11-29",
+      "last_attempted": "2026-11-29",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Last explicit public author disclosure is Reject & Resubmit at The Review of Financial Studies. Confirmed in the author working-paper record and author CV dated 30 April 2024. Current coauthor pages and the July 2026 paper show a working paper; no superseding acceptance or journal publication was found in the checked primary sources. This is an author-disclosed decision, not independent confirmation of present editorial handling.",
+      "evidence_excerpt": "Hard versus Soft Information Acquisition: Evidence from Analysts’ Bloomberg Usage … Reject and resubmit at the Review of Financial Studies.",
+      "source_original_attempted_at": "2026-11-29T14:37:47.333072+00:00",
+      "source_content_updated_date_known": false,
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "paper_version_date": "2026-07",
+      "applicable_views": [
+        "finance"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:4056506",
+        "ssrn:4660261",
+        "nber:w31936",
+        "doi:10.2139/ssrn.4056506",
+        "doi:10.2139/ssrn.4660261",
+        "doi:10.3386/w31936"
+      ],
+      "source_urls": [
+        "https://carlin.rice.edu/working-papers/",
+        "https://rice.box.com/s/ls2neci6u3x3ss7hnlhfuwgasfd90cvm",
+        "https://academicweb.nd.edu/~zda/analyst_AWL.pdf",
+        "https://sites.google.com/site/abenreph/home/research",
+        "https://sites.google.com/site/ryandisraelsen/research"
+      ],
+      "decision_history": [
+        {
+          "journal": "RFS",
+          "status": "Reject & Resubmit",
+          "source_url": "https://rice.box.com/s/ls2neci6u3x3ss7hnlhfuwgasfd90cvm",
+          "source_document_date": "2024-04-30",
+          "decision_date": null,
+          "title_at_disclosure": "Hard versus Soft Information Acquisition: Evidence from Analysts’ Bloomberg Usage",
+          "checked_on": "2026-11-29"
+        }
+      ],
+      "identity_resolution": {
+        "same_paper_basis": "Carlin decision-page PDF attachment resolves to the author-owned Rice CDN December 2023 paper titled Security Analysis and the Collection of Hard and Soft Information, with the same four-author byline. The July 2026 current PDF explicitly names that prior title. The current coauthor research page links SSRN 4056506.",
+        "current_title_not_overwritten_by_Crossref_older_title": true,
+        "SSRN_and_NBER_working_paper_DOIs_not_treated_as_formal_journal_publications": true
+      }
     }
   ],
   "cross_discipline_refresh": {
@@ -46752,8 +46828,8 @@
   },
   "counts": {
     "strict_rr": 809,
-    "reject_and_resubmit": 90,
-    "displayed_total": 899,
+    "reject_and_resubmit": 91,
+    "displayed_total": 900,
     "strict_by_journal": {
       "JF": 119,
       "JFE": 100,
@@ -46765,13 +46841,13 @@
     "reject_by_journal": {
       "JF": 23,
       "JFE": 8,
-      "RFS": 3,
+      "RFS": 4,
       "RF": 3,
       "JFQA": 10,
       "MS": 43
     }
   },
-  "updated_on": "2026-11-27",
+  "updated_on": "2026-11-29",
   "management_science_shared_refresh": {
     "updated_on": "2026-11-23",
     "new_papers": 63,
@@ -46780,25 +46856,16 @@
     "canonical_ids_shared": true
   },
   "weekly_refresh": {
-    "reviewed_on": "2026-11-27",
-    "mode": "individually_reviewed_workbook_source_increments",
+    "reviewed_on": "2026-11-29",
+    "mode": "individual_author_source_correction",
     "new_ids": [
-      "excel-20261127-c2d6490d3280eedc",
-      "excel-20261127-7ea29419995d6846",
-      "excel-20261127-264a5f06dd0b195e",
-      "excel-20261127-03a77b2b19fdbcd8",
-      "excel-20261127-8919c8510cb94bd8",
-      "excel-20261127-dc778df8ea937058",
-      "excel-20261127-f844c131c6f56c1a",
-      "excel-20261127-185ff11acef15647",
-      "excel-20261127-32957329f655447b",
-      "am-websites-20261127-c0a5ab8175ad7a99",
-      "am-websites-20261127-53733772e3946a20"
+      "carlin-20261129-ssrn4056506"
     ],
-    "new_strict_rr": 8,
-    "new_reject_and_resubmit": 3,
+    "new_strict_rr": 0,
+    "new_reject_and_resubmit": 1,
     "complete_author_roster_scan": false,
     "source_visit_dates_preserved": true,
-    "unresolved_candidates_excluded": true
+    "decision_basis": "last_explicit_public_author_disclosure",
+    "present_editorial_handling_not_independently_confirmed": true
   }
 }

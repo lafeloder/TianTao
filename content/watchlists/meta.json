@@ -152,7 +152,7 @@
     "percent": 94.77,
     "basis": "Normalized author name groups with publications in JF, JFE, RFS, JFQA or RF; homepage eligibility must match a publication in those journals."
   },
-  "rr_last_run": "2026-11-27",
+  "rr_last_run": "2026-11-29",
   "conference_author_homepage_coverage": {
     "checked_on": "2026-10-14",
     "scope_years": [
@@ -237,7 +237,7 @@
   "reject_resubmit_counts_by_journal": {
     "JF": 23,
     "JFE": 8,
-    "RFS": 3,
+    "RFS": 4,
     "RF": 3,
     "JFQA": 10,
     "MS": 43
@@ -247,28 +247,18 @@
   "additional_preferred_profile_pages_fetched_this_run": 2,
   "rr_last_complete_source_scan": "2026-11-16",
   "rr_incremental_publication": {
-    "date": "2026-11-27",
-    "base_main_commit": "ac598452b188b46d16bbec140d9c90c81ea19f67",
-    "new_strict_rr": 8,
-    "new_reject_and_resubmit": 3,
+    "date": "2026-11-29",
+    "base_main_commit": "3f84e716324813785c827a9dd4198a64072c4687",
+    "new_strict_rr": 0,
+    "new_reject_and_resubmit": 1,
     "strict_rr": 809,
-    "reject_and_resubmit": 90,
-    "displayed_revision_papers": 899,
+    "reject_and_resubmit": 91,
+    "displayed_revision_papers": 900,
     "new_paper_ids": [
-      "excel-20261127-c2d6490d3280eedc",
-      "excel-20261127-7ea29419995d6846",
-      "excel-20261127-264a5f06dd0b195e",
-      "excel-20261127-03a77b2b19fdbcd8",
-      "excel-20261127-8919c8510cb94bd8",
-      "excel-20261127-dc778df8ea937058",
-      "excel-20261127-f844c131c6f56c1a",
-      "excel-20261127-185ff11acef15647",
-      "excel-20261127-32957329f655447b",
-      "am-websites-20261127-c0a5ab8175ad7a99",
-      "am-websites-20261127-53733772e3946a20"
+      "carlin-20261129-ssrn4056506"
     ],
     "author_roster_rebuilt": false,
-    "scope": "Reviewed source-address increments; includes shared Management Science; not a complete weekly author scan."
+    "scope": "Bruce Carlin individual source correction and last explicit public RFS Reject & Resubmit disclosure; not a complete source rescan."
   },
   "personal_first_url_refresh": {
     "date": "2026-11-21",
@@ -590,6 +580,30 @@
         "cross-20261122-209e8f2c68bfe9a6"
       ],
       "verification_basis": "Per-paper public author-source evidence; detailed review artifacts retained locally."
+    },
+    {
+      "date": "2026-11-27",
+      "base_main_commit": "ac598452b188b46d16bbec140d9c90c81ea19f67",
+      "new_strict_rr": 8,
+      "new_reject_and_resubmit": 3,
+      "strict_rr": 809,
+      "reject_and_resubmit": 90,
+      "displayed_revision_papers": 899,
+      "new_paper_ids": [
+        "excel-20261127-c2d6490d3280eedc",
+        "excel-20261127-7ea29419995d6846",
+        "excel-20261127-264a5f06dd0b195e",
+        "excel-20261127-03a77b2b19fdbcd8",
+        "excel-20261127-8919c8510cb94bd8",
+        "excel-20261127-dc778df8ea937058",
+        "excel-20261127-f844c131c6f56c1a",
+        "excel-20261127-185ff11acef15647",
+        "excel-20261127-32957329f655447b",
+        "am-websites-20261127-c0a5ab8175ad7a99",
+        "am-websites-20261127-53733772e3946a20"
+      ],
+      "author_roster_rebuilt": false,
+      "scope": "Reviewed source-address increments; includes shared Management Science; not a complete weekly author scan."
     }
   ],
   "cross_discipline_refresh": {
