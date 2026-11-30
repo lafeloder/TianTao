@@ -148,12 +148,12 @@
     "candidate_count": 73
   },
   "rr_counts_by_journal": {
-    "JF": 119,
-    "JFE": 100,
-    "RFS": 183,
-    "RF": 71,
-    "JFQA": 89,
-    "MS": 247
+    "JF": 120,
+    "JFE": 106,
+    "RFS": 189,
+    "RF": 75,
+    "JFQA": 95,
+    "MS": 252
   },
   "finance_top5_author_homepage_coverage": {
     "linked_authors": 4076,
@@ -161,7 +161,7 @@
     "percent": 94.77,
     "basis": "Normalized author name groups with publications in JF, JFE, RFS, JFQA or RF; homepage eligibility must match a publication in those journals."
   },
-  "rr_last_run": "2026-11-29",
+  "rr_last_run": "2026-11-30",
   "conference_author_homepage_coverage": {
     "checked_on": "2026-10-14",
     "scope_years": [
@@ -244,7 +244,7 @@
   "research_pages_scanned_this_run": 8251,
   "postdocs_last_run": "2026-11-30",
   "reject_resubmit_counts_by_journal": {
-    "JF": 23,
+    "JF": 24,
     "JFE": 8,
     "RFS": 4,
     "RF": 3,
@@ -327,18 +327,18 @@
     ]
   },
   "economics_rr_counts_by_journal": {
-    "AER": 188,
-    "ECTA": 98,
-    "JPE": 148,
+    "AER": 192,
+    "ECTA": 100,
+    "JPE": 149,
     "QJE": 63,
-    "RESTUD": 175
+    "RESTUD": 174
   },
   "economics_reject_resubmit_counts_by_journal": {
-    "AER": 35,
-    "ECTA": 9,
+    "AER": 37,
+    "ECTA": 8,
     "JPE": 22,
-    "QJE": 29,
-    "RESTUD": 14
+    "QJE": 32,
+    "RESTUD": 13
   },
   "rr_incremental_publication_history": [
     {
@@ -691,11 +691,11 @@
     "full_author_roster_scan": false,
     "paper_decision_changes": 0
   },
-  "accounting_rr_last_run": "2026-11-27",
+  "accounting_rr_last_run": "2026-11-30",
   "accounting_rr_counts_by_journal": {
     "TAR": 72,
     "JAR": 53,
-    "JAE": 42,
+    "JAE": 41,
     "CAR": 49,
     "RAST": 14,
     "AOS": 7
@@ -708,41 +708,280 @@
     "RAST": 1,
     "AOS": 0
   },
-  "management_rr_last_run": "2026-11-27",
+  "management_rr_last_run": "2026-11-30",
   "management_rr_counts_by_journal": {
     "AMJ": 24,
     "AMR": 10,
     "ASQ": 20,
-    "OS": 60,
-    "SMJ": 83,
-    "MS": 247
+    "OS": 61,
+    "SMJ": 84,
+    "MS": 252
   },
   "management_reject_resubmit_counts_by_journal": {
     "AMJ": 0,
     "AMR": 0,
     "ASQ": 2,
-    "OS": 8,
+    "OS": 9,
     "SMJ": 10,
     "MS": 43
   },
-  "economics_rr_last_run": "2026-11-27",
+  "economics_rr_last_run": "2026-11-30",
   "weekly_rr_refresh": {
-    "date": "2026-11-27",
-    "mode": "individually_reviewed_workbook_source_increments",
-    "new_unique_strict_rr": 21,
-    "new_unique_reject_and_resubmit": 5,
-    "new_unique_papers": 26,
-    "views_updated": [
-      "finance",
-      "economics",
-      "accounting",
-      "management"
-    ],
-    "counts_by_view": {
+    "date": "2026-11-30",
+    "base_commit": "2ee2a78287df5b789d4a50c4bb45036e108bf789",
+    "new_unique_papers": 82,
+    "new_unique_strict_rr": 73,
+    "new_unique_reject_and_resubmit": 9,
+    "added_ids_by_view": {
+      "finance": [
+        "weekly-20261123-816ec0a8f3a1c64063",
+        "weekly-20261130-89edccc87577fb2e0b",
+        "weekly-20261130-73079d3806caba88a7",
+        "weekly-20261130-4e7c34d22c4d0dfbad",
+        "weekly-20261130-bf9a07f47efc24dc5b",
+        "weekly-20261130-7a9a57d6e35676ecb8",
+        "weekly-20261130-16d923e514811ab8a5",
+        "weekly-20261123-5a8687b73afec53475",
+        "weekly-20261123-61b278c656b5b10ae5",
+        "weekly-20261123-46e35fe38d4ae9bc93",
+        "weekly-20261123-ab80dd590bd793c971",
+        "weekly-20261123-45ad42f6648b1a3ba1",
+        "weekly-20261123-2d3679180f00ae4470",
+        "weekly-20261123-2b885bebac2210752d",
+        "weekly-20261123-e4ed097f9ade23c546",
+        "weekly-20261123-950311391619ca5dbf",
+        "weekly-20261130-13ad97010f0712c7f9",
+        "weekly-20261123-fd82ed56199bbdb434",
+        "weekly-20261123-42c18a02ade5d593c0",
+        "weekly-20261123-dc3d0cd18b2e747121",
+        "weekly-20261123-62785299b6c540fb95",
+        "weekly-20261130-76574bdb0e0d19f28d",
+        "weekly-20261130-6fbd208acb2c0ce9ed",
+        "weekly-20261130-5330de85d6848f944f",
+        "weekly-20261130-9fc53debd49369097c",
+        "weekly-20261130-948c8228d6c56eda72",
+        "weekly-20261130-5b200fb5b6099de4dc",
+        "weekly-20261130-95e4ed033d2f6d4119",
+        "weekly-20261130-05a7945904942bf824",
+        "weekly-20261130-d7c2ae91437a28942f",
+        "weekly-20261130-2386a4aca028a0fcf1",
+        "weekly-20261130-71157c482077e470c6",
+        "weekly-20261130-fba8594d9451f2910e",
+        "weekly-20261130-2832972806e2faaeaa",
+        "weekly-20261130-4a0833c9ff6ea97d71",
+        "weekly-20261130-0a34e25a6778d99d1a",
+        "weekly-20261123-0ca8f3f69742a0e668",
+        "weekly-20261130-e254e437797c5f4d65",
+        "weekly-20261130-c87bd4575dd4c01440",
+        "weekly-20261130-a690c75cbf5839295e",
+        "weekly-20261130-66bd4db55321961ecd",
+        "weekly-20261130-1a223b391d281edb81"
+      ],
+      "economics": [
+        "weekly-20261123-a2fbd168b9b6cec91a",
+        "weekly-20261130-d4e94a54168232998d",
+        "weekly-20261130-fd5bfc4f53b7653cc3",
+        "weekly-20261123-589c6d4f85e37ae460",
+        "weekly-20261123-de619480f723163aef",
+        "weekly-20261123-5e6eb4385a723d3710",
+        "weekly-20261123-caf93a8cda7c6c4618",
+        "weekly-20261123-9a16067cd30d58a898",
+        "weekly-20261123-e4d3064fd87490796d",
+        "weekly-20261130-dad3775d4188f3f410",
+        "weekly-20261123-41879910fbd27ed003",
+        "weekly-20261130-30c80a95ae3909e09b",
+        "weekly-20261123-4a69e312ee8d8d87be",
+        "weekly-20261123-268c7660f6f7d270f4",
+        "weekly-20261123-37742f5b0014933f7a",
+        "weekly-20261123-b51c1ba2f0892ecdea",
+        "weekly-20261123-02c41a2034ca28a3b0",
+        "weekly-20261130-7305101ee0f071c3f5",
+        "weekly-20261130-8461c4cb3949cc02ee",
+        "weekly-20261130-1d2ba74f6190cea287",
+        "weekly-20261130-fb2e0be43359d68ac0",
+        "weekly-20261130-32a6a8bc4a2f853c9b",
+        "weekly-20261130-3169022c24279252c4",
+        "weekly-20261123-8617f6bc90f060ed55",
+        "weekly-20261123-19a023eac5d3ea22e4",
+        "weekly-20261123-c721da0447ee51d948",
+        "weekly-20261123-30cd3c53f2c6eb672d",
+        "weekly-20261123-4406d8e7294403bd23",
+        "weekly-20261130-df32547d760afa39b9",
+        "weekly-20261130-14a42054a84ef6d6bc",
+        "weekly-20261130-eb8aac7008c46dd201",
+        "weekly-20261130-64be7d55e6cc713537",
+        "weekly-20261130-61f6a04a4fc06fc747"
+      ],
+      "accounting": [
+        "weekly-20261130-080b962e7730f5d8db",
+        "weekly-20261130-de3d5fa0f83a65dfe9",
+        "weekly-20261130-dd3b90e76684d2b678"
+      ],
+      "management": [
+        "weekly-20261130-7a9a57d6e35676ecb8",
+        "weekly-20261130-c8ae7df48354d014c2",
+        "weekly-20261130-1614962a6ea6e4cdec",
+        "weekly-20261130-5b200fb5b6099de4dc",
+        "weekly-20261130-d7c2ae91437a28942f",
+        "weekly-20261130-0b3ddf4074ad59c7da",
+        "weekly-20261130-2386a4aca028a0fcf1",
+        "weekly-20261130-71157c482077e470c6",
+        "weekly-20261130-fba8594d9451f2910e",
+        "weekly-20261130-c39ee16b8e73b0a3c2",
+        "weekly-20261130-66bd4db55321961ecd"
+      ]
+    },
+    "changed_ids_by_view": {
+      "finance": [
+        "author-roster-20261014-4d7ea226d53b",
+        "author-roster-20261014-5601ae7fb64a",
+        "author-roster-20261014-abd04ab70444",
+        "author-site-20261012-033",
+        "author-site-expanded-20261012-001",
+        "author-site-expanded-20261012-015",
+        "author-site-expanded-20261012-022",
+        "author-site-expanded-20261012-116",
+        "conference-0dc3d84d0d1a3025",
+        "conference-0e068e723c456379",
+        "conference-c286b0618f054d36",
+        "cross-20261122-4068afbfb38ec733",
+        "cross-20261122-458336ee752d1e1a",
+        "cross-20261122-458a4b93bfd0e32c",
+        "management-rr-74a63d77cd3dbfab80",
+        "management-rr-b9671470955bc85394",
+        "personal-3c48eb4c63c74125",
+        "weekly-20261026-3ac7cf2c2925f1eb",
+        "weekly-20261102-56fea6b84bbeefa6"
+      ],
+      "economics": [
+        "cross-20261122-38e4600594f67f2c",
+        "cross-20261122-3e437aedab968aa5",
+        "cross-20261122-56d438b43c4e5529",
+        "cross-20261122-5e9f4e9ade2e048f",
+        "cross-20261122-6a775358c827ed32",
+        "cross-20261122-94550ea327bcf0ae",
+        "cross-20261122-9620d2e852833051",
+        "cross-20261122-b0877a28e17f0634",
+        "cross-20261122-b428150f84af50c2",
+        "cross-20261122-c174c42a84425b31",
+        "cross-20261122-caaf34a11e211a45",
+        "cross-20261122-d08a570c564b4904",
+        "cross-20261122-d0af9b4f7f4c0cd7",
+        "cross-20261122-fa8c986bd62664df",
+        "econrr-0138c48ed704412f",
+        "econrr-1f3df0ad9a9e4e0a",
+        "econrr-2bdd0634445f6c87",
+        "econrr-55c217fa5f47dde7",
+        "econrr-6e444188fc91d8f3",
+        "econrr-82ad01988d0c9615",
+        "econrr-9b3b564b6b56e21b",
+        "econrr-bf17723cf08d5884",
+        "econrr-c8a9e30adbac2dff",
+        "econrr-db7ac84288c1cf09",
+        "econrr-fbc3b80b6e733e49"
+      ],
+      "accounting": [
+        "accounting-rr-81f724f42a00abdc67",
+        "accounting-rr-b6a36b3a425577d746",
+        "accounting-rr-ba5c80f3a68d8b77ac",
+        "accounting-rr-c6dfc203e71c73035d"
+      ],
+      "management": [
+        "management-rr-74a63d77cd3dbfab80",
+        "management-rr-9fa4bb8b5ed5976c41",
+        "management-rr-b9671470955bc85394",
+        "weekly-20261102-56fea6b84bbeefa6"
+      ]
+    },
+    "counts": {
+      "finance": {
+        "strict_rr": 837,
+        "reject_and_resubmit": 92,
+        "displayed_total": 929,
+        "strict_by_journal": {
+          "JF": 120,
+          "JFE": 106,
+          "RFS": 189,
+          "RF": 75,
+          "JFQA": 95,
+          "MS": 252
+        },
+        "reject_by_journal": {
+          "JF": 24,
+          "JFE": 8,
+          "RFS": 4,
+          "RF": 3,
+          "JFQA": 10,
+          "MS": 43
+        }
+      },
+      "economics": {
+        "strict_rr": 678,
+        "reject_and_resubmit": 112,
+        "displayed_total": 790,
+        "strict_by_journal": {
+          "AER": 192,
+          "ECTA": 100,
+          "JPE": 149,
+          "QJE": 63,
+          "RESTUD": 174
+        },
+        "reject_by_journal": {
+          "AER": 37,
+          "ECTA": 8,
+          "JPE": 22,
+          "QJE": 32,
+          "RESTUD": 13
+        }
+      },
+      "accounting": {
+        "strict_rr": 236,
+        "reject_and_resubmit": 5,
+        "displayed_total": 241,
+        "strict_by_journal": {
+          "TAR": 72,
+          "JAR": 53,
+          "JAE": 41,
+          "CAR": 49,
+          "RAST": 14,
+          "AOS": 7
+        },
+        "reject_by_journal": {
+          "TAR": 0,
+          "JAR": 1,
+          "JAE": 3,
+          "CAR": 0,
+          "RAST": 1,
+          "AOS": 0
+        }
+      },
+      "management": {
+        "strict_rr": 451,
+        "reject_and_resubmit": 64,
+        "displayed_total": 515,
+        "strict_by_journal": {
+          "AMJ": 24,
+          "AMR": 10,
+          "ASQ": 20,
+          "OS": 61,
+          "SMJ": 84,
+          "MS": 252
+        },
+        "reject_by_journal": {
+          "AMJ": 0,
+          "AMR": 0,
+          "ASQ": 2,
+          "OS": 9,
+          "SMJ": 10,
+          "MS": 43
+        }
+      }
+    },
+    "before_counts": {
       "finance": {
         "strict_rr": 809,
-        "reject_and_resubmit": 90,
-        "displayed_total": 899,
+        "reject_and_resubmit": 91,
+        "displayed_total": 900,
         "strict_by_journal": {
           "JF": 119,
           "JFE": 100,
@@ -754,7 +993,7 @@
         "reject_by_journal": {
           "JF": 23,
           "JFE": 8,
-          "RFS": 3,
+          "RFS": 4,
           "RF": 3,
           "JFQA": 10,
           "MS": 43
@@ -822,46 +1061,179 @@
         }
       }
     },
-    "new_ids_by_view": {
-      "finance": [
-        "excel-20261127-c2d6490d3280eedc",
-        "excel-20261127-7ea29419995d6846",
-        "excel-20261127-264a5f06dd0b195e",
-        "excel-20261127-03a77b2b19fdbcd8",
-        "excel-20261127-8919c8510cb94bd8",
-        "excel-20261127-dc778df8ea937058",
-        "excel-20261127-f844c131c6f56c1a",
-        "excel-20261127-185ff11acef15647",
-        "excel-20261127-32957329f655447b",
-        "am-websites-20261127-c0a5ab8175ad7a99",
-        "am-websites-20261127-53733772e3946a20"
-      ],
-      "economics": [
-        "excel-20261127-5b9383a0698b6717",
-        "excel-20261127-b917537dbb204bfa",
-        "excel-20261127-8840c622d9aba7fd"
-      ],
+    "interface_files_modified": false,
+    "Europe_Postdocs_modified": false,
+    "private_roster_or_workbooks_uploaded": false,
+    "complete_scheduled_source_outcome_pass": true,
+    "all_author_bodies_successfully_read": false,
+    "terminal_ids_preserved_in_dataset_decision_history": {
+      "finance": [],
+      "economics": [],
       "accounting": [
-        "am-websites-20261127-1de928cd9fca4c7a"
+        "accounting-rr-81f724f42a00abdc67",
+        "accounting-rr-c6dfc203e71c73035d",
+        "accounting-rr-ba5c80f3a68d8b77ac",
+        "accounting-rr-b6a36b3a425577d746"
       ],
       "management": [
-        "excel-20261127-e8617d4021b17f64",
-        "excel-20261127-f6e8da900c50ef53",
-        "am-websites-20261127-dc68e132d5837427",
-        "am-websites-20261127-eb5316bbed1e3a5f",
-        "am-websites-20261127-941c00ed1d3ec091",
-        "am-websites-20261127-7526b16150748d86",
-        "am-websites-20261127-5968f6dcfc98661f",
-        "am-websites-20261127-0bee10ab44a81ce2",
-        "am-websites-20261127-ce89abb6cf715561",
-        "am-websites-20261127-cabd2b5bc89d4d70",
-        "am-websites-20261127-53733772e3946a20",
-        "am-websites-20261127-446eb86aea87751c"
+        "management-rr-74a63d77cd3dbfab80",
+        "management-rr-b9671470955bc85394",
+        "management-rr-9fa4bb8b5ed5976c41"
       ]
     },
-    "complete_author_roster_scan": false,
-    "source_visit_dates_preserved": true,
-    "unresolved_candidates_not_counted": true,
+    "source_outcomes": {
+      "at": "2026-11-30T12:09:21.933162+00:00",
+      "passed": true,
+      "complete_scheduled_source_outcome_pass": true,
+      "all_roster_bodies_successfully_read": false,
+      "master_input_author_rows": 27209,
+      "master_input_literal_entry_urls": 40626,
+      "master_input_saved_URL_strings": 40871,
+      "master_rows_missing_entry_URLs": 2401,
+      "author_row_counts": {
+        "finance": {
+          "author_rows": 12294,
+          "rows_with_any_completed_source_outcome": 10917,
+          "rows_without_any_valid_source_outcome": 1377,
+          "rows_with_owned_readable_text": 9626,
+          "rows_with_owned_research_text": 5675,
+          "rows_with_current_week_body_available": 9579,
+          "rows_with_older_cached_text_reparse": 1321,
+          "rows_with_at_least_one_failed_source": 3917
+        },
+        "economics": {
+          "author_rows": 6104,
+          "rows_with_any_completed_source_outcome": 5879,
+          "rows_without_any_valid_source_outcome": 225,
+          "rows_with_owned_readable_text": 5517,
+          "rows_with_owned_research_text": 4039,
+          "rows_with_current_week_body_available": 5559,
+          "rows_with_older_cached_text_reparse": 817,
+          "rows_with_at_least_one_failed_source": 2709
+        },
+        "accounting": {
+          "author_rows": 4230,
+          "rows_with_any_completed_source_outcome": 3877,
+          "rows_without_any_valid_source_outcome": 353,
+          "rows_with_owned_readable_text": 3289,
+          "rows_with_owned_research_text": 1636,
+          "rows_with_current_week_body_available": 3409,
+          "rows_with_older_cached_text_reparse": 169,
+          "rows_with_at_least_one_failed_source": 1523
+        },
+        "management": {
+          "author_rows": 4581,
+          "rows_with_any_completed_source_outcome": 4234,
+          "rows_without_any_valid_source_outcome": 347,
+          "rows_with_owned_readable_text": 3551,
+          "rows_with_owned_research_text": 1776,
+          "rows_with_current_week_body_available": 3756,
+          "rows_with_older_cached_text_reparse": 45,
+          "rows_with_at_least_one_failed_source": 1686
+        },
+        "combined": {
+          "author_rows": 27209,
+          "rows_with_any_completed_source_outcome": 24907,
+          "rows_without_any_valid_source_outcome": 2302,
+          "rows_with_owned_readable_text": 21983,
+          "rows_with_owned_research_text": 13126,
+          "rows_with_current_week_body_available": 22303,
+          "rows_with_older_cached_text_reparse": 2352,
+          "rows_with_at_least_one_failed_source": 9835
+        }
+      },
+      "unique_source_counts": {
+        "planned_unique_source_urls": 67445,
+        "completed_context": 67445,
+        "readable_text_parsed_for_all_22": 53487,
+        "current_week_body_available": 52106,
+        "older_saved_body_reparsed": 2388,
+        "owned_research_body": 20209,
+        "latest_attempt_failed_or_restricted": 15209,
+        "no_current_page_GET_attempt_recorded": 14262,
+        "pdf_pages_truncated": 67,
+        "owned_readable_source_urls": 50012,
+        "parse_errors": 7,
+        "explicit_scope_dispositions": 128
+      },
+      "per_roster_source_counts": {
+        "finance": {
+          "associated_unique_source_urls": 27649,
+          "readable_text_parsed_for_all_22": 21974,
+          "current_week_body_available": 20737,
+          "older_saved_body_reparsed": 1444,
+          "latest_attempt_failed_or_restricted": 6910
+        },
+        "economics": {
+          "associated_unique_source_urls": 24411,
+          "readable_text_parsed_for_all_22": 20009,
+          "current_week_body_available": 19566,
+          "older_saved_body_reparsed": 1039,
+          "latest_attempt_failed_or_restricted": 4823
+        },
+        "accounting": {
+          "associated_unique_source_urls": 10702,
+          "readable_text_parsed_for_all_22": 8484,
+          "current_week_body_available": 8405,
+          "older_saved_body_reparsed": 172,
+          "latest_attempt_failed_or_restricted": 2259
+        },
+        "management": {
+          "associated_unique_source_urls": 13213,
+          "readable_text_parsed_for_all_22": 10274,
+          "current_week_body_available": 10385,
+          "older_saved_body_reparsed": 53,
+          "latest_attempt_failed_or_restricted": 2760
+        }
+      },
+      "actual_acquisition_counts": {
+        "source_GET_attempts": 59897,
+        "source_HTTP_responses": 59713,
+        "unique_response_URLs": 57256,
+        "new_downloaded_source_body_snapshots": 51643,
+        "metadata_files_examined": 66890,
+        "individual_paper_specific_byline_fetch_included_and_separately_saved": true,
+        "robots_requests_not_inferred_from_page_response_counts": true
+      },
+      "source_events_including_context_replays": 79125,
+      "same_week_or_older_saved_source_reparse_events": 21509,
+      "unfinished_url_contexts": 0,
+      "missing_master_author_source_associations": 0,
+      "excluded_nonresearch_navigation_discoveries": 464,
+      "target_journals": {
+        "JF": "The Journal of Finance",
+        "JFE": "Journal of Financial Economics",
+        "RFS": "The Review of Financial Studies",
+        "RF": "Review of Finance",
+        "JFQA": "Journal of Financial and Quantitative Analysis",
+        "MS": "Management Science",
+        "AER": "American Economic Review",
+        "ECTA": "Econometrica",
+        "JPE": "Journal of Political Economy",
+        "QJE": "The Quarterly Journal of Economics",
+        "RESTUD": "The Review of Economic Studies",
+        "TAR": "The Accounting Review",
+        "JAR": "Journal of Accounting Research",
+        "JAE": "Journal of Accounting and Economics",
+        "CAR": "Contemporary Accounting Research",
+        "RAST": "Review of Accounting Studies",
+        "AOS": "Accounting, Organizations and Society",
+        "AMJ": "Academy of Management Journal",
+        "AMR": "Academy of Management Review",
+        "ASQ": "Administrative Science Quarterly",
+        "OS": "Organization Science",
+        "SMJ": "Strategic Management Journal"
+      },
+      "target_journal_count": 22,
+      "scope_not_rebuilt": true,
+      "row_ids_sha256": "4e93c806b500f76e69aeb55bb06573aed52f92f2dfd83b7b852221b96c1c76f3",
+      "interpretation": [
+        "A complete saved source-outcome pass is not successful reading of all author research pages. Missing URLs, retained restrictions, failed requests, parsing errors and partial documents remain explicit.",
+        "Author rows are not deduplicated natural persons. Four-roster source counts overlap and are not additive.",
+        "Actual physical GET attempts and downloaded body snapshots are deduplicated across collection segments. Reparsed saved bodies are not new visits.",
+        "Personal homepage availability is not R&R body-reading coverage. A failed or unread source is never verified absence of R&R."
+      ]
+    },
     "shared_Management_Science_counted_once_per_view": true,
     "original_Finance_author_denominator": 4301
   },

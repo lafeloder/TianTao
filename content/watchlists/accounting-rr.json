@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-11-27",
+  "updated_on": "2026-11-30",
   "scope": "accounting",
   "journal_names": {
     "TAR": "The Accounting Review",
@@ -1973,44 +1973,6 @@
       "reference_ids": [],
       "source_urls": [
         "https://sites.google.com/view/li-yimeng/research"
-      ],
-      "applicable_views": [
-        "accounting"
-      ]
-    },
-    {
-      "id": "accounting-rr-81f724f42a00abdc67",
-      "canonical_paper_id": "accounting-rr-81f724f42a00abdc67",
-      "title": "Current Expected Credit Losses (CECL) Standard and Banks' Information Production",
-      "title_aliases": [],
-      "authors": [
-        "Anya V. Kleymenova",
-        "Rongchen Li",
-        "Sehwa Kim",
-        "Seil Kim"
-      ],
-      "authors_complete": true,
-      "author_order_asserted": false,
-      "journal": "TAR",
-      "journal_name": "The Accounting Review",
-      "status": "R&R",
-      "evidence_url": "https://rongchen-li.github.io/research.html",
-      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4117869",
-      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4117869",
-      "last_verified": "2026-11-23",
-      "reviewed_on": "2026-11-23",
-      "source_original_attempted_at": "2026-11-23T14:07:29.867672+00:00",
-      "fields": [
-        "Disclosure",
-        "Capital Markets"
-      ],
-      "keywords": [],
-      "evidence_excerpt": "nya Kleymenova R&R at The Accounting Review, FEDS Working Paper No. 2023-63",
-      "reference_ids": [
-        "ssrn:4117869"
-      ],
-      "source_urls": [
-        "https://rongchen-li.github.io/research.html"
       ],
       "applicable_views": [
         "accounting"
@@ -5548,41 +5510,6 @@
       ]
     },
     {
-      "id": "accounting-rr-c6dfc203e71c73035d",
-      "canonical_paper_id": "accounting-rr-c6dfc203e71c73035d",
-      "title": "Performance targets, bonus plan convexity, and CEO incentives",
-      "title_aliases": [],
-      "authors": [
-        "Jongwon Park",
-        "M. Matějka",
-        "A. Qian",
-        "S. Kim"
-      ],
-      "authors_complete": true,
-      "author_order_asserted": false,
-      "journal": "JAE",
-      "journal_name": "Journal of Accounting and Economics",
-      "status": "R&R",
-      "evidence_url": "https://sites.google.com/view/jwpacct/research",
-      "paper_url": "",
-      "ssrn_url": "",
-      "last_verified": "2026-11-23",
-      "reviewed_on": "2026-11-23",
-      "source_original_attempted_at": "2026-11-23T15:14:57.827610+00:00",
-      "fields": [
-        "Governance & Incentives"
-      ],
-      "keywords": [],
-      "evidence_excerpt": "jka & A. Qian. Revise & Resubmit at Journal of Accounting and Economics",
-      "reference_ids": [],
-      "source_urls": [
-        "https://sites.google.com/view/jwpacct/research"
-      ],
-      "applicable_views": [
-        "accounting"
-      ]
-    },
-    {
       "id": "accounting-rr-a422d3d0ef97565527",
       "canonical_paper_id": "accounting-rr-a422d3d0ef97565527",
       "title": "Politics, CSR Allocation, and Real Effects",
@@ -6692,39 +6619,6 @@
       ]
     },
     {
-      "id": "accounting-rr-ba5c80f3a68d8b77ac",
-      "canonical_paper_id": "accounting-rr-ba5c80f3a68d8b77ac",
-      "title": "Sell-by-Plan Mandate and Opportunistic Insider Selling",
-      "title_aliases": [],
-      "authors": [
-        "Cheng Zhang",
-        "Pengfei Ye"
-      ],
-      "authors_complete": false,
-      "author_order_asserted": false,
-      "journal": "JAE",
-      "journal_name": "Journal of Accounting and Economics",
-      "status": "R&R",
-      "evidence_url": "https://finance.pamplin.vt.edu/content/dam/finance_pamplin_vt_edu/directory/cvs/PengfeiYe.pdf",
-      "paper_url": "",
-      "ssrn_url": "",
-      "last_verified": "2026-11-23",
-      "reviewed_on": "2026-11-23",
-      "source_original_attempted_at": "2026-11-23T12:00:34.911795+00:00",
-      "fields": [
-        "Other Accounting"
-      ],
-      "keywords": [],
-      "evidence_excerpt": "023, 2nd Round R&R with the Journal of Accounting and Economics (with Qingsheng Zeng and Cheng Zhang)",
-      "reference_ids": [],
-      "source_urls": [
-        "https://finance.pamplin.vt.edu/content/dam/finance_pamplin_vt_edu/directory/cvs/PengfeiYe.pdf"
-      ],
-      "applicable_views": [
-        "accounting"
-      ]
-    },
-    {
       "id": "accounting-rr-0aac2f263796d4faa7",
       "canonical_paper_id": "accounting-rr-0aac2f263796d4faa7",
       "title": "Sell-Side Bus Tours",
@@ -7111,41 +7005,6 @@
       "reference_ids": [],
       "source_urls": [
         "https://www.slu.edu/business/about/faculty/cv/scott_duellman_cv.pdf"
-      ],
-      "applicable_views": [
-        "accounting"
-      ]
-    },
-    {
-      "id": "accounting-rr-b6a36b3a425577d746",
-      "canonical_paper_id": "accounting-rr-b6a36b3a425577d746",
-      "title": "Tax Avoidance and the Cost of Equity Capital",
-      "title_aliases": [],
-      "authors": [
-        "Omrane Guedhami"
-      ],
-      "authors_complete": false,
-      "author_order_asserted": false,
-      "journal": "CAR",
-      "journal_name": "Contemporary Accounting Research",
-      "status": "R&R",
-      "evidence_url": "https://www.omraneguedhami.com/uploads/8/1/2/3/81232976/cv_o_guedhami_february_2024.pdf",
-      "paper_url": "",
-      "ssrn_url": "",
-      "last_verified": "2026-11-23",
-      "reviewed_on": "2026-11-23",
-      "source_original_attempted_at": "2026-11-23T11:52:36.760104+00:00",
-      "fields": [
-        "Taxation",
-        "Capital Markets"
-      ],
-      "keywords": [
-        "Tax Avoidance"
-      ],
-      "evidence_excerpt": "uity Capital. (Revise and Resubmit; Contemporary Account ing Research)",
-      "reference_ids": [],
-      "source_urls": [
-        "https://www.omraneguedhami.com/uploads/8/1/2/3/81232976/cv_o_guedhami_february_2024.pdf"
       ],
       "applicable_views": [
         "accounting"
@@ -7595,9 +7454,7 @@
         "Taxation",
         "Disclosure"
       ],
-      "keywords": [
-        "Tax Avoidance"
-      ],
+      "keywords": [],
       "evidence_excerpt": ", and N. Li) - R&R at Journal of Accounting Research",
       "reference_ids": [],
       "source_urls": [
@@ -9117,16 +8974,197 @@
         "Disclosure"
       ],
       "keywords": []
+    },
+    {
+      "id": "weekly-20261130-080b962e7730f5d8db",
+      "canonical_paper_id": "weekly-20261130-080b962e7730f5d8db",
+      "title": "The Use and Disuse of Fintech Credit: When Buy-Now-Pay-Later Meets Credit Reporting",
+      "title_aliases": [],
+      "authors": [
+        "Yingguang Zhang",
+        "Yiping Huang",
+        "Yanfei Dong",
+        "Jiayin Hu",
+        "Han Qiu"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JAE",
+      "journal_name": "Journal of Accounting and Economics",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4783923",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4783923",
+      "evidence_url": "https://www.hu-jiayin.com/research",
+      "evidence_excerpt": "Paper: The Use and Disuse of Fintech Credit: When Buy-Now-Pay-Later Meets Credit Reporting. Public author disclosure: R&R. Journal: Journal of Accounting and Economics.",
+      "source_urls": [
+        "https://www.hu-jiayin.com/research"
+      ],
+      "source_owner_names": [
+        "Jiayin Hu"
+      ],
+      "first_seen": "2026-11-30",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-11-30T09:54:29.716450+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:4783923"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-11-30",
+          "source_url": "https://www.hu-jiayin.com/research",
+          "source_accessed_at": "2026-11-30T09:54:29.716450+00:00",
+          "status": "R&R",
+          "journal": "JAE"
+        }
+      ],
+      "last_verified": "2026-11-30",
+      "last_attempted": "2026-11-30",
+      "last_checked_at": "2026-11-30T09:54:29.716450+00:00",
+      "fields": [
+        "Capital Markets"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261130-de3d5fa0f83a65dfe9",
+      "canonical_paper_id": "weekly-20261130-de3d5fa0f83a65dfe9",
+      "title": "Data Visualization and Retail Investor Trading on Earnings",
+      "title_aliases": [],
+      "authors": [
+        "Austin Moss",
+        "Jesse Glaze"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "TAR",
+      "journal_name": "The Accounting Review",
+      "status": "R&R",
+      "paper_url": "https://ssrn.com/abstract=6206598",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6206598",
+      "evidence_url": "https://austinmoss.me/research.html",
+      "evidence_excerpt": "Paper: Data Visualization and Retail Investor Trading on Earnings. Public author disclosure: R&R. Journal: The Accounting Review.",
+      "source_urls": [
+        "https://austinmoss.me/assets/cv.pdf",
+        "https://austinmoss.me/research.html"
+      ],
+      "source_owner_names": [
+        "Austin Moss"
+      ],
+      "first_seen": "2026-11-30",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-11-30T10:04:40.522899+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:6206598"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-11-30",
+          "source_url": "https://austinmoss.me/research.html",
+          "source_accessed_at": "2026-11-30T10:04:40.522899+00:00",
+          "status": "R&R",
+          "journal": "TAR"
+        }
+      ],
+      "last_verified": "2026-11-30",
+      "last_attempted": "2026-11-30",
+      "last_checked_at": "2026-11-30T10:04:40.522899+00:00",
+      "fields": [
+        "Financial Reporting",
+        "Capital Markets"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261130-dd3b90e76684d2b678",
+      "canonical_paper_id": "weekly-20261130-dd3b90e76684d2b678",
+      "title": "When Policymakers Step In, Do Lenders Step Back? Evidence from State Greenhouse Gas Emission Reduction Adoptions",
+      "title_aliases": [],
+      "authors": [
+        "Peter Demerjian",
+        "You-il Park",
+        "Bohyun Yang"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "CAR",
+      "journal_name": "Contemporary Accounting Research",
+      "status": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://shidler.hawaii.edu/soa/directory/chris-park",
+      "evidence_excerpt": "Paper: When Policymakers Step In, Do Lenders Step Back? Evidence from State Greenhouse Gas Emission Reduction Adoptions. Public author disclosure: R&R. Journal: Contemporary Accounting Research.",
+      "source_urls": [
+        "https://shidler.hawaii.edu/soa/directory/chris-park"
+      ],
+      "source_owner_names": [
+        "You‐il Park"
+      ],
+      "first_seen": "2026-11-30",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-11-30T10:32:32.376986+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-11-30",
+          "source_url": "https://shidler.hawaii.edu/soa/directory/chris-park",
+          "source_accessed_at": "2026-11-30T10:32:32.376986+00:00",
+          "status": "R&R",
+          "journal": "CAR"
+        }
+      ],
+      "last_verified": "2026-11-30",
+      "last_attempted": "2026-11-30",
+      "last_checked_at": "2026-11-30T10:32:32.376986+00:00",
+      "fields": [
+        "Other Accounting"
+      ],
+      "keywords": []
     }
   ],
   "counts": {
-    "strict_rr": 237,
+    "strict_rr": 236,
     "reject_and_resubmit": 5,
-    "displayed_total": 242,
+    "displayed_total": 241,
     "strict_by_journal": {
       "TAR": 72,
       "JAR": 53,
-      "JAE": 42,
+      "JAE": 41,
       "CAR": 49,
       "RAST": 14,
       "AOS": 7
@@ -9144,15 +9182,288 @@
   "source_pass_completed": true,
   "not_an_exhaustive_editorial_total": true,
   "weekly_refresh": {
-    "reviewed_on": "2026-11-27",
-    "mode": "individually_reviewed_workbook_source_increments",
+    "reviewed_on": "2026-11-30",
+    "mode": "fixed_private_master_22_journal_paper_review",
     "new_ids": [
-      "am-websites-20261127-1de928cd9fca4c7a"
+      "weekly-20261130-080b962e7730f5d8db",
+      "weekly-20261130-de3d5fa0f83a65dfe9",
+      "weekly-20261130-dd3b90e76684d2b678"
     ],
-    "new_strict_rr": 1,
-    "new_reject_and_resubmit": 0,
-    "complete_author_roster_scan": false,
+    "changed_ids": [
+      "accounting-rr-81f724f42a00abdc67",
+      "accounting-rr-b6a36b3a425577d746",
+      "accounting-rr-ba5c80f3a68d8b77ac",
+      "accounting-rr-c6dfc203e71c73035d"
+    ],
+    "complete_scheduled_source_outcome_pass": true,
+    "all_author_bodies_successfully_read": false,
     "source_visit_dates_preserved": true,
     "unresolved_candidates_excluded": true
-  }
+  },
+  "decision_history": [
+    {
+      "id": "accounting-rr-81f724f42a00abdc67",
+      "canonical_paper_id": "accounting-rr-81f724f42a00abdc67",
+      "archived_on": "2026-11-30",
+      "reason": "Positive same-paper acceptance/publication/retirement; retained outside the current-revision-only item list. No failed-source deletion.",
+      "paper": {
+        "id": "accounting-rr-81f724f42a00abdc67",
+        "canonical_paper_id": "accounting-rr-81f724f42a00abdc67",
+        "title": "Current Expected Credit Losses (CECL) Standard and Banks' Information Production",
+        "title_aliases": [],
+        "authors": [
+          "Anya V. Kleymenova",
+          "Rongchen Li",
+          "Sehwa Kim",
+          "Seil Kim"
+        ],
+        "authors_complete": true,
+        "author_order_asserted": false,
+        "journal": "TAR",
+        "journal_name": "The Accounting Review",
+        "status": "Published",
+        "evidence_url": "https://rongchen-li.github.io/docs/CVRongchenLiPhD.pdf",
+        "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4117869",
+        "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4117869",
+        "last_verified": "2026-11-30",
+        "reviewed_on": "2026-11-23",
+        "source_original_attempted_at": "2026-11-30T10:37:49.808762+00:00",
+        "fields": [
+          "Disclosure",
+          "Capital Markets"
+        ],
+        "keywords": [],
+        "evidence_excerpt": "Paper: Current Expected Credit Losses (CECL) Standard and Banks' Information Production. Public author disclosure: Published. Journal: The Accounting Review.",
+        "reference_ids": [
+          "ssrn:4117869"
+        ],
+        "source_urls": [
+          "https://rongchen-li.github.io/docs/CVRongchenLiPhD.pdf",
+          "https://rongchen-li.github.io/research.html"
+        ],
+        "applicable_views": [
+          "accounting"
+        ],
+        "decision_history": [
+          {
+            "journal": "TAR",
+            "status": "R&R",
+            "title_at_disclosure": "Current Expected Credit Losses (CECL) Standard and Banks' Information Production",
+            "source_url": "https://rongchen-li.github.io/research.html",
+            "last_verified_on": "2026-11-23",
+            "source_accessed_at": "2026-11-23T14:07:29.867672+00:00",
+            "evidence_excerpt": "nya Kleymenova R&R at The Accounting Review, FEDS Working Paper No. 2023-63",
+            "decision_date": null
+          }
+        ],
+        "published_journal": "The Accounting Review",
+        "publication_date": "2026",
+        "weekly_verification_history": [
+          {
+            "reviewed_on": "2026-11-30",
+            "source_url": "https://rongchen-li.github.io/docs/CVRongchenLiPhD.pdf",
+            "source_accessed_at": "2026-11-30T10:37:49.808762+00:00",
+            "status": "Published",
+            "journal": "TAR"
+          }
+        ],
+        "last_attempted": "2026-11-30",
+        "last_checked_at": "2026-11-30T10:37:49.808762+00:00"
+      }
+    },
+    {
+      "id": "accounting-rr-c6dfc203e71c73035d",
+      "canonical_paper_id": "accounting-rr-c6dfc203e71c73035d",
+      "archived_on": "2026-11-30",
+      "reason": "Positive same-paper acceptance/publication/retirement; retained outside the current-revision-only item list. No failed-source deletion.",
+      "paper": {
+        "id": "accounting-rr-c6dfc203e71c73035d",
+        "canonical_paper_id": "accounting-rr-c6dfc203e71c73035d",
+        "title": "Performance targets, bonus plan convexity, and CEO incentives",
+        "title_aliases": [],
+        "authors": [
+          "Jongwon Park",
+          "M. Matějka",
+          "A. Qian",
+          "S. Kim"
+        ],
+        "authors_complete": true,
+        "author_order_asserted": false,
+        "journal": "JAE",
+        "journal_name": "Journal of Accounting and Economics",
+        "status": "Accepted",
+        "evidence_url": "https://sites.google.com/view/jwpacct/research",
+        "paper_url": "",
+        "ssrn_url": "",
+        "last_verified": "2026-11-30",
+        "reviewed_on": "2026-11-23",
+        "source_original_attempted_at": "2026-11-30T10:52:13.310362+00:00",
+        "fields": [
+          "Governance & Incentives"
+        ],
+        "keywords": [],
+        "evidence_excerpt": "Paper: Performance targets, bonus plan convexity, and CEO incentives. Public author disclosure: Accepted. Journal: Journal of Accounting and Economics.",
+        "reference_ids": [],
+        "source_urls": [
+          "https://sites.google.com/view/jwpacct/research"
+        ],
+        "applicable_views": [
+          "accounting"
+        ],
+        "decision_history": [
+          {
+            "journal": "JAE",
+            "status": "R&R",
+            "title_at_disclosure": "Performance targets, bonus plan convexity, and CEO incentives",
+            "source_url": "https://sites.google.com/view/jwpacct/research",
+            "last_verified_on": "2026-11-23",
+            "source_accessed_at": "2026-11-23T15:14:57.827610+00:00",
+            "evidence_excerpt": "jka & A. Qian. Revise & Resubmit at Journal of Accounting and Economics",
+            "decision_date": null
+          }
+        ],
+        "weekly_verification_history": [
+          {
+            "reviewed_on": "2026-11-30",
+            "source_url": "https://sites.google.com/view/jwpacct/research",
+            "source_accessed_at": "2026-11-30T10:52:13.310362+00:00",
+            "status": "Accepted",
+            "journal": "JAE"
+          }
+        ],
+        "last_attempted": "2026-11-30",
+        "last_checked_at": "2026-11-30T10:52:13.310362+00:00"
+      }
+    },
+    {
+      "id": "accounting-rr-ba5c80f3a68d8b77ac",
+      "canonical_paper_id": "accounting-rr-ba5c80f3a68d8b77ac",
+      "archived_on": "2026-11-30",
+      "reason": "Positive same-paper acceptance/publication/retirement; retained outside the current-revision-only item list. No failed-source deletion.",
+      "paper": {
+        "id": "accounting-rr-ba5c80f3a68d8b77ac",
+        "canonical_paper_id": "accounting-rr-ba5c80f3a68d8b77ac",
+        "title": "Sell-by-Plan Mandate and Opportunistic Insider Selling",
+        "title_aliases": [],
+        "authors": [
+          "Cheng Zhang",
+          "Pengfei Ye"
+        ],
+        "authors_complete": false,
+        "author_order_asserted": false,
+        "journal": "JAE",
+        "journal_name": "Journal of Accounting and Economics",
+        "status": "Published",
+        "evidence_url": "https://sa.sufe.edu.cn/zc_17169/main.htm",
+        "paper_url": "",
+        "ssrn_url": "",
+        "last_verified": "2026-11-30",
+        "reviewed_on": "2026-11-23",
+        "source_original_attempted_at": "2026-11-30T10:20:41.958596+00:00",
+        "fields": [
+          "Other Accounting"
+        ],
+        "keywords": [],
+        "evidence_excerpt": "Paper: Sell-by-Plan Mandate and Opportunistic Insider Selling. Public author disclosure: Published. Journal: Journal of Accounting and Economics.",
+        "reference_ids": [],
+        "source_urls": [
+          "https://finance.pamplin.vt.edu/content/dam/finance_pamplin_vt_edu/directory/cvs/PengfeiYe.pdf",
+          "https://sa.sufe.edu.cn/zc_17169/main.htm"
+        ],
+        "applicable_views": [
+          "accounting"
+        ],
+        "decision_history": [
+          {
+            "journal": "JAE",
+            "status": "R&R",
+            "title_at_disclosure": "Sell-by-Plan Mandate and Opportunistic Insider Selling",
+            "source_url": "https://finance.pamplin.vt.edu/content/dam/finance_pamplin_vt_edu/directory/cvs/PengfeiYe.pdf",
+            "last_verified_on": "2026-11-23",
+            "source_accessed_at": "2026-11-23T12:00:34.911795+00:00",
+            "evidence_excerpt": "023, 2nd Round R&R with the Journal of Accounting and Economics (with Qingsheng Zeng and Cheng Zhang)",
+            "decision_date": null
+          }
+        ],
+        "published_journal": "Journal of Accounting and Economics",
+        "publication_date": "2025",
+        "weekly_verification_history": [
+          {
+            "reviewed_on": "2026-11-30",
+            "source_url": "https://sa.sufe.edu.cn/zc_17169/main.htm",
+            "source_accessed_at": "2026-11-30T10:20:41.958596+00:00",
+            "status": "Published",
+            "journal": "JAE"
+          }
+        ],
+        "last_attempted": "2026-11-30",
+        "last_checked_at": "2026-11-30T10:20:41.958596+00:00"
+      }
+    },
+    {
+      "id": "accounting-rr-b6a36b3a425577d746",
+      "canonical_paper_id": "accounting-rr-b6a36b3a425577d746",
+      "archived_on": "2026-11-30",
+      "reason": "Positive same-paper acceptance/publication/retirement; retained outside the current-revision-only item list. No failed-source deletion.",
+      "paper": {
+        "id": "accounting-rr-b6a36b3a425577d746",
+        "canonical_paper_id": "accounting-rr-b6a36b3a425577d746",
+        "title": "Tax Avoidance and the Cost of Equity Capital",
+        "title_aliases": [],
+        "authors": [
+          "Omrane Guedhami"
+        ],
+        "authors_complete": false,
+        "author_order_asserted": false,
+        "journal": "CAR",
+        "journal_name": "Contemporary Accounting Research",
+        "status": "Forthcoming",
+        "evidence_url": "https://sc.edu/study/colleges_schools/moore/documents/curriculum_vitae/guedhami_cv_110426.pdf",
+        "paper_url": "",
+        "ssrn_url": "",
+        "last_verified": "2026-11-30",
+        "reviewed_on": "2026-11-23",
+        "source_original_attempted_at": "2026-11-30T10:00:17.494026+00:00",
+        "fields": [
+          "Taxation",
+          "Capital Markets"
+        ],
+        "keywords": [
+          "Tax Avoidance"
+        ],
+        "evidence_excerpt": "Paper: Tax Avoidance and the Cost of Equity Capital. Public author disclosure: Forthcoming. Journal: Contemporary Accounting Research.",
+        "reference_ids": [],
+        "source_urls": [
+          "https://sc.edu/study/colleges_schools/moore/documents/curriculum_vitae/guedhami_cv_110426.pdf",
+          "https://www.omraneguedhami.com/uploads/8/1/2/3/81232976/cv_o_guedhami_february_2024.pdf"
+        ],
+        "applicable_views": [
+          "accounting"
+        ],
+        "decision_history": [
+          {
+            "journal": "CAR",
+            "status": "R&R",
+            "title_at_disclosure": "Tax Avoidance and the Cost of Equity Capital",
+            "source_url": "https://www.omraneguedhami.com/uploads/8/1/2/3/81232976/cv_o_guedhami_february_2024.pdf",
+            "last_verified_on": "2026-11-23",
+            "source_accessed_at": "2026-11-23T11:52:36.760104+00:00",
+            "evidence_excerpt": "uity Capital. (Revise and Resubmit; Contemporary Account ing Research)",
+            "decision_date": null
+          }
+        ],
+        "weekly_verification_history": [
+          {
+            "reviewed_on": "2026-11-30",
+            "source_url": "https://sc.edu/study/colleges_schools/moore/documents/curriculum_vitae/guedhami_cv_110426.pdf",
+            "source_accessed_at": "2026-11-30T10:00:17.494026+00:00",
+            "status": "Forthcoming",
+            "journal": "CAR"
+          }
+        ],
+        "last_attempted": "2026-11-30",
+        "last_checked_at": "2026-11-30T10:00:17.494026+00:00"
+      }
+    }
+  ]
 }

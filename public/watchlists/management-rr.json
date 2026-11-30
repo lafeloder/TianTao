@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-11-27",
+  "updated_on": "2026-11-30",
   "scope": "management",
   "journal_names": {
     "AMJ": "Academy of Management Journal",
@@ -11308,44 +11308,6 @@
       ]
     },
     {
-      "id": "management-rr-74a63d77cd3dbfab80",
-      "canonical_paper_id": "management-rr-74a63d77cd3dbfab80",
-      "title": "Payout Taxes Matter: The Financing R&D Mechanism",
-      "title_aliases": [],
-      "authors": [
-        "Gustav Martinsson",
-        "James R. Brown"
-      ],
-      "authors_complete": true,
-      "author_order_asserted": false,
-      "journal": "MS",
-      "journal_name": "Management Science",
-      "status": "R&R",
-      "evidence_url": "https://sites.google.com/site/gusma1981",
-      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2506669",
-      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2506669",
-      "last_verified": "2026-11-23",
-      "reviewed_on": "2026-11-23",
-      "source_original_attempted_at": "2026-11-23T09:46:30.414897+00:00",
-      "fields": [
-        "Other Management"
-      ],
-      "keywords": [
-        "R D"
-      ],
-      "evidence_excerpt": " R&D Mechanism R&R , Management Science .",
-      "reference_ids": [
-        "ssrn:2506669"
-      ],
-      "source_urls": [
-        "https://sites.google.com/site/gusma1981"
-      ],
-      "applicable_views": [
-        "finance",
-        "management"
-      ]
-    },
-    {
       "id": "author-roster-20261014-1b1c10fe77ff",
       "canonical_paper_id": "author-roster-20261014-1b1c10fe77ff",
       "title": "Penalized or Protected? Field-Experiment Evidence on Spousal Cofounding and the Hiring Penalty in New Ventures",
@@ -13180,42 +13142,6 @@
       ]
     },
     {
-      "id": "management-rr-b9671470955bc85394",
-      "canonical_paper_id": "management-rr-b9671470955bc85394",
-      "title": "Second-degree Price Discrimination: Theoretical Analysis, Experiment Design, and Empirical Estimation",
-      "title_aliases": [],
-      "authors": [
-        "Soheil Ghili",
-        "Nitish Jain",
-        "Ankur Garg",
-        "K. Sudhir"
-      ],
-      "authors_complete": true,
-      "author_order_asserted": false,
-      "journal": "MS",
-      "journal_name": "Management Science",
-      "status": "R&R",
-      "evidence_url": "https://sites.google.com/view/soheil-ghili/research",
-      "paper_url": "https://sites.google.com/view/soheil-ghili/2pd",
-      "ssrn_url": "",
-      "last_verified": "2026-11-23",
-      "reviewed_on": "2026-11-23",
-      "source_original_attempted_at": "2026-11-23T13:01:58.130835+00:00",
-      "fields": [
-        "Other Management"
-      ],
-      "keywords": [],
-      "evidence_excerpt": "l Estimation , Revise and Resubmit, Management Science (with K. Sudhir, Nitish Jain, and Ankur Garg )",
-      "reference_ids": [],
-      "source_urls": [
-        "https://sites.google.com/view/soheil-ghili/research"
-      ],
-      "applicable_views": [
-        "finance",
-        "management"
-      ]
-    },
-    {
       "id": "management-rr-61aa808c7a2c88ee2d",
       "canonical_paper_id": "management-rr-61aa808c7a2c88ee2d",
       "title": "Segmented Going-Public Markets",
@@ -14737,15 +14663,16 @@
     {
       "id": "weekly-20261102-56fea6b84bbeefa6",
       "canonical_paper_id": "weekly-20261102-56fea6b84bbeefa6",
-      "title": "The Anatomy of Industry Momentum",
+      "title": "Why Spanning Tests and Fama-MacBeth Regressions Can Disagree: Evidence from Industry Momentum",
       "title_aliases": [
-        "Systematic Reversal and Industry Momentum"
+        "Systematic Reversal and Industry Momentum",
+        "The Anatomy of Industry Momentum"
       ],
       "authors": [
+        "Cheng Gao",
         "Sophia Zhengzi Li",
-        "Guofu Zhou 2026",
         "Peixuan Yuan",
-        "Cheng Gao"
+        "Guofu Zhou"
       ],
       "authors_complete": true,
       "author_order_asserted": false,
@@ -14753,9 +14680,9 @@
       "journal_name": "Management Science",
       "status": "Reject & Resubmit",
       "evidence_url": "https://www.peixuanyuan.com/",
-      "paper_url": "https://www.peixuanyuan.com/project/indmom/",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6371558",
       "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6371558",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "reviewed_on": "2026-11-23",
       "source_original_attempted_at": "2026-11-23T09:36:08.053394+00:00",
       "fields": [
@@ -14767,15 +14694,26 @@
         "ssrn:6371558"
       ],
       "source_urls": [
+        "https://sites.google.com/site/szlwebpage",
         "https://www.peixuanyuan.com/",
         "https://www.peixuanyuan.com/project/",
-        "https://sites.google.com/site/szlwebpage",
         "https://www.peixuanyuan.com/project/indmom/"
       ],
       "applicable_views": [
         "finance",
         "management"
-      ]
+      ],
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-11-30",
+          "source_url": "https://www.peixuanyuan.com/",
+          "source_accessed_at": "2026-11-30T09:47:04.969075+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "MS"
+        }
+      ],
+      "last_attempted": "2026-11-30",
+      "last_checked_at": "2026-11-30T09:47:04.969075+00:00"
     },
     {
       "id": "weekly-20261116-0fd217cb4106f59f",
@@ -16192,40 +16130,6 @@
         "https://www.ryantallen.com/research/",
         "https://www.ryantallen.com/RyanAllen_CV.pdf",
         "https://www.ryantallen.com/research"
-      ],
-      "applicable_views": [
-        "management"
-      ]
-    },
-    {
-      "id": "management-rr-9fa4bb8b5ed5976c41",
-      "canonical_paper_id": "management-rr-9fa4bb8b5ed5976c41",
-      "title": "The Power of Initially Broad Generalizations for Second-Order Learning",
-      "title_aliases": [],
-      "authors": [
-        "D. Martignoni",
-        "N Siggelkow",
-        "D. Albert"
-      ],
-      "authors_complete": true,
-      "author_order_asserted": false,
-      "journal": "OS",
-      "journal_name": "Organization Science",
-      "status": "R&R",
-      "evidence_url": "https://daniel-albert.com/",
-      "paper_url": "",
-      "ssrn_url": "",
-      "last_verified": "2026-11-23",
-      "reviewed_on": "2026-11-23",
-      "source_original_attempted_at": "2026-11-23T14:12:24.179020+00:00",
-      "fields": [
-        "Other Management"
-      ],
-      "keywords": [],
-      "evidence_excerpt": "on Science 2nd R&R",
-      "reference_ids": [],
-      "source_urls": [
-        "https://daniel-albert.com/"
       ],
       "applicable_views": [
         "management"
@@ -19087,25 +18991,674 @@
         "Other Management"
       ],
       "keywords": []
+    },
+    {
+      "id": "weekly-20261130-7a9a57d6e35676ecb8",
+      "canonical_paper_id": "weekly-20261130-7a9a57d6e35676ecb8",
+      "title": "Do Lending Relationships Matter When Loans Are Securitized?",
+      "title_aliases": [],
+      "authors": [
+        "Saptarshi Mukherjee",
+        "Abhishek Bhardwaj"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4360620",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4360620",
+      "evidence_url": "https://abhishek-bhardwaj.com/",
+      "evidence_excerpt": "Paper: Do Lending Relationships Matter When Loans Are Securitized?. Public author disclosure: R&R. Journal: Management Science.",
+      "source_urls": [
+        "https://abhishek-bhardwaj.com/"
+      ],
+      "source_owner_names": [
+        "Abhishek Bhardwaj"
+      ],
+      "first_seen": "2026-11-30",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-11-30T09:46:11.030805+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:4360620"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-11-30",
+          "source_url": "https://abhishek-bhardwaj.com/",
+          "source_accessed_at": "2026-11-30T09:46:11.030805+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-11-30",
+      "last_attempted": "2026-11-30",
+      "last_checked_at": "2026-11-30T09:46:11.030805+00:00",
+      "fields": [
+        "Other Management"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261130-c8ae7df48354d014c2",
+      "canonical_paper_id": "weekly-20261130-c8ae7df48354d014c2",
+      "title": "The research money can’t buy: Sponsoring academic science in the shadow of reputational rewards",
+      "title_aliases": [],
+      "authors": [
+        "Michael Blomfield",
+        "Keyvan Vakili"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "OS",
+      "journal_name": "Organization Science",
+      "status": "R&R",
+      "paper_url": "https://keyvanvakili.github.io/underreviewpaper/2019-02-01-research-money-cant-buy",
+      "ssrn_url": "",
+      "evidence_url": "http://www.keyvanvakili.com/cv/",
+      "evidence_excerpt": "Paper: The research money can’t buy: Sponsoring academic science in the shadow of reputational rewards. Public author disclosure: R&R. Journal: Organization Science.",
+      "source_urls": [
+        "http://www.keyvanvakili.com/cv/",
+        "http://www.keyvanvakili.com/underreviewpapers/"
+      ],
+      "source_owner_names": [
+        "Keyvan Vakili"
+      ],
+      "first_seen": "2026-11-30",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-11-30T10:08:10.419485+00:00",
+      "applicable_views": [
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-11-30",
+          "source_url": "http://www.keyvanvakili.com/cv/",
+          "source_accessed_at": "2026-11-30T10:08:10.419485+00:00",
+          "status": "R&R",
+          "journal": "OS"
+        }
+      ],
+      "last_verified": "2026-11-30",
+      "last_attempted": "2026-11-30",
+      "last_checked_at": "2026-11-30T10:08:10.419485+00:00",
+      "fields": [
+        "Other Management"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261130-1614962a6ea6e4cdec",
+      "canonical_paper_id": "weekly-20261130-1614962a6ea6e4cdec",
+      "title": "Organizational minimum pay increases and social comparisons",
+      "title_aliases": [],
+      "authors": [
+        "Amy Wrzesniewski",
+        "Jim Baron",
+        "Yuna Cho"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "OS",
+      "journal_name": "Organization Science",
+      "status": "Reject & Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.yuna-cho.com/research",
+      "evidence_excerpt": "Paper: Organizational minimum pay increases and social comparisons. Public author disclosure: Reject & Resubmit. Journal: Organization Science.",
+      "source_urls": [
+        "https://www.yuna-cho.com/research"
+      ],
+      "source_owner_names": [
+        "Yuna Cho"
+      ],
+      "first_seen": "2026-11-30",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-11-30T10:04:46.130333+00:00",
+      "applicable_views": [
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-11-30",
+          "source_url": "https://www.yuna-cho.com/research",
+          "source_accessed_at": "2026-11-30T10:04:46.130333+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "OS"
+        }
+      ],
+      "last_verified": "2026-11-30",
+      "last_attempted": "2026-11-30",
+      "last_checked_at": "2026-11-30T10:04:46.130333+00:00",
+      "fields": [
+        "Organizations & Institutions"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261130-5b200fb5b6099de4dc",
+      "canonical_paper_id": "weekly-20261130-5b200fb5b6099de4dc",
+      "title": "Rank Incentives: Evidence from a Randomized Workplace Experiment",
+      "title_aliases": [
+        "Rank Incentives: Evidence from a randomized workplace experiment"
+      ],
+      "authors": [
+        "Iwan Barankay"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://mgmt.wharton.upenn.edu/profile/barankay/",
+      "evidence_excerpt": "Paper: Rank Incentives: Evidence from a Randomized Workplace Experiment. Public author disclosure: R&R. Journal: Management Science.",
+      "source_urls": [
+        "https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/cv_Barankay_October-4-2021.pdf",
+        "https://mgmt.wharton.upenn.edu/profile/barankay/"
+      ],
+      "source_owner_names": [
+        "Iwan Barankay"
+      ],
+      "first_seen": "2026-11-30",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-11-30T10:28:19.065722+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-11-30",
+          "source_url": "https://mgmt.wharton.upenn.edu/profile/barankay/",
+          "source_accessed_at": "2026-11-30T10:28:19.065722+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-11-30",
+      "last_attempted": "2026-11-30",
+      "last_checked_at": "2026-11-30T10:28:19.065722+00:00",
+      "fields": [
+        "Other Management"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261130-d7c2ae91437a28942f",
+      "canonical_paper_id": "weekly-20261130-d7c2ae91437a28942f",
+      "title": "Pump and Dump: Price Manipulation in Experimental Markets",
+      "title_aliases": [],
+      "authors": [
+        "Brian D. Kluger",
+        "Mehmet Sağlam"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://homepages.uc.edu/~saglammt/saglam-cv.pdf",
+      "evidence_excerpt": "Paper: Pump and Dump: Price Manipulation in Experimental Markets. Public author disclosure: R&R. Journal: Management Science.",
+      "source_urls": [
+        "https://homepages.uc.edu/~saglammt/saglam-cv.pdf"
+      ],
+      "source_owner_names": [
+        "Mehmet Sağlam"
+      ],
+      "first_seen": "2026-11-30",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-11-30T10:36:22.294068+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-11-30",
+          "source_url": "https://homepages.uc.edu/~saglammt/saglam-cv.pdf",
+          "source_accessed_at": "2026-11-30T10:36:22.294068+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-11-30",
+      "last_attempted": "2026-11-30",
+      "last_checked_at": "2026-11-30T10:36:22.294068+00:00",
+      "fields": [
+        "Other Management"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261130-0b3ddf4074ad59c7da",
+      "canonical_paper_id": "weekly-20261130-0b3ddf4074ad59c7da",
+      "title": "Intermediaries and Collective Agency: Lessons from the Banking Industry",
+      "title_aliases": [],
+      "authors": [
+        "David Ross",
+        "Kose John"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "SMJ",
+      "journal_name": "Strategic Management Journal",
+      "status": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://pages.stern.nyu.edu/~kjohn/vita/cv.pdf",
+      "evidence_excerpt": "Paper: Intermediaries and Collective Agency: Lessons from the Banking Industry. Public author disclosure: R&R. Journal: Strategic Management Journal.",
+      "source_urls": [
+        "https://pages.stern.nyu.edu/~kjohn/vita/cv.pdf"
+      ],
+      "source_owner_names": [
+        "Kose John"
+      ],
+      "first_seen": "2026-11-30",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-11-30T10:37:13.196543+00:00",
+      "applicable_views": [
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-11-30",
+          "source_url": "https://pages.stern.nyu.edu/~kjohn/vita/cv.pdf",
+          "source_accessed_at": "2026-11-30T10:37:13.196543+00:00",
+          "status": "R&R",
+          "journal": "SMJ"
+        }
+      ],
+      "last_verified": "2026-11-30",
+      "last_attempted": "2026-11-30",
+      "last_checked_at": "2026-11-30T10:37:13.196543+00:00",
+      "fields": [
+        "Other Management"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261130-2386a4aca028a0fcf1",
+      "canonical_paper_id": "weekly-20261130-2386a4aca028a0fcf1",
+      "title": "Measuring management quality in police departments",
+      "title_aliases": [],
+      "authors": [
+        "Rodrigo Canales"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://static1.squarespace.com/static/61b773af4a04bd0ca198fed8/t/659727ae5db35d44e02dc8ba/1704404910726/MO_Canales_Rodrigo_CV.pdf",
+      "evidence_excerpt": "Paper: Measuring management quality in police departments. Public author disclosure: R&R. Journal: Management Science.",
+      "source_urls": [
+        "https://static1.squarespace.com/static/61b773af4a04bd0ca198fed8/t/659727ae5db35d44e02dc8ba/1704404910726/MO_Canales_Rodrigo_CV.pdf"
+      ],
+      "source_owner_names": [
+        "Rodrigo Canales"
+      ],
+      "first_seen": "2026-11-30",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-11-30T10:37:49.938930+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-11-30",
+          "source_url": "https://static1.squarespace.com/static/61b773af4a04bd0ca198fed8/t/659727ae5db35d44e02dc8ba/1704404910726/MO_Canales_Rodrigo_CV.pdf",
+          "source_accessed_at": "2026-11-30T10:37:49.938930+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-11-30",
+      "last_attempted": "2026-11-30",
+      "last_checked_at": "2026-11-30T10:37:49.938930+00:00",
+      "fields": [
+        "Other Management"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261130-71157c482077e470c6",
+      "canonical_paper_id": "weekly-20261130-71157c482077e470c6",
+      "title": "Dissecting Anomalies in Conditional Asset Pricing",
+      "title_aliases": [],
+      "authors": [
+        "Valentina Raponi",
+        "Paolo Zaffaroni"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://blog.iese.edu/raponi/files/2026/03/CV_VRaponi_March2026.pdf",
+      "evidence_excerpt": "Paper: Dissecting Anomalies in Conditional Asset Pricing. Public author disclosure: R&R. Journal: Management Science.",
+      "source_urls": [
+        "https://blog.iese.edu/raponi/files/2026/03/CV_VRaponi_March2026.pdf"
+      ],
+      "source_owner_names": [
+        "Valentina Raponi"
+      ],
+      "first_seen": "2026-11-30",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-11-30T10:38:47.957466+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-11-30",
+          "source_url": "https://blog.iese.edu/raponi/files/2026/03/CV_VRaponi_March2026.pdf",
+          "source_accessed_at": "2026-11-30T10:38:47.957466+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-11-30",
+      "last_attempted": "2026-11-30",
+      "last_checked_at": "2026-11-30T10:38:47.957466+00:00",
+      "fields": [
+        "Other Management"
+      ],
+      "keywords": [
+        "Asset Pricing"
+      ]
+    },
+    {
+      "id": "weekly-20261130-fba8594d9451f2910e",
+      "canonical_paper_id": "weekly-20261130-fba8594d9451f2910e",
+      "title": "The new demography of private equity",
+      "title_aliases": [],
+      "authors": [
+        "Per Strömberg"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.houseoffinance.se/globalassets/shof/people/per-stromberg/cv-20200131.pdf",
+      "evidence_excerpt": "Paper: The new demography of private equity. Public author disclosure: R&R. Journal: Management Science.",
+      "source_urls": [
+        "https://www.houseoffinance.se/globalassets/shof/people/per-stromberg/cv-20200131.pdf"
+      ],
+      "source_owner_names": [
+        "Per Strömberg"
+      ],
+      "first_seen": "2026-11-30",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-11-30T10:39:17.897745+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-11-30",
+          "source_url": "https://www.houseoffinance.se/globalassets/shof/people/per-stromberg/cv-20200131.pdf",
+          "source_accessed_at": "2026-11-30T10:39:17.897745+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-11-30",
+      "last_attempted": "2026-11-30",
+      "last_checked_at": "2026-11-30T10:39:17.897745+00:00",
+      "fields": [
+        "Other Management"
+      ],
+      "keywords": [
+        "Private Equity"
+      ]
+    },
+    {
+      "id": "weekly-20261130-c39ee16b8e73b0a3c2",
+      "canonical_paper_id": "weekly-20261130-c39ee16b8e73b0a3c2",
+      "title": "Mental health and psychological safety at work",
+      "title_aliases": [],
+      "authors": [
+        "Yuna Cho",
+        "Hang-Jun Cho",
+        "Winnie Jiang",
+        "Chang Hyung Hong"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "OS",
+      "journal_name": "Organization Science",
+      "status": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.yuna-cho.com/research",
+      "evidence_excerpt": "Paper: Mental health and psychological safety at work. Public author disclosure: R&R. Journal: Organization Science.",
+      "source_urls": [
+        "https://www.yuna-cho.com/research"
+      ],
+      "source_owner_names": [
+        "Yuna Cho"
+      ],
+      "first_seen": "2026-11-30",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-11-30T10:04:46.130333+00:00",
+      "applicable_views": [
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-11-30",
+          "source_url": "https://www.yuna-cho.com/research",
+          "source_accessed_at": "2026-11-30T10:04:46.130333+00:00",
+          "status": "R&R",
+          "journal": "OS"
+        }
+      ],
+      "last_verified": "2026-11-30",
+      "last_attempted": "2026-11-30",
+      "last_checked_at": "2026-11-30T10:04:46.130333+00:00",
+      "fields": [
+        "Organizational Behavior"
+      ],
+      "keywords": [
+        "Psychological Safety"
+      ]
+    },
+    {
+      "id": "weekly-20261130-66bd4db55321961ecd",
+      "canonical_paper_id": "weekly-20261130-66bd4db55321961ecd",
+      "title": "The Implied Equity Term Structure",
+      "title_aliases": [],
+      "authors": [
+        "Tomas Jankauskas",
+        "Joost Driessen",
+        "Lieven Baele"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3771261",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3771261",
+      "evidence_url": "https://sites.google.com/site/joostdriessentilburguniversity/working-papers",
+      "evidence_excerpt": "Paper: The Implied Equity Term Structure. Public author disclosure: R&R. Journal: Management Science.",
+      "source_urls": [
+        "https://sites.google.com/site/joostdriessentilburguniversity/working-papers"
+      ],
+      "source_owner_names": [
+        "Joost Driessen"
+      ],
+      "first_seen": "2026-11-30",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-11-30T11:29:40.667530+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:3771261"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-11-30",
+          "source_url": "https://sites.google.com/site/joostdriessentilburguniversity/working-papers",
+          "source_accessed_at": "2026-11-30T11:29:40.667530+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-11-30",
+      "last_attempted": "2026-11-30",
+      "last_checked_at": "2026-11-30T11:29:40.667530+00:00",
+      "fields": [
+        "Other Management"
+      ],
+      "keywords": []
     }
   ],
   "counts": {
-    "strict_rr": 444,
-    "reject_and_resubmit": 63,
-    "displayed_total": 507,
+    "strict_rr": 451,
+    "reject_and_resubmit": 64,
+    "displayed_total": 515,
     "strict_by_journal": {
       "AMJ": 24,
       "AMR": 10,
       "ASQ": 20,
-      "OS": 60,
-      "SMJ": 83,
-      "MS": 247
+      "OS": 61,
+      "SMJ": 84,
+      "MS": 252
     },
     "reject_by_journal": {
       "AMJ": 0,
       "AMR": 0,
       "ASQ": 2,
-      "OS": 8,
+      "OS": 9,
       "SMJ": 10,
       "MS": 43
     }
@@ -19114,26 +19667,227 @@
   "source_pass_completed": true,
   "not_an_exhaustive_editorial_total": true,
   "weekly_refresh": {
-    "reviewed_on": "2026-11-27",
-    "mode": "individually_reviewed_workbook_source_increments",
+    "reviewed_on": "2026-11-30",
+    "mode": "fixed_private_master_22_journal_paper_review",
     "new_ids": [
-      "excel-20261127-e8617d4021b17f64",
-      "excel-20261127-f6e8da900c50ef53",
-      "am-websites-20261127-dc68e132d5837427",
-      "am-websites-20261127-eb5316bbed1e3a5f",
-      "am-websites-20261127-941c00ed1d3ec091",
-      "am-websites-20261127-7526b16150748d86",
-      "am-websites-20261127-5968f6dcfc98661f",
-      "am-websites-20261127-0bee10ab44a81ce2",
-      "am-websites-20261127-ce89abb6cf715561",
-      "am-websites-20261127-cabd2b5bc89d4d70",
-      "am-websites-20261127-53733772e3946a20",
-      "am-websites-20261127-446eb86aea87751c"
+      "weekly-20261130-7a9a57d6e35676ecb8",
+      "weekly-20261130-c8ae7df48354d014c2",
+      "weekly-20261130-1614962a6ea6e4cdec",
+      "weekly-20261130-5b200fb5b6099de4dc",
+      "weekly-20261130-d7c2ae91437a28942f",
+      "weekly-20261130-0b3ddf4074ad59c7da",
+      "weekly-20261130-2386a4aca028a0fcf1",
+      "weekly-20261130-71157c482077e470c6",
+      "weekly-20261130-fba8594d9451f2910e",
+      "weekly-20261130-c39ee16b8e73b0a3c2",
+      "weekly-20261130-66bd4db55321961ecd"
     ],
-    "new_strict_rr": 10,
-    "new_reject_and_resubmit": 2,
-    "complete_author_roster_scan": false,
+    "changed_ids": [
+      "management-rr-74a63d77cd3dbfab80",
+      "management-rr-9fa4bb8b5ed5976c41",
+      "management-rr-b9671470955bc85394",
+      "weekly-20261102-56fea6b84bbeefa6"
+    ],
+    "complete_scheduled_source_outcome_pass": true,
+    "all_author_bodies_successfully_read": false,
     "source_visit_dates_preserved": true,
     "unresolved_candidates_excluded": true
-  }
+  },
+  "decision_history": [
+    {
+      "id": "management-rr-74a63d77cd3dbfab80",
+      "canonical_paper_id": "management-rr-74a63d77cd3dbfab80",
+      "archived_on": "2026-11-30",
+      "reason": "Positive same-paper acceptance/publication/retirement; retained outside the current-revision-only item list. No failed-source deletion.",
+      "paper": {
+        "id": "management-rr-74a63d77cd3dbfab80",
+        "canonical_paper_id": "management-rr-74a63d77cd3dbfab80",
+        "title": "Payout Taxes Matter: The Financing R&D Mechanism",
+        "title_aliases": [],
+        "authors": [
+          "Gustav Martinsson",
+          "James R. Brown"
+        ],
+        "authors_complete": true,
+        "author_order_asserted": false,
+        "journal": "MS",
+        "journal_name": "Management Science",
+        "status": "Forthcoming",
+        "evidence_url": "https://sites.google.com/site/gusma1981",
+        "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2506669",
+        "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2506669",
+        "last_verified": "2026-11-30",
+        "reviewed_on": "2026-11-23",
+        "source_original_attempted_at": "2026-11-30T10:47:57.964914+00:00",
+        "fields": [
+          "Other Management"
+        ],
+        "keywords": [
+          "R D"
+        ],
+        "evidence_excerpt": "Paper: Payout Taxes Matter: The Financing R&D Mechanism. Public author disclosure: Forthcoming. Journal: Management Science.",
+        "reference_ids": [
+          "ssrn:2506669"
+        ],
+        "source_urls": [
+          "https://sites.google.com/site/gusma1981"
+        ],
+        "applicable_views": [
+          "finance",
+          "management"
+        ],
+        "decision_history": [
+          {
+            "journal": "MS",
+            "status": "R&R",
+            "title_at_disclosure": "Payout Taxes Matter: The Financing R&D Mechanism",
+            "source_url": "https://sites.google.com/site/gusma1981",
+            "last_verified_on": "2026-11-23",
+            "source_accessed_at": "2026-11-23T09:46:30.414897+00:00",
+            "evidence_excerpt": " R&D Mechanism R&R , Management Science .",
+            "decision_date": null
+          }
+        ],
+        "weekly_verification_history": [
+          {
+            "reviewed_on": "2026-11-30",
+            "source_url": "https://sites.google.com/site/gusma1981",
+            "source_accessed_at": "2026-11-30T10:47:57.964914+00:00",
+            "status": "Forthcoming",
+            "journal": "MS"
+          }
+        ],
+        "last_attempted": "2026-11-30",
+        "last_checked_at": "2026-11-30T10:47:57.964914+00:00"
+      }
+    },
+    {
+      "id": "management-rr-b9671470955bc85394",
+      "canonical_paper_id": "management-rr-b9671470955bc85394",
+      "archived_on": "2026-11-30",
+      "reason": "Positive same-paper acceptance/publication/retirement; retained outside the current-revision-only item list. No failed-source deletion.",
+      "paper": {
+        "id": "management-rr-b9671470955bc85394",
+        "canonical_paper_id": "management-rr-b9671470955bc85394",
+        "title": "Second-degree Price Discrimination: Theoretical Analysis, Experiment Design, and Empirical Estimation",
+        "title_aliases": [],
+        "authors": [
+          "Soheil Ghili",
+          "Nitish Jain",
+          "Ankur Garg",
+          "K. Sudhir"
+        ],
+        "authors_complete": true,
+        "author_order_asserted": false,
+        "journal": "MS",
+        "journal_name": "Management Science",
+        "status": "Accepted",
+        "evidence_url": "https://sites.google.com/view/soheil-ghili/research",
+        "paper_url": "https://sites.google.com/view/soheil-ghili/2pd",
+        "ssrn_url": "",
+        "last_verified": "2026-11-30",
+        "reviewed_on": "2026-11-23",
+        "source_original_attempted_at": "2026-11-30T10:52:00.786206+00:00",
+        "fields": [
+          "Other Management"
+        ],
+        "keywords": [],
+        "evidence_excerpt": "Paper: Second-degree Price Discrimination: Theoretical Analysis, Experiment Design, and Empirical Estimation. Public author disclosure: Accepted. Journal: Management Science.",
+        "reference_ids": [],
+        "source_urls": [
+          "https://sites.google.com/view/soheil-ghili/research"
+        ],
+        "applicable_views": [
+          "finance",
+          "management"
+        ],
+        "decision_history": [
+          {
+            "journal": "MS",
+            "status": "R&R",
+            "title_at_disclosure": "Second-degree Price Discrimination: Theoretical Analysis, Experiment Design, and Empirical Estimation",
+            "source_url": "https://sites.google.com/view/soheil-ghili/research",
+            "last_verified_on": "2026-11-23",
+            "source_accessed_at": "2026-11-23T13:01:58.130835+00:00",
+            "evidence_excerpt": "l Estimation , Revise and Resubmit, Management Science (with K. Sudhir, Nitish Jain, and Ankur Garg )",
+            "decision_date": null
+          }
+        ],
+        "weekly_verification_history": [
+          {
+            "reviewed_on": "2026-11-30",
+            "source_url": "https://sites.google.com/view/soheil-ghili/research",
+            "source_accessed_at": "2026-11-30T10:52:00.786206+00:00",
+            "status": "Accepted",
+            "journal": "MS"
+          }
+        ],
+        "last_attempted": "2026-11-30",
+        "last_checked_at": "2026-11-30T10:52:00.786206+00:00"
+      }
+    },
+    {
+      "id": "management-rr-9fa4bb8b5ed5976c41",
+      "canonical_paper_id": "management-rr-9fa4bb8b5ed5976c41",
+      "archived_on": "2026-11-30",
+      "reason": "Positive same-paper acceptance/publication/retirement; retained outside the current-revision-only item list. No failed-source deletion.",
+      "paper": {
+        "id": "management-rr-9fa4bb8b5ed5976c41",
+        "canonical_paper_id": "management-rr-9fa4bb8b5ed5976c41",
+        "title": "The Power of Initially Broad Generalizations for Second-Order Learning",
+        "title_aliases": [],
+        "authors": [
+          "Daniel Albert",
+          "Dirk Martignoni",
+          "Nicolaj Siggelkow"
+        ],
+        "authors_complete": true,
+        "author_order_asserted": false,
+        "journal": "OS",
+        "journal_name": "Organization Science",
+        "status": "Conditionally Accepted",
+        "evidence_url": "https://daniel-albert.com/",
+        "paper_url": "",
+        "ssrn_url": "",
+        "last_verified": "2026-11-30",
+        "reviewed_on": "2026-11-23",
+        "source_original_attempted_at": "2026-11-30T09:53:53.303912+00:00",
+        "fields": [
+          "Other Management"
+        ],
+        "keywords": [],
+        "evidence_excerpt": "Paper: The Power of Initially Broad Generalizations for Second-Order Learning. Public author disclosure: Conditionally Accepted. Journal: Organization Science.",
+        "reference_ids": [],
+        "source_urls": [
+          "https://daniel-albert.com/"
+        ],
+        "applicable_views": [
+          "management"
+        ],
+        "decision_history": [
+          {
+            "journal": "OS",
+            "status": "R&R",
+            "title_at_disclosure": "The Power of Initially Broad Generalizations for Second-Order Learning",
+            "source_url": "https://daniel-albert.com/",
+            "last_verified_on": "2026-11-23",
+            "source_accessed_at": "2026-11-23T14:12:24.179020+00:00",
+            "evidence_excerpt": "on Science 2nd R&R",
+            "decision_date": null
+          }
+        ],
+        "weekly_verification_history": [
+          {
+            "reviewed_on": "2026-11-30",
+            "source_url": "https://daniel-albert.com/",
+            "source_accessed_at": "2026-11-30T09:53:53.303912+00:00",
+            "status": "Conditionally Accepted",
+            "journal": "OS"
+          }
+        ],
+        "last_attempted": "2026-11-30",
+        "last_checked_at": "2026-11-30T09:53:53.303912+00:00"
+      }
+    }
+  ]
 }
