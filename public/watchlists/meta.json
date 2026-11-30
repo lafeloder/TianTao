@@ -5,8 +5,8 @@
   "articles": 4947,
   "author_name_groups": 8867,
   "author_identity_records": 11298,
-  "approved_homepages": 8515,
-  "homepages_scanned_this_run": 9562,
+  "approved_homepages": 8380,
+  "homepages_scanned_this_run": 9422,
   "journals": {
     "JF": {
       "status": "complete",
@@ -41,8 +41,8 @@
   },
   "schools": 50,
   "feeds_fetched": 21,
-  "review_queue": 506,
-  "schedule": "Weekly on Mondays at 06:15 UTC; actual execution is audited separately",
+  "review_queue": 577,
+  "schedule": "Weekly on Mondays (GitHub Actions; activation requires repository deployment)",
   "coverage_note": "Homepage coverage is partial. Name/affiliation identities are provisional. A fetched career feed is not an exhaustive vacancy search.",
   "linkedin_note": "Public LinkedIn evidence only. Automated LinkedIn crawling may be blocked; no signed-in or complete LinkedIn coverage is claimed.",
   "paper_sources_checked": 20088,
@@ -114,9 +114,9 @@
     ]
   },
   "author_homepage_coverage": {
-    "linked_authors": 8515,
+    "linked_authors": 8380,
     "author_rows": 8867,
-    "percent": 96.03,
+    "percent": 94.51,
     "basis": "Provisional normalized author name groups. Profile-only links and unreadable sources are separately flagged in the author audit; namesakes remain possible."
   },
   "rr_scan_summary": {
@@ -130,12 +130,12 @@
   },
   "ms_author_audit": {
     "author_name_groups": 5506,
-    "verified_homepages": 3698,
-    "profile_linked_homepages": 1622,
-    "linked_homepages": 5320,
-    "homepage_percent": 96.62,
+    "verified_homepages": 3361,
+    "profile_linked_homepages": 1931,
+    "linked_homepages": 5292,
+    "homepage_percent": 96.11,
     "searched_by_name": 4670,
-    "homepages_scanned_this_run": 4889,
+    "homepages_scanned_this_run": 4854,
     "basis": "Normalized author name groups from MS publications. Publication/affiliation matches and profile-only links are reported separately; namesakes remain provisional."
   },
   "ms_rr_scan_summary": {
@@ -156,9 +156,9 @@
     "MS": 252
   },
   "finance_top5_author_homepage_coverage": {
-    "linked_authors": 4076,
+    "linked_authors": 3968,
     "author_rows": 4301,
-    "percent": 94.77,
+    "percent": 92.26,
     "basis": "Normalized author name groups with publications in JF, JFE, RFS, JFQA or RF; homepage eligibility must match a publication in those journals."
   },
   "rr_last_run": "2026-11-30",
@@ -241,7 +241,7 @@
     "duplicate_title_variants_excluded": 1,
     "audit_file": "rof-alias-rescan-audit.json"
   },
-  "research_pages_scanned_this_run": 8251,
+  "research_pages_scanned_this_run": 8429,
   "postdocs_last_run": "2026-11-30",
   "reject_resubmit_counts_by_journal": {
     "JF": 24,

@@ -1,6 +1,6 @@
 {
   "record_key": "authors",
-  "record_count": 11318,
+  "record_count": 12111,
   "record_shards": [
     "homepages/part-001.json.gz",
     "homepages/part-002.json.gz",
@@ -13,7 +13,8 @@
     "homepages/part-009.json.gz",
     "homepages/part-010.json.gz",
     "homepages/part-011.json.gz",
-    "homepages/part-012.json.gz"
+    "homepages/part-012.json.gz",
+    "homepages/part-013.json.gz"
   ],
   "metadata": {}
 }
