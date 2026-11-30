@@ -509,6 +509,7 @@ def main():
     parser.add_argument('--as-of',default=dt.date.today().isoformat())
     parser.add_argument('--discover-limit',type=int,default=30)
     parser.add_argument('--skip-feeds',action='store_true')
+    parser.add_argument('--skip-postdocs',action='store_true',help='Do not fetch or update retired vacancy sources, school feeds or postdoc exports')
     parser.add_argument('--skip-discovery',action='store_true')
     parser.add_argument('--fixed-author-list',action='store_true')
     args=parser.parse_args();today=args.as_of
@@ -524,16 +525,18 @@ def main():
         homes=listed_homepages(homes,watchlist['authors'])
     state=load('discovery-state.json',{})
     queue=load('review-queue.json',{'items':[]})['items']
-    urls={a['url'] for a in homes if a.get('approved')} | {j['source_url'] for j in jobs['items']}
+    urls={a['url'] for a in homes if a.get('approved')}
+    if not args.skip_postdocs:
+        urls|={j['source_url'] for j in jobs['items']}
     urls|={p['evidence_url'] for p in rr['items'] if p.get('evidence_url','').startswith('https://')
            and p.get('journal') in JOURNAL_NAMES}
-    if not args.skip_feeds:
+    if not args.skip_feeds and not args.skip_postdocs:
         urls|={s['career_url'] for s in schools['schools']}
     results={}
     with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:
         for url,body,error in pool.map(safe_get,sorted(urls)):
             results[url]=(body,error)
-    report={'attempted_on':today,'sources':[]}
+    report={'attempted_on':today,'sources':[],'postdoc_refresh_enabled':not args.skip_postdocs}
     for url,(body,error) in results.items():
         report['sources'].append({'url':url,'result':'failed' if error else 'fetched','error':error})
     author_links={}
@@ -608,7 +611,7 @@ def main():
             else:
                 paper['verification_status']='needs_recheck' if paper.get('last_verified') else 'reference_only'
                 paper['verification']='Previously reported status; latest primary parsing incomplete'
-    for job in jobs['items']:
+    for job in ([] if args.skip_postdocs else jobs['items']):
         if 'econjobmarket.org' in job['source_url'] or 'openpostdoc.org' in job['source_url']:
             # A listing-page date belongs to a specific card, never to all jobs.
             # These records are updated by the structured provider adapter.
@@ -628,7 +631,7 @@ def main():
             if deadline:job['deadline']=deadline
             job['status']=job_status(job,text,today);job['last_verified']=today
     for school in schools['schools']:
-        if args.skip_feeds:
+        if args.skip_feeds or args.skip_postdocs:
             continue
         body,error=results.get(school['career_url'],('','not attempted'))
         school['feed_status']='failed' if error else 'fetched (limited HTML scan)'
@@ -648,11 +651,14 @@ def main():
                                           {normalize(a['name']) for a in homes if a.get('approved')}))
     # Keep stable historical identities; retain failed-source evidence dates.
     queue=merge_review_queue(queue)
-    save('rr.json',rr);save('postdocs.json',jobs);save('homepages.json',{'authors':homes})
-    save('schools.json',schools);save('discovery-state.json',state)
+    save('rr.json',rr);save('homepages.json',{'authors':homes})
+    if not args.skip_postdocs:
+        save('postdocs.json',jobs);save('schools.json',schools)
+    save('discovery-state.json',state)
     save('review-queue.json',{'updated_on':today,'items':queue});save('run-report.json',report)
     names={normalize(a['name']) for a in universe}
-    meta={**load('meta.json',{}),'last_run':today,'rr_last_run':today,'publication_window_start':corpus.get('window_start',''),
+    prior_meta=load('meta.json',{})
+    meta={**prior_meta,'last_run':prior_meta.get('last_run',today) if args.skip_postdocs else today,'rr_last_run':today,'publication_window_start':corpus.get('window_start',''),
           'publication_window_end':corpus.get('window_end',''),'articles':len(corpus['works']),
           'author_name_groups':len(names),'author_identity_records':len(universe),
           'approved_homepages':homepage_coverage(universe,homes,corpus)['linked_authors'],
@@ -671,9 +677,9 @@ def main():
     save('ms-author-ledger.json',ms_ledger)
     save('meta.json',meta)
     public=ROOT/'public'/'watchlists';public.mkdir(parents=True,exist_ok=True)
-    for name in ['rr','postdocs','meta','schools']:
+    for name in (['rr','meta'] if args.skip_postdocs else ['rr','postdocs','meta','schools']):
         (public/(name+'.json')).write_text((DATA/(name+'.json')).read_text(encoding='utf-8'),encoding='utf-8')
-    for name in ['rr','postdocs']:
+    for name in (['rr'] if args.skip_postdocs else ['rr','postdocs']):
         save('history/'+today+'-'+name+'.json',load(name+'.json',{}))
     print(json.dumps({k:meta[k] for k in ['articles','author_name_groups','approved_homepages','homepages_scanned_this_run','feeds_fetched','review_queue']}))
 

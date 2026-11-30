@@ -7,7 +7,7 @@ import type { BasePageConfig } from '@/types/page';
 export const dynamic = 'force-static';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const slugs = new Set(['', 'Top5RR', 'EuropePostdocs']);
+  const slugs = new Set(['', 'Top5RR']);
 
   for (const item of getConfig().navigation) {
     if (item.type !== 'page' || item.target === 'about' || slugs.has(item.target)) continue;
