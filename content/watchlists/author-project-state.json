@@ -1,27 +1,26 @@
 {
-  "updated_on": "2026-11-23",
-  "status": "weekly_references_updated_full_author_audit_incomplete",
+  "updated_on": "2026-11-30",
+  "status": "partial_reference_refresh_full_author_audit_incomplete",
   "author_scope": {
     "membership_policy": "Preserve current saved12294-group roster, including original10762 groups and1532 previously approved ten-year supplement groups. No roster rebuild or expansion in this run.",
     "saved_name_groups": 12294,
     "workbook_identity_rows": 12295,
-    "linked_webpage_rows": 11088,
-    "unresolved_website_rows": 1207,
+    "linked_webpage_rows": 11090,
+    "unresolved_website_rows": 1205,
     "publication_window": "2021-10-13 to 2026-10-13",
     "publication_corpus_refreshed": false
   },
   "workbook": {
-    "library_file_id": "libfile_2ab0f8a976908191b02144892ce72f6e",
-    "file_id": "file_0000000091f081f6a19112c317992d3c",
     "file_name": "Top5_Authors_Websites_RR.xlsx",
-    "version": 7,
+    "version": 8,
     "author_rows": 12295,
+    "linked_webpage_rows": 11090,
+    "unresolved_websites": 1205,
     "rr_paper_columns": 8,
     "ssrn_columns": 8,
-    "paper_author_associations": 1808,
+    "paper_author_associations": 1888,
     "saved_before_website_publication": true,
-    "all_homepages_and_rr_complete": false,
-    "supplemental_rr_review_note": "Version7 synchronizes current approved records and the previously approved ten-year supplement. URL presence and name-based paper associations do not establish complete ownership or current decision verification."
+    "all_homepages_and_rr_complete": false
   },
   "source_attempts": {
     "checked_on": "2026-11-16",
@@ -43,63 +42,31 @@
     }
   },
   "completed": [
-    "Complete fresh reference pagination:ChenYang76rows;OpenPostdoc4280records across44pages;EJM489records across16pages.",
-    "Current same-scope provider-ID coverage76/76,70/70,97/97 withmissing0; reviewed scope exclusions retained.",
-    "Fifteen new employer-reviewed vacancies;14 old open records closed to new applications. Distinct Warwick employer references528 and621 retained separately.",
-    "Current employer application routes and deadlines supersede misleading cross-post metadata; all original reference IDs preserved.",
-    "Workbook version7 saved and rendered before publication;12295rows,8RR columns and8SSRN columns, two Meng Gao identities distinct."
+    "Author workbookversion8 saved:12295identityrows,11090webpage links,1205unresolved. Eight pairedRR/SSRNcolumns; two MengGao researchers separate.",
+    "Eighteen employer-reviewed vacancy additions and sixteen existing application closures."
   ],
   "remaining": [
-    "1207 saved author rows lack a preferred webpage URL in the approved expanded roster.",
-    "Whole-roster ownership audit and current R&R body coverage remain incomplete. Latest complete original-roster source acquisition remains dated16November; this run only rechecked reference sources.",
-    "The blocked JunE.Li source was followed through a coauthor page andSSRN; current journal decision not newly established, so prior evidence date retained.",
-    "No rolling publication-author corpus rebuild or expanded-ten-year complete scan was performed in this run."
+    "Published complete reference snapshots retain23November2026checked dates. Complete current snapshots and ten OpenPostdoc cross-post identifier links require renewed verification; no fresh full-coverage claim is made.",
+    "Two primary paper reviews await website paper-dataset publication. Publisher-confirmed publication supersedes the olderJF R&R title.",
+    "Expanded-roster ownership and source-by-sourceR&R review remain incomplete;1205worksheet rows lack preferred webpages.",
+    "BlockedJunE.Li source retains previous decision evidence date; alternatives did not establish a current superseding decision."
   ],
+  "latest_targeted_source_check": {
+    "checked_on": "2026-11-30",
+    "unique_urls": 41,
+    "read": 40,
+    "failed": 1,
+    "full_author_roster_scan": false,
+    "whole_roster_ownership_audit_complete": false
+  },
+  "followup_audit": "weekly-audit-2026-11-30.json",
   "resume": {
     "read": [
-      "scripts/watchlists/README.md",
+      "AGENTS.md",
+      "content/watchlists/weekly-audit-2026-11-30.json",
       "content/watchlists/author-watchlist.json",
-      "content/watchlists/weekly-audit-2026-10-26.json",
       "content/watchlists/author-identity-resolutions.json"
     ],
-    "rule": "Start with current GitHub main and its AGENTS.md. Preserve the user-restored complete interface. Resume source/identity gaps using actual evidence; keep two Meng Gao identities separate and preserve published/accepted decisions. Never treat blank R&R as verified none.",
-    "prior_checkpoint_date": "2026-10-12",
-    "old_environment_error_resolved": true
-  },
-  "current_run": "Complete fresh reference pagination and individual review of all new vacancy candidates; targeted39read/1failed paper reference source check. No new public papers or journal decision changes. Existing Finance/Economics data, original site and interface retained.",
-  "followup_audit": "weekly-audit-2026-11-23.json",
-  "source_followup_checkpoint_preserved_from_commit": "aa667d0be73360bdddb09e41d7d4c7881d4271c3",
-  "previous_complete_source_attempts": {
-    "checked_on": "2026-11-09",
-    "network_attempts": 20661,
-    "network_unique_urls": 20661,
-    "results": {
-      "fetched": 18794,
-      "failed": 1867
-    },
-    "prior_week_body_cache_reads": 0,
-    "checkpoint_complete": true,
-    "note": "Fresh complete fixed-roster acquisition using main refresh.py and its shared JOURNAL_PATTERNS. Failed sources remain failures; blank URLs remain missing. Parsed source snapshots and coauthor screens are not extra network visits, and a fetched URL is not proof of complete research content.",
-    "focus_sources": 51,
-    "focus_main_snapshots_reused": 17,
-    "additional_focus_network_visits": 34,
-    "network_count_scope": "Complete original fixed-roster acquisition plus three fresh requests for the two upstream-repaired profiles and linked CV; other focus visits and saved-snapshot reuse remain separately counted.",
-    "concurrent_roster_repair_source_rechecks": 3,
-    "preferred_url_results": {
-      "fetched": 9556,
-      "missing_url": 404,
-      "failed": 802
-    }
-  },
-  "latest_targeted_source_check": {
-    "checked_on": "2026-11-23",
-    "scope": "Complete40-source-URL set linked by ChenYang reference76rows",
-    "read": 39,
-    "failed": 1,
-    "fallback_followup": true,
-    "full_author_roster_scan": false,
-    "new_papers": 0,
-    "decision_changes": 0,
-    "reviewed_parser_exclusions": 6
+    "rule": "Preserve the full established interface and roster. Reconcile complete fresh provider IDs before claiming current full coverage. Incorporate primary paper reviews and owned-homepage corrections from the factual audit. Preserve separate MengGao identities and all published/accepted decisions."
   }
 }

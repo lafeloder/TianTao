@@ -77,7 +77,8 @@
         }
       ],
       "reference_checked_on": "2026-11-23",
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-7a712706-2141-46e2-8896-4b3b34f34aa4",
@@ -117,7 +118,8 @@
           "reported_status": "closed"
         }
       ],
-      "last_attempted": "2026-11-16"
+      "last_attempted": "2026-11-16",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-4f17283b-8b8e-4fad-8af8-d4fc5c40fb6f",
@@ -157,7 +159,8 @@
           "reported_status": "confirmed_open"
         }
       ],
-      "last_attempted": "2026-11-16"
+      "last_attempted": "2026-11-16",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-fa64d717-f2ad-4fd9-95b2-852782e5ab19",
@@ -196,7 +199,8 @@
           "reported_status": "confirmed_open"
         }
       ],
-      "last_attempted": "2026-11-16"
+      "last_attempted": "2026-11-16",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "supplement-rwi-70200-09-26",
@@ -226,7 +230,8 @@
       "search_status": "Accepting applications",
       "reference_ids": [],
       "source_reports": [],
-      "last_attempted": "2026-11-16"
+      "last_attempted": "2026-11-16",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12724",
@@ -288,7 +293,8 @@
       "last_attempted": "2026-11-16",
       "application_status_verified_on": "2026-11-16",
       "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit.",
-      "source_search_status_raw": "Accepting applications"
+      "source_search_status_raw": "Accepting applications",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12741",
@@ -354,7 +360,8 @@
       "last_attempted": "2026-11-16",
       "application_status_verified_on": "2026-11-16",
       "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit.",
-      "source_search_status_raw": "Accepting applications"
+      "source_search_status_raw": "Accepting applications",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12781",
@@ -430,7 +437,8 @@
         }
       ],
       "reference_checked_on": "2026-11-23",
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12665",
@@ -514,7 +522,8 @@
         }
       ],
       "reference_checked_on": "2026-11-23",
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12806",
@@ -593,7 +602,8 @@
       "last_attempted": "2026-11-16",
       "application_status_verified_on": "2026-11-16",
       "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit.",
-      "source_search_status_raw": "Accepting applications"
+      "source_search_status_raw": "Accepting applications",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12552",
@@ -676,7 +686,8 @@
         }
       ],
       "reference_checked_on": "2026-11-23",
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-516d9299-887b-4948-b1db-cb0d1a3be57a",
@@ -715,7 +726,8 @@
           "reported_status": "confirmed_open"
         }
       ],
-      "last_attempted": "2026-11-16"
+      "last_attempted": "2026-11-16",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "supplement-gustave-eiffel-fiizu-2026",
@@ -746,7 +758,8 @@
       "search_status": "Accepting applications",
       "reference_ids": [],
       "source_reports": [],
-      "last_attempted": "2026-11-16"
+      "last_attempted": "2026-11-16",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12699",
@@ -824,7 +837,8 @@
       "reference_checked_on": "2026-11-23",
       "last_attempted": "2026-11-16",
       "application_status_verified_on": "2026-11-16",
-      "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit."
+      "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit.",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-d270ba6e-0e4d-44bd-a8e8-5a9b7c379260",
@@ -865,7 +879,7 @@
       ],
       "deadline_at": "2026-11-19T12:00:00+00:00",
       "last_attempted": "2026-11-16",
-      "closure_reason": "Application deadline passed; not evidence that the vacancy is filled."
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-ed499b97-ce7f-413d-9132-0af159b1e794",
@@ -905,7 +919,7 @@
       ],
       "deadline_at": "2026-11-19T12:00:00+00:00",
       "last_attempted": "2026-11-16",
-      "closure_reason": "Application deadline passed; not evidence that the vacancy is filled."
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12692",
@@ -996,7 +1010,8 @@
         "secondary_source": "OpenPostdoc closed label",
         "preferred_source": "https://econjobmarket.org/positions/12692",
         "preferred_evidence": "Current full individual employer-submitted EJM page explicitly says accepting applications, with a future application deadline. A closed board card is not substituted for the primary application state."
-      }
+      },
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12628",
@@ -1085,7 +1100,8 @@
         "secondary_source": "OpenPostdoc closed label",
         "preferred_source": "https://econjobmarket.org/positions/12628",
         "preferred_evidence": "Current full individual employer-submitted EJM page explicitly says accepting applications, with a future application deadline. A closed board card is not substituted for the primary application state."
-      }
+      },
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12803",
@@ -1163,7 +1179,8 @@
       "last_attempted": "2026-11-16",
       "reference_checked_on": "2026-11-23",
       "application_status_verified_on": "2026-11-16",
-      "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit."
+      "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit.",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12786",
@@ -1178,7 +1195,7 @@
       ],
       "fit": "Political economy research in the CERGIC centre; no compulsory teaching, with optional teaching possible.",
       "deadline": "2026-11-25",
-      "status": "open",
+      "status": "closed",
       "duration": "2 years",
       "start": "2027-09-01",
       "salary": "EUR 2,900 gross per month",
@@ -1241,7 +1258,9 @@
       "reference_checked_on": "2026-11-23",
       "last_attempted": "2026-11-16",
       "application_status_verified_on": "2026-11-16",
-      "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit."
+      "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit.",
+      "reference_status_checked_on": "2026-11-30",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12634",
@@ -1256,7 +1275,7 @@
       ],
       "fit": "Finance research with priority for financial intermediation and macro finance; other finance applicants are considered.",
       "deadline": "2026-11-26",
-      "status": "open",
+      "status": "closed",
       "duration": "Continuing/permanent",
       "start": "Flexible",
       "salary": "EUR 60,000–75,000 gross per year",
@@ -1312,7 +1331,9 @@
       "reference_checked_on": "2026-11-23",
       "last_attempted": "2026-11-16",
       "application_status_verified_on": "2026-11-16",
-      "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit."
+      "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit.",
+      "reference_status_checked_on": "2026-11-30",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12764",
@@ -1327,7 +1348,7 @@
       ],
       "fit": "ERC and other funded research fellowships in economics, including beliefs, information, markets and public policy.",
       "deadline": "2026-11-27",
-      "status": "open",
+      "status": "closed",
       "duration": "2 years",
       "start": "Flexible",
       "salary": "Not stated",
@@ -1396,7 +1417,9 @@
         "secondary_source": "OpenPostdoc closed label",
         "preferred_source": "https://econjobmarket.org/positions/12764",
         "preferred_evidence": "Current full individual employer-submitted EJM page explicitly says accepting applications, with a future application deadline. A closed board card is not substituted for the primary application state."
-      }
+      },
+      "reference_status_checked_on": "2026-11-30",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12727",
@@ -2256,7 +2279,8 @@
           "checked_on": "2026-10-12"
         }
       ],
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12507",
@@ -2304,7 +2328,8 @@
           "checked_on": "2026-10-19"
         }
       ],
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12506",
@@ -2352,7 +2377,8 @@
           "checked_on": "2026-10-19"
         }
       ],
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12473",
@@ -2427,7 +2453,8 @@
         }
       ],
       "reference_checked_on": "2026-11-23",
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12502",
@@ -2470,7 +2497,8 @@
           "checked_on": "2026-10-12"
         }
       ],
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12504",
@@ -2523,7 +2551,8 @@
           "checked_on": "2026-10-26"
         }
       ],
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12477",
@@ -2594,7 +2623,8 @@
         }
       ],
       "reference_checked_on": "2026-11-23",
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12525",
@@ -2658,7 +2688,8 @@
         }
       ],
       "reference_checked_on": "2026-11-09",
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12526",
@@ -2722,7 +2753,8 @@
         }
       ],
       "reference_checked_on": "2026-11-09",
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12500",
@@ -2786,7 +2818,8 @@
         }
       ],
       "reference_checked_on": "2026-11-09",
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12517",
@@ -2856,7 +2889,8 @@
         }
       ],
       "reference_checked_on": "2026-11-16",
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12531",
@@ -2925,7 +2959,8 @@
         }
       ],
       "reference_checked_on": "2026-11-23",
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12509",
@@ -2994,7 +3029,8 @@
         }
       ],
       "reference_checked_on": "2026-11-23",
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12508",
@@ -3063,7 +3099,8 @@
         }
       ],
       "reference_checked_on": "2026-11-23",
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12332",
@@ -3132,7 +3169,8 @@
         }
       ],
       "reference_checked_on": "2026-11-23",
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12542",
@@ -3202,7 +3240,8 @@
         }
       ],
       "reference_checked_on": "2026-11-23",
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-622b286f-81b7-498f-8dee-fd71f865a98b",
@@ -3241,7 +3280,8 @@
           "reported_status": "closed"
         }
       ],
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-1b739281-3ac8-4cd7-be27-d25507cc2651",
@@ -3280,7 +3320,8 @@
           "reported_status": "closed"
         }
       ],
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12551",
@@ -3373,7 +3414,8 @@
         }
       ],
       "reference_checked_on": "2026-11-23",
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-d67a07ce-1b78-499d-8085-445f9fed4d3a",
@@ -3412,7 +3454,8 @@
           "reported_status": "closed"
         }
       ],
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12543",
@@ -3505,7 +3548,8 @@
         }
       ],
       "reference_checked_on": "2026-11-23",
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12611",
@@ -3575,7 +3619,8 @@
         }
       ],
       "reference_checked_on": "2026-11-23",
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-229ab673-5832-4a0e-bd8a-ff7fd7b7101b",
@@ -3614,7 +3659,8 @@
           "reported_status": "closed"
         }
       ],
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12513",
@@ -3700,7 +3746,8 @@
         }
       ],
       "reference_checked_on": "2026-11-23",
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-bf5d299b-4c59-4480-9192-843d858c8a7c",
@@ -3766,7 +3813,8 @@
       "last_attempted": "2026-11-16",
       "verification": "Official source checked; availability labelled separately",
       "reference_ids": [],
-      "source_reports": []
+      "source_reports": [],
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "frankfurt-finance-2026",
@@ -3889,7 +3937,8 @@
         }
       ],
       "last_attempted": "2026-11-02",
-      "reference_checked_on": "2026-11-23"
+      "reference_checked_on": "2026-11-23",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-da4059b0-4381-4612-b83d-f5f63a6231f7",
@@ -3960,7 +4009,8 @@
         }
       ],
       "last_attempted": "2026-11-02",
-      "reference_checked_on": "2026-11-23"
+      "reference_checked_on": "2026-11-23",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-f4b7efed-2d30-41c8-a101-ef03ce31e3f2",
@@ -3977,7 +4027,7 @@
       ],
       "fit": "Economics",
       "deadline": "2026-11-30",
-      "status": "open",
+      "status": "closed",
       "duration": "Up to 4 years",
       "start": "September 2027, flexible",
       "salary": "Not stated",
@@ -4030,7 +4080,9 @@
       "application_status_verified_on": "2026-11-16",
       "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit.",
       "source_search_status_raw": "",
-      "search_status": "Accepting applications"
+      "search_status": "Accepting applications",
+      "reference_status_checked_on": "2026-11-30",
+      "closure_reason": "Fresh recruiter status no longer accepts new EJM applications. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12859",
@@ -4132,7 +4184,7 @@
       ],
       "fit": "Postdoctoral Scholar Various fields Labor; Demographic Economics • Public Economics • Applied microeconomics",
       "deadline": "2026-11-27",
-      "status": "open",
+      "status": "closed",
       "duration": "3 years",
       "start": "Summer 2027, flexible",
       "salary": "GBP 39,424–47,779 annually",
@@ -4178,7 +4230,9 @@
       "reference_checked_on": "2026-11-23",
       "application_status_verified_on": "2026-11-16",
       "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit.",
-      "source_search_status_raw": "Duration: 3 years Accepting applications"
+      "source_search_status_raw": "Duration: 3 years Accepting applications",
+      "reference_status_checked_on": "2026-11-30",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12849",
@@ -4242,7 +4296,8 @@
       "reference_checked_on": "2026-11-23",
       "application_status_verified_on": "2026-11-16",
       "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit.",
-      "source_search_status_raw": "Duration: 3 years Accepting applications"
+      "source_search_status_raw": "Duration: 3 years Accepting applications",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12844",
@@ -4306,7 +4361,8 @@
       "reference_checked_on": "2026-11-23",
       "application_status_verified_on": "2026-11-16",
       "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit.",
-      "source_search_status_raw": "(12844) Postdoctoral Researcher (f/m/d) for the ifo Center for International Economics Munich, Germany. Starts 2027-10-0"
+      "source_search_status_raw": "(12844) Postdoctoral Researcher (f/m/d) for the ifo Center for International Economics Munich, Germany. Starts 2027-10-0",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12809",
@@ -4368,7 +4424,8 @@
       ],
       "last_attempted": "2026-11-02",
       "reference_checked_on": "2026-11-23",
-      "source_search_status_raw": "Duration: 2 years Accepting applications"
+      "source_search_status_raw": "Duration: 2 years Accepting applications",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-ba77a8ba-3363-4b46-b7bd-d7ab2d4c5017",
@@ -4407,7 +4464,8 @@
           "reported_status": "confirmed_open"
         }
       ],
-      "last_attempted": "2026-11-16"
+      "last_attempted": "2026-11-16",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-2c8ce5be-317d-4208-a033-008dba2a6935",
@@ -4455,7 +4513,8 @@
       "last_attempted": "2026-11-16",
       "deadline_at": "2026-11-13T16:00:00+02:00",
       "reference_checked_on": "2026-11-09",
-      "deadline_authority": "official_employer"
+      "deadline_authority": "official_employer",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-dd6a95cf-6495-4ff5-9c5e-c75a52f1b4bc",
@@ -4523,7 +4582,8 @@
       "verification": "Official CBS individual advert checked: doctoral qualification, Copenhagen location, research remit, application route and closing date.",
       "notes": "Related field: political economy, explicitly identified rather than classified as core banking/finance.",
       "reference_ids": [],
-      "source_reports": []
+      "source_reports": [],
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "cbs-greenworlds-2026",
@@ -4553,7 +4613,8 @@
       "verification": "Official CBS individual advert checked: doctoral qualification, Copenhagen location, research remit, application route and closing date.",
       "notes": "Related field: political economy, explicitly identified rather than classified as core banking/finance.",
       "reference_ids": [],
-      "source_reports": []
+      "source_reports": [],
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-f6523113-eaab-4161-880d-789ac4a7b277",
@@ -4760,7 +4821,7 @@
       ],
       "fit": "Social Science",
       "deadline": "2026-11-30",
-      "status": "open",
+      "status": "closed",
       "duration": "2 years initially; possible 3+1 year extensions",
       "start": "Flexible; doctorate required by September 2027",
       "salary": "TV-L EG 13",
@@ -4808,7 +4869,9 @@
       "application_status_verified_on": "2026-11-16",
       "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit.",
       "source_search_status_raw": "",
-      "search_status": "Accepting applications"
+      "search_status": "Accepting applications",
+      "reference_status_checked_on": "2026-11-30",
+      "closure_reason": "Fresh recruiter status no longer accepts new EJM applications. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-ea314678-b02e-4adb-9dae-eb3c440f2f9e",
@@ -4825,7 +4888,7 @@
       ],
       "fit": "Economics",
       "deadline": "2026-11-27",
-      "status": "open",
+      "status": "closed",
       "duration": "2 years",
       "start": "No later than September 2027",
       "salary": "Not stated",
@@ -4873,7 +4936,9 @@
       "application_status_verified_on": "2026-11-16",
       "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit.",
       "source_search_status_raw": "",
-      "search_status": "Accepting applications"
+      "search_status": "Accepting applications",
+      "reference_status_checked_on": "2026-11-30",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-057172a5-df98-4e5b-ba88-6f41f3e88bf0",
@@ -4939,7 +5004,8 @@
       "application_status_verified_on": "2026-11-16",
       "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit.",
       "source_search_status_raw": "",
-      "search_status": "Reviewing applications"
+      "search_status": "Reviewing applications",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-b496b556-7593-4eec-8c02-e9c9d88a92ec",
@@ -5004,7 +5070,8 @@
       "application_status_verified_on": "2026-11-16",
       "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit.",
       "source_search_status_raw": "",
-      "search_status": "Accepting applications"
+      "search_status": "Accepting applications",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-8ffc7455-d491-4e8d-912a-835432ab29ac",
@@ -5071,7 +5138,8 @@
         }
       ],
       "last_attempted": "2026-11-02",
-      "reference_checked_on": "2026-11-23"
+      "reference_checked_on": "2026-11-23",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-177eef43-e441-412e-a658-c3dcf4ae2e4a",
@@ -5089,7 +5157,7 @@
       ],
       "fit": "Economics",
       "deadline": "2026-11-27",
-      "status": "open",
+      "status": "closed",
       "duration": "2 years",
       "start": "Not stated",
       "salary": "GBP 39,424–47,779 annually",
@@ -5111,7 +5179,9 @@
           "reported_status": "confirmed_open"
         }
       ],
-      "last_attempted": "2026-11-16"
+      "last_attempted": "2026-11-16",
+      "reference_status_checked_on": "2026-11-30",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12951",
@@ -5249,7 +5319,7 @@
       ],
       "fit": "Economics / finance postdoctoral research; full employer advert reviewed.",
       "deadline": "2027-01-31",
-      "status": "open",
+      "status": "closed",
       "duration": "2 years",
       "start": "Flexible",
       "salary": "Not stated",
@@ -5293,7 +5363,9 @@
       "reference_checked_on": "2026-11-23",
       "last_attempted": "2026-11-16",
       "application_status_verified_on": "2026-11-16",
-      "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit."
+      "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit.",
+      "reference_status_checked_on": "2026-11-30",
+      "closure_reason": "Fresh recruiter status no longer accepts new EJM applications. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12936",
@@ -5532,7 +5604,8 @@
       "reference_checked_on": "2026-11-23",
       "last_attempted": "2026-11-16",
       "application_status_verified_on": "2026-11-16",
-      "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit."
+      "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit.",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12940",
@@ -5611,7 +5684,7 @@
       ],
       "fit": "Economics / finance postdoctoral research; full employer advert reviewed.",
       "deadline": "2026-11-30",
-      "status": "open",
+      "status": "closed",
       "duration": "24 months",
       "start": "Flexible",
       "salary": "Not stated",
@@ -5660,7 +5733,9 @@
       "reference_checked_on": "2026-11-23",
       "last_attempted": "2026-11-16",
       "application_status_verified_on": "2026-11-16",
-      "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit."
+      "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit.",
+      "reference_status_checked_on": "2026-11-30",
+      "closure_reason": "Fresh recruiter status no longer accepts new EJM applications. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12928",
@@ -5675,7 +5750,7 @@
       ],
       "fit": "Economics / finance postdoctoral research; full employer advert reviewed.",
       "deadline": "2026-11-25",
-      "status": "open",
+      "status": "closed",
       "duration": "2 years initially; possible 3-year extension plus a further year",
       "start": "Flexible",
       "salary": "Not stated",
@@ -5712,7 +5787,9 @@
       "reference_checked_on": "2026-11-23",
       "last_attempted": "2026-11-16",
       "application_status_verified_on": "2026-11-16",
-      "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit."
+      "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit.",
+      "reference_status_checked_on": "2026-11-30",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12934",
@@ -5769,7 +5846,8 @@
       "reference_checked_on": "2026-11-23",
       "last_attempted": "2026-11-16",
       "application_status_verified_on": "2026-11-16",
-      "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit."
+      "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit.",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12896",
@@ -5843,7 +5921,7 @@
       ],
       "fit": "Economics / finance postdoctoral research; full employer advert reviewed.",
       "deadline": "2026-11-30",
-      "status": "open",
+      "status": "closed",
       "duration": "2 years",
       "start": "2027-01-01",
       "salary": "Not stated",
@@ -5897,7 +5975,9 @@
       "reference_checked_on": "2026-11-23",
       "last_attempted": "2026-11-16",
       "application_status_verified_on": "2026-11-16",
-      "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit."
+      "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit.",
+      "reference_status_checked_on": "2026-11-30",
+      "closure_reason": "Fresh recruiter status no longer accepts new EJM applications. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12871",
@@ -5952,7 +6032,8 @@
       "application_status": "accepting",
       "recruitment_status": "Accepting applications",
       "reference_checked_on": "2026-11-23",
-      "last_attempted": "2026-11-02"
+      "last_attempted": "2026-11-02",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-c322090d-82df-4cc4-8500-517d89167d9c",
@@ -5990,7 +6071,7 @@
         }
       ],
       "last_attempted": "2026-11-16",
-      "closure_reason": "Application deadline passed; not evidence that the vacancy is filled."
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12971",
@@ -6419,7 +6500,7 @@
       ],
       "fit": "Household finance, macroeconomics, family and demographic economics.",
       "deadline": "2026-11-30",
-      "status": "open",
+      "status": "closed",
       "duration": "4 years",
       "start": "2027-08-01",
       "salary": "Not stated",
@@ -6429,7 +6510,7 @@
       "last_verified": "2026-11-16",
       "first_seen": "2026-11-09",
       "verification": "Individual full employer advert reviewed for doctorate, European location, research scope, contract and application route.",
-      "search_status": "Accepting applications",
+      "search_status": "Reviewing applications",
       "notes": "25% teaching; research on housing, wealth and fertility.",
       "reference_ids": [
         "ejm:12985",
@@ -6456,7 +6537,12 @@
       "reference_checked_on": "2026-11-23",
       "last_attempted": "2026-11-16",
       "application_status_verified_on": "2026-11-16",
-      "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit."
+      "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit.",
+      "reference_status_checked_on": "2026-11-30",
+      "closure_reason": "Fresh recruiter status no longer accepts new EJM applications. Not evidence that the position is filled.",
+      "recruitment_status": "Reviewing applications",
+      "recruitment_status_checked_on": "2026-11-30",
+      "vacancy_state": "reviewing_applications"
     },
     {
       "id": "ejm-12989",
@@ -6471,7 +6557,7 @@
       ],
       "fit": "Income and wealth inequality; explicitly described as postdoctoral research.",
       "deadline": "2026-11-27",
-      "status": "open",
+      "status": "closed",
       "duration": "24 months",
       "start": "Flexible",
       "salary": "44,143 to 52,749 GBP",
@@ -6501,7 +6587,9 @@
       "reference_checked_on": "2026-11-23",
       "last_attempted": "2026-11-16",
       "application_status_verified_on": "2026-11-16",
-      "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit."
+      "weekly_recheck_basis": "Current-week full individual employer-advert snapshot reparsed; own title, doctorate requirement and application-state header matched. This saved-snapshot reparse is not another network visit.",
+      "reference_status_checked_on": "2026-11-30",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12968",
@@ -6544,7 +6632,8 @@
         }
       ],
       "reference_checked_on": "2026-11-23",
-      "deadline_at": "2026-11-13T12:00:00+01:00"
+      "deadline_at": "2026-11-13T12:00:00+01:00",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "ejm-12969",
@@ -6595,7 +6684,8 @@
         "checked_on": "2026-11-23",
         "review": "Recheck the official employer before replacing its deadline."
       },
-      "last_attempted": "2026-11-16"
+      "last_attempted": "2026-11-16",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-74658f72-4485-4eff-9ee6-5dd5609a0d3a",
@@ -6636,7 +6726,7 @@
       "reference_checked_on": "2026-11-09",
       "deadline_authority": "official_employer",
       "last_attempted": "2026-11-16",
-      "closure_reason": "Application deadline passed; not evidence that the vacancy is filled."
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-0ed62bac-8af3-4c20-9738-5051eecce321",
@@ -6676,7 +6766,8 @@
       "deadline_at": "2026-11-12T23:59:00+02:00",
       "reference_checked_on": "2026-11-09",
       "deadline_authority": "official_employer",
-      "last_attempted": "2026-11-16"
+      "last_attempted": "2026-11-16",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-c595841d-6d29-46d5-8153-238c992e9310",
@@ -6884,7 +6975,7 @@
       ],
       "fit": "Albert O. Hirschman postdoc cohort in international economics, finance, trade, development, climate and geoeconomics.",
       "deadline": "2026-11-30",
-      "status": "open",
+      "status": "closed",
       "duration": "1 or 2 years",
       "start": "2027-09-01",
       "salary": "EUR 56,000–79,000 gross per year (TV-L E13, 100%)",
@@ -6894,8 +6985,8 @@
       "last_verified": "2026-11-16",
       "first_seen": "2026-11-16",
       "verification": "Full employer advertisement individually reviewed: Europe, doctoral qualification, explicit postdoctoral route, field, contract and application dates.",
-      "search_status": "Accepting applications",
-      "recruitment_status": "Accepting applications",
+      "search_status": "Reviewing applications",
+      "recruitment_status": "Reviewing applications",
       "notes": "PhD awarded within the preceding three years, or dissertation formally submitted by the start date with defence shortly thereafter.",
       "reference_ids": [
         "ejm:13002",
@@ -6919,7 +7010,11 @@
         }
       ],
       "reference_checked_on": "2026-11-23",
-      "last_attempted": "2026-11-16"
+      "last_attempted": "2026-11-16",
+      "reference_status_checked_on": "2026-11-30",
+      "closure_reason": "Fresh recruiter status no longer accepts new EJM applications. Not evidence that the position is filled.",
+      "recruitment_status_checked_on": "2026-11-30",
+      "vacancy_state": "reviewing_applications"
     },
     {
       "id": "ejm-13008",
@@ -6936,7 +7031,7 @@
       ],
       "fit": "Quantitative structural economic models, AI-assisted policy analysis and independent economics research.",
       "deadline": "2026-11-30",
-      "status": "open",
+      "status": "closed",
       "duration": "27 months",
       "start": "Autumn 2027, negotiable",
       "salary": "EUR 56,000–79,000 gross per year (TV-L E13, 100%)",
@@ -6946,8 +7041,8 @@
       "last_verified": "2026-11-16",
       "first_seen": "2026-11-16",
       "verification": "Full employer advertisement individually reviewed: Europe, doctoral qualification, explicit postdoctoral route, field, contract and application dates.",
-      "search_status": "Accepting applications",
-      "recruitment_status": "Accepting applications",
+      "search_status": "Reviewing applications",
+      "recruitment_status": "Reviewing applications",
       "notes": "Application deadline 30 November 2026, 23:59 CET according to the employer text; EJM uses a midnight UTC label. PhD completed by the contract start.",
       "reference_ids": [
         "ejm:13008",
@@ -6971,7 +7066,11 @@
         }
       ],
       "reference_checked_on": "2026-11-23",
-      "last_attempted": "2026-11-16"
+      "last_attempted": "2026-11-16",
+      "reference_status_checked_on": "2026-11-30",
+      "closure_reason": "Fresh recruiter status no longer accepts new EJM applications. Not evidence that the position is filled.",
+      "recruitment_status_checked_on": "2026-11-30",
+      "vacancy_state": "reviewing_applications"
     },
     {
       "id": "ejm-13024",
@@ -7244,7 +7343,8 @@
       ],
       "reference_checked_on": "2026-11-16",
       "deadline_authority": "official_employer",
-      "scope_qualification_note": "Adjacent historical fellowship; doctorate preferred rather than mandatory in the full public advert."
+      "scope_qualification_note": "Adjacent historical fellowship; doctorate preferred rather than mandatory in the full public advert.",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     },
     {
       "id": "openpostdoc-dccebfd9-07ac-4666-8ead-0a880fa13f7c",
@@ -7909,6 +8009,791 @@
       "employer_reference": "621",
       "school_id": "ft2025-18",
       "ranking_basis": "Saved FT European Business School Rankings2025 list"
+    },
+    {
+      "id": "ejm-13040",
+      "title": "Postdoctoral Researcher/Research Economist",
+      "institution": "Ellison Institute of Technology",
+      "country": "United Kingdom",
+      "city": "Oxford",
+      "rank": null,
+      "scope": "Additional European institution",
+      "topics": [
+        "Labor economics",
+        "General interest"
+      ],
+      "deadline": "2026-11-30",
+      "status": "closed",
+      "duration": "Permanent, subject to performance",
+      "start": "Not stated",
+      "salary": "Not stated",
+      "fit": "Explicit postdoctoral route in applied economics ofAI, robotics, innovation and employment.",
+      "source_url": "https://econjobmarket.org/positions/13040",
+      "apply_url": "https://apply.workable.com/ellison-institute-of-technology/j/9EC916FD1F/apply/",
+      "source_type": "Econ Job Market employer advert",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "reference_checked_on": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026: European location, doctorate, explicit postdoctoral route, research scope and actual application dates.",
+      "notes": "Recruiter reports Reviewing applications; no new EJM applications. External application acceptance not independently established.",
+      "reference_ids": [
+        "ejm:13040"
+      ],
+      "source_reports": [
+        {
+          "name": "Econ Job Market employer advert",
+          "url": "https://econjobmarket.org/positions/13040",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://econjobmarket.org/positions/13040",
+        "https://apply.workable.com/ellison-institute-of-technology/j/9EC916FD1F/apply/"
+      ],
+      "search_status": "Reviewing applications",
+      "vacancy_state": "reviewing_applications"
+    },
+    {
+      "id": "ejm-12905",
+      "title": "Postdoctoral Researcher (gn)",
+      "institution": "ESMT Berlin",
+      "country": "Germany",
+      "city": "Berlin",
+      "rank": 12,
+      "scope": "FT Europe top 50",
+      "topics": [
+        "General interest"
+      ],
+      "deadline": "2027-04-15",
+      "status": "open",
+      "duration": "3 years initially; renewable once up to6 years total",
+      "start": "July2027",
+      "salary": "Not stated",
+      "fit": "Macroeconomics, finance and belief formation at the European Expectations Center; PhD in economics or finance by start.",
+      "source_url": "https://econjobmarket.org/positions/12905",
+      "apply_url": "https://jobs.esmt.berlin/apply?id=f47b7c",
+      "source_type": "Econ Job Market employer advert",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "reference_checked_on": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026: European location, doctorate, explicit postdoctoral route, research scope and actual application dates.",
+      "notes": "No teaching.",
+      "reference_ids": [
+        "ejm:12905"
+      ],
+      "source_reports": [
+        {
+          "name": "Econ Job Market employer advert",
+          "url": "https://econjobmarket.org/positions/12905",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://econjobmarket.org/positions/12905",
+        "https://jobs.esmt.berlin/apply?id=f47b7c"
+      ],
+      "search_status": "Accepting applications",
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "ejm-13063",
+      "title": "Postdoctoral Researcher in Biodiversity Economics",
+      "institution": "Aalto University, Department of Economics",
+      "country": "Finland",
+      "city": "Espoo",
+      "rank": 46,
+      "scope": "FT Europe top 50",
+      "topics": [
+        "General interest"
+      ],
+      "deadline": "2027-01-31",
+      "status": "open",
+      "duration": "3 years",
+      "start": "Autumn2027 preferred",
+      "salary": "Not stated",
+      "fit": "Biodiversity economics and natural capital; PhD in economics or related field.",
+      "source_url": "https://econjobmarket.org/positions/13063",
+      "apply_url": "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-biodiversity-economics",
+      "source_type": "Econ Job Market employer advert",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "reference_checked_on": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026: European location, doctorate, explicit postdoctoral route, research scope and actual application dates.",
+      "notes": "31January23:59EET is the actual deadline;28February is display end.",
+      "reference_ids": [
+        "ejm:13063"
+      ],
+      "source_reports": [
+        {
+          "name": "Econ Job Market employer advert",
+          "url": "https://econjobmarket.org/positions/13063",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://econjobmarket.org/positions/13063",
+        "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-biodiversity-economics"
+      ],
+      "search_status": "Accepting applications",
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "ejm-13088",
+      "title": "Postdoctoral Scholar in Talent Economics",
+      "institution": "Ca’ Foscari University Venice, Department of Economics",
+      "country": "Italy",
+      "city": "Venice",
+      "rank": null,
+      "scope": "Additional European institution",
+      "topics": [
+        "Labor economics",
+        "General interest"
+      ],
+      "deadline": "2026-12-23",
+      "status": "open",
+      "duration": "2 years",
+      "start": "Autumn2027 or earlier",
+      "salary": "Not stated",
+      "fit": "Talent, education, innovation and labor economics; PhD by start.",
+      "source_url": "https://econjobmarket.org/positions/13088",
+      "apply_url": "https://econjobmarket.org/positions/13088",
+      "source_type": "Econ Job Market employer advert",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "reference_checked_on": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026: European location, doctorate, explicit postdoctoral route, research scope and actual application dates.",
+      "notes": "Expressions of interest viaEJM. No mandatory teaching.",
+      "reference_ids": [
+        "ejm:13088"
+      ],
+      "source_reports": [
+        {
+          "name": "Econ Job Market employer advert",
+          "url": "https://econjobmarket.org/positions/13088",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://econjobmarket.org/positions/13088"
+      ],
+      "search_status": "Accepting applications",
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "ejm-13086",
+      "title": "Postdoc Applied Economics",
+      "institution": "University of Cologne, Department of Economics",
+      "country": "Germany",
+      "city": "Cologne",
+      "rank": null,
+      "scope": "Additional European institution",
+      "topics": [
+        "General interest"
+      ],
+      "deadline": "2026-12-10",
+      "status": "open",
+      "duration": "3 years; possible extension",
+      "start": "1October2027 or earlier",
+      "salary": "Not stated",
+      "fit": "Applied microeconomics, market design, industrial organization, trade, labor and development; economics PhD.",
+      "source_url": "https://econjobmarket.org/positions/13086",
+      "apply_url": "https://jobportal.uni-koeln.de/",
+      "source_type": "Econ Job Market employer advert",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "reference_checked_on": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026: European location, doctorate, explicit postdoctoral route, research scope and actual application dates.",
+      "notes": "Apply through university portal quotingWiss2611-17, notEJM. Review from1December;27December is display end.",
+      "reference_ids": [
+        "ejm:13086"
+      ],
+      "source_reports": [
+        {
+          "name": "Econ Job Market employer advert",
+          "url": "https://econjobmarket.org/positions/13086",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://econjobmarket.org/positions/13086",
+        "https://jobportal.uni-koeln.de/"
+      ],
+      "search_status": "Accepting applications",
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "ejm-13080",
+      "title": "Postdoctoral Researcher – Industrial Organization (ANR Thin Markets)",
+      "institution": "THEMA, CY Cergy Paris Université",
+      "country": "France",
+      "city": "Cergy",
+      "rank": null,
+      "scope": "Additional European institution",
+      "topics": [
+        "General interest"
+      ],
+      "deadline": "2026-12-07",
+      "status": "open",
+      "duration": "2 years",
+      "start": "1September2027; flexible",
+      "salary": "Not stated",
+      "fit": "Economics PhD; thin markets, platforms, matching and auctions.",
+      "source_url": "https://econjobmarket.org/positions/13080",
+      "apply_url": "https://econjobmarket.org/positions/13080",
+      "source_type": "Econ Job Market employer advert",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "reference_checked_on": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026: European location, doctorate, explicit postdoctoral route, research scope and actual application dates.",
+      "notes": "Deadline7December23:59UTC. No teaching.",
+      "reference_ids": [
+        "ejm:13080"
+      ],
+      "source_reports": [
+        {
+          "name": "Econ Job Market employer advert",
+          "url": "https://econjobmarket.org/positions/13080",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://econjobmarket.org/positions/13080"
+      ],
+      "search_status": "Accepting applications",
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "ejm-13069",
+      "title": "Postdoctoral position in macroeconomics",
+      "institution": "Ghent University, Department of Economics",
+      "country": "Belgium",
+      "city": "Ghent",
+      "rank": null,
+      "scope": "Additional European institution",
+      "topics": [
+        "General interest"
+      ],
+      "deadline": "2026-12-08",
+      "status": "open",
+      "duration": "3 years; nonrenewable",
+      "start": "1February2027 earliest; summer2027 expected",
+      "salary": "Not stated",
+      "fit": "Macroeconomics, growth and applied business cycles; PhD before30September2027.",
+      "source_url": "https://econjobmarket.org/positions/13069",
+      "apply_url": "https://jobs.ugent.be/job/Ghent-Post-doctoral-assistant-department-of-Economics-9000/1378337257/",
+      "source_type": "Econ Job Market employer advert",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "reference_checked_on": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026: European location, doctorate, explicit postdoctoral route, research scope and actual application dates.",
+      "notes": "Deadline8December23:59Brussels. Official reference202611/EB21/DA/027. No guaranteed faculty appointment.",
+      "reference_ids": [
+        "ejm:13069",
+        "openpostdoc:86cbbe3e-5436-4d3c-ab2d-a229125677dd"
+      ],
+      "source_reports": [
+        {
+          "name": "Econ Job Market employer advert",
+          "url": "https://econjobmarket.org/positions/13069",
+          "checked_on": "2026-11-30"
+        },
+        {
+          "name": "OpenPostdoc",
+          "url": "https://www.openpostdoc.org/position/86cbbe3e-5436-4d3c-ab2d-a229125677dd",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://econjobmarket.org/positions/13069",
+        "https://jobs.ugent.be/job/Ghent-Post-doctoral-assistant-department-of-Economics-9000/1378337257/"
+      ],
+      "search_status": "Accepting applications",
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "ejm-13058",
+      "title": "1 Post-Doc Researcher - IGIER Research Center - Università Bocconi",
+      "institution": "Bocconi University, IGIER",
+      "country": "Italy",
+      "city": "Milan",
+      "rank": null,
+      "scope": "Additional European institution",
+      "topics": [
+        "Labor economics",
+        "General interest"
+      ],
+      "deadline": "2026-12-19",
+      "status": "open",
+      "duration": "2 years",
+      "start": "1September2027",
+      "salary": "Not stated",
+      "fit": "Labor/public economics: minimum wages, tax and transfer policy, working poor.",
+      "source_url": "https://econjobmarket.org/positions/13058",
+      "apply_url": "https://jobmarket.unibocconi.eu/?id=1031",
+      "source_type": "Econ Job Market employer advert",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "reference_checked_on": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026: European location, doctorate, explicit postdoctoral route, research scope and actual application dates.",
+      "notes": "Finance classification removed by employer27November. Deadline19December;23December is display end. University department is not automatically ranked as SDA Bocconi.",
+      "reference_ids": [
+        "ejm:13058"
+      ],
+      "source_reports": [
+        {
+          "name": "Econ Job Market employer advert",
+          "url": "https://econjobmarket.org/positions/13058",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://econjobmarket.org/positions/13058",
+        "https://jobmarket.unibocconi.eu/?id=1031"
+      ],
+      "search_status": "Accepting applications",
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "ejm-13054",
+      "title": "Two Postdoctoral Positions in Applied Microeconomics and Economics of Crime",
+      "institution": "Linnaeus University, School of Business and Economics",
+      "country": "Sweden",
+      "city": "Växjö",
+      "rank": null,
+      "scope": "Additional European institution",
+      "topics": [
+        "Labor economics",
+        "General interest"
+      ],
+      "deadline": "2026-12-16",
+      "status": "open",
+      "duration": "3 years; two separate posts",
+      "start": "Not stated",
+      "salary": "Not stated",
+      "fit": "Applied microeconomics, crime, labor and public policy; PhD by appointment.",
+      "source_url": "https://econjobmarket.org/positions/13054",
+      "apply_url": "https://lnu.se/en/meet-linnaeus-university/work-with-us/vacancies-page/?rmpage=job&rmjob=9361&rmlang=UK",
+      "source_type": "Econ Job Market employer advert",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "reference_checked_on": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026: European location, doctorate, explicit postdoctoral route, research scope and actual application dates.",
+      "notes": "ReferencesHR-2026/1491 andHR-2026/1490 require separate applications. Deadline16December23:59Sweden;23December is display end.",
+      "reference_ids": [
+        "ejm:13054"
+      ],
+      "source_reports": [
+        {
+          "name": "Econ Job Market employer advert",
+          "url": "https://econjobmarket.org/positions/13054",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://econjobmarket.org/positions/13054",
+        "https://lnu.se/en/meet-linnaeus-university/work-with-us/vacancies-page/?rmpage=job&rmjob=9361&rmlang=UK"
+      ],
+      "search_status": "Accepting applications",
+      "vacancy_state": "accepting_applications",
+      "additional_apply_urls": [
+        "https://lnu.se/en/meet-linnaeus-university/work-with-us/vacancies-page/?rmpage=job&rmjob=9362&rmlang=UK"
+      ]
+    },
+    {
+      "id": "ejm-13064",
+      "title": "Post Doctoral Fellow",
+      "institution": "Institute for Fiscal Studies",
+      "country": "United Kingdom",
+      "city": "London",
+      "rank": null,
+      "scope": "Additional European institution",
+      "topics": [
+        "Labor economics",
+        "General interest"
+      ],
+      "deadline": "2026-12-09",
+      "status": "open",
+      "duration": "3 years;1 or2 years may be agreed",
+      "start": "1September2027",
+      "salary": "Not stated",
+      "fit": "Education, market design and inequality; economics doctorate or near-completion.",
+      "source_url": "https://econjobmarket.org/positions/13064",
+      "apply_url": "https://econjobmarket.org/positions/13064",
+      "source_type": "Econ Job Market employer advert",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "reference_checked_on": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026: European location, doctorate, explicit postdoctoral route, research scope and actual application dates.",
+      "notes": "Final deadline9December, target8December is separate.",
+      "reference_ids": [
+        "ejm:13064"
+      ],
+      "source_reports": [
+        {
+          "name": "Econ Job Market employer advert",
+          "url": "https://econjobmarket.org/positions/13064",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://econjobmarket.org/positions/13064"
+      ],
+      "search_status": "Accepting applications",
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "openpostdoc-bba24a79-a01e-4019-82ad-a9fb84bdcfd1",
+      "title": "Senior Postdoctoral Researcher; Mental Health Economics",
+      "institution": "University of Oxford",
+      "country": "United Kingdom",
+      "city": "Oxford",
+      "rank": null,
+      "scope": "Additional European institution",
+      "topics": [
+        "General interest"
+      ],
+      "deadline": "2026-12-04",
+      "status": "open",
+      "duration": "Until31December2027",
+      "start": "Not stated",
+      "salary": "GBP50067–59396/year",
+      "fit": "Mental health economics and economic evaluation; relevant PhD and post-qualification research.",
+      "source_url": "https://www.openpostdoc.org/position/bba24a79-a01e-4019-82ad-a9fb84bdcfd1",
+      "apply_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_apply_ind=Y&p_recruitment_id=190128",
+      "source_type": "Official employer recruitment via OpenPostdoc discovery",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026; doctoral/postdoctoral route, Europe, research scope, contract and deadline confirmed.",
+      "notes": "Deadline4December at12:00UK; vacancy190128. Interviews week commencing14December.",
+      "reference_ids": [
+        "openpostdoc:bba24a79-a01e-4019-82ad-a9fb84bdcfd1"
+      ],
+      "source_reports": [
+        {
+          "name": "OpenPostdoc",
+          "url": "https://www.openpostdoc.org/position/bba24a79-a01e-4019-82ad-a9fb84bdcfd1",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://www.openpostdoc.org/position/bba24a79-a01e-4019-82ad-a9fb84bdcfd1",
+        "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_apply_ind=Y&p_recruitment_id=190128"
+      ],
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "openpostdoc-9f67fa9c-46df-4cc9-99a1-6b507938f6bb",
+      "title": "Postdoctoral Research Associate in Biodiversity Finance",
+      "institution": "University of Oxford",
+      "country": "United Kingdom",
+      "city": "Oxford",
+      "rank": null,
+      "scope": "Additional European institution",
+      "topics": [
+        "Corporate finance",
+        "General interest"
+      ],
+      "deadline": "2026-12-11",
+      "status": "open",
+      "duration": "Until30June2028",
+      "start": "Immediately",
+      "salary": "GBP40178–44829/year",
+      "fit": "Biodiversity/sustainable finance and decisions by financial and corporate investors; relevant doctorate.",
+      "source_url": "https://www.openpostdoc.org/position/9f67fa9c-46df-4cc9-99a1-6b507938f6bb",
+      "apply_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_apply_ind=Y&p_recruitment_id=189731",
+      "source_type": "Official employer recruitment via OpenPostdoc discovery",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026; doctoral/postdoctoral route, Europe, research scope, contract and deadline confirmed.",
+      "notes": "Deadline11December at12:00UK; vacancy189731. Finance remit established despite ecology board classification.",
+      "reference_ids": [
+        "openpostdoc:9f67fa9c-46df-4cc9-99a1-6b507938f6bb"
+      ],
+      "source_reports": [
+        {
+          "name": "OpenPostdoc",
+          "url": "https://www.openpostdoc.org/position/9f67fa9c-46df-4cc9-99a1-6b507938f6bb",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://www.openpostdoc.org/position/9f67fa9c-46df-4cc9-99a1-6b507938f6bb",
+        "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_apply_ind=Y&p_recruitment_id=189731"
+      ],
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "openpostdoc-526b4e7c-a519-42e4-b71f-54048c57d23f",
+      "title": "Postdoctoral Researcher or Senior Researcher",
+      "institution": "Turku School of Economics, University of Turku",
+      "country": "Finland",
+      "city": "Turku",
+      "rank": null,
+      "scope": "Additional European institution",
+      "topics": [
+        "General interest"
+      ],
+      "deadline": "2026-12-17",
+      "status": "open",
+      "duration": "1September2027 to31August2030",
+      "start": "1September2027",
+      "salary": "EUR3700–4200/month typical postdoctoral salary",
+      "fit": "Economics of digital healthcare, generativeAI and productivity. Postdoctoral route requires economics PhD by application close.",
+      "source_url": "https://www.openpostdoc.org/position/526b4e7c-a519-42e4-b71f-54048c57d23f",
+      "apply_url": "https://ats.talentadore.com/apply/tutkijatohtorin-tai-erikoistutkijan-maaraaikainen-tehtava-gains-ja-e-digihealth-hankkeissa/ZLnvR2?lang=en&UTUID=21750",
+      "source_type": "Official employer recruitment via OpenPostdoc discovery",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026; doctoral/postdoctoral route, Europe, research scope, contract and deadline confirmed.",
+      "notes": "Official application system required. Deadline17December16:00Helsinki. Separate senior-researcher route accepts near-completion.",
+      "reference_ids": [
+        "openpostdoc:526b4e7c-a519-42e4-b71f-54048c57d23f",
+        "ejm:13053"
+      ],
+      "source_reports": [
+        {
+          "name": "OpenPostdoc",
+          "url": "https://www.openpostdoc.org/position/526b4e7c-a519-42e4-b71f-54048c57d23f",
+          "checked_on": "2026-11-30"
+        },
+        {
+          "name": "Econ Job Market employer advert",
+          "url": "https://econjobmarket.org/positions/13053",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://www.openpostdoc.org/position/526b4e7c-a519-42e4-b71f-54048c57d23f",
+        "https://ats.talentadore.com/apply/tutkijatohtorin-tai-erikoistutkijan-maaraaikainen-tehtava-gains-ja-e-digihealth-hankkeissa/ZLnvR2?lang=en&UTUID=21750",
+        "https://econjobmarket.org/positions/13053"
+      ],
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "euraxess-478218",
+      "title": "Postdoctoral researcher in shareholder engagement and stewardship",
+      "institution": "Tilburg University, Tilburg Law School",
+      "country": "Netherlands",
+      "city": "Tilburg",
+      "deadline": "2026-11-29",
+      "duration": "2 years",
+      "start": "1February2027 preferred",
+      "fit": "Empirical corporate governance and institutional-investor engagement; PhD in finance, economics or related discipline.",
+      "salary": "EUR4925–6682/month gross",
+      "source_url": "https://euraxess.ec.europa.eu/jobs/478218",
+      "apply_url": "https://www.academictransfer.com/365346/",
+      "reference_ids": [
+        "euraxess:478218"
+      ],
+      "topics": [
+        "Corporate finance"
+      ],
+      "notes": "Application deadline passed; not evidence filled. Actual remit and doctoral qualification reviewed in employer-posted advert. Law-school appointment is not automatically ranked as a business school.",
+      "rank": null,
+      "scope": "Additional European institution",
+      "status": "closed",
+      "source_type": "Public employer recruitment notice",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Public full employer-posted description and doctoral/postdoctoral route individually checked30November2026; additional channel discovery beyond benchmark boards.",
+      "source_reports": [
+        {
+          "name": "Employer public notice",
+          "url": "https://euraxess.ec.europa.eu/jobs/478218",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://euraxess.ec.europa.eu/jobs/478218",
+        "https://www.academictransfer.com/365346/"
+      ],
+      "vacancy_state": "application_deadline_passed",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
+    },
+    {
+      "id": "euraxess-481305",
+      "title": "Postdoctoral research and academic position — economics and business/finance routes",
+      "institution": "Tomas Bata University in Zlín, Faculty of Management and Economics",
+      "country": "Czech Republic",
+      "city": "Zlín",
+      "deadline": "2026-12-31",
+      "duration": "Temporary; term not stated",
+      "start": "1February2027 listed; by agreement",
+      "fit": "Macroeconomics, microeconomics and business/finance. Completed doctorate within five years; publication and research requirements.",
+      "salary": "EUR2200–3200; period not specified",
+      "source_url": "https://euraxess.ec.europa.eu/jobs/481305",
+      "apply_url": "https://euraxess.ec.europa.eu/jobs/481305",
+      "reference_ids": [
+        "euraxess:481305"
+      ],
+      "topics": [
+        "General interest"
+      ],
+      "notes": "Employer email application instructions are in the advert; no application submitted. Only economics/business-finance routes retained, not the industrial-engineering route. Deadline listed31December12:00Europe/Prague.",
+      "rank": null,
+      "scope": "Additional European institution",
+      "status": "open",
+      "source_type": "Public employer recruitment notice",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Public full employer-posted description and doctoral/postdoctoral route individually checked30November2026; additional channel discovery beyond benchmark boards.",
+      "source_reports": [
+        {
+          "name": "Employer public notice",
+          "url": "https://euraxess.ec.europa.eu/jobs/481305",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://euraxess.ec.europa.eu/jobs/481305",
+        "https://euraxess.ec.europa.eu/jobs/481305"
+      ],
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "employer-kuleuven-bap2026697",
+      "title": "Postdoctoral Researcher in Agricultural Economics and Sustainability Governance",
+      "institution": "KU Leuven, Division of Agricultural, Food and Resource Economics",
+      "country": "Belgium",
+      "city": "Leuven",
+      "deadline": "2026-12-23",
+      "duration": "3 years; full time, part-time negotiable",
+      "start": "1March2027 or soon thereafter",
+      "fit": "Empirical agricultural/development economics, consumer experiments and econometrics. PhD before start; first-author accepted journal publication required.",
+      "salary": "University salary scales",
+      "source_url": "https://www.kuleuven.be/personeel/jobsite/jobs/60791691?lang=en",
+      "apply_url": "https://www.kuleuven.be/personeel/jobsite/jobs/60791691?lang=en",
+      "reference_ids": [
+        "employer:kuleuven:BAP-2026-697",
+        "linkedin:4495533288"
+      ],
+      "topics": [
+        "General interest"
+      ],
+      "employer_reference": "BAP-2026-697",
+      "notes": "Official employer page confirms doctoral requirement, research remit, contract and deadline23December23:59CET. This department is not automatically assigned the business-school FT rank.",
+      "rank": null,
+      "scope": "Additional European institution",
+      "status": "open",
+      "source_type": "Public employer recruitment notice",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Public full employer-posted description and doctoral/postdoctoral route individually checked30November2026; additional channel discovery beyond benchmark boards.",
+      "source_reports": [
+        {
+          "name": "Employer public notice",
+          "url": "https://www.kuleuven.be/personeel/jobsite/jobs/60791691?lang=en",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://www.kuleuven.be/personeel/jobsite/jobs/60791691?lang=en",
+        "https://www.kuleuven.be/personeel/jobsite/jobs/60791691?lang=en"
+      ],
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "euraxess-472173",
+      "title": "Postdoctoral Researcher in Data Science & Machine Learning for Financial Fraud Detection",
+      "institution": "Université d’Orléans, Laboratoire d’Économie d’Orléans",
+      "country": "France",
+      "city": "Orléans",
+      "deadline": "2026-11-12",
+      "duration": "Temporary; term not stated",
+      "start": "4January2027",
+      "fit": "Adjacent financial methods: interpretable machine learning for banking, insurance and social-contribution fraud. PhD in finance, econometrics, statistics, data science or related field.",
+      "salary": "Not stated",
+      "source_url": "https://euraxess.ec.europa.eu/jobs/472173",
+      "apply_url": "https://jobaffinity.fr/apply/izqk2xw4swc8kpcd4f",
+      "reference_ids": [
+        "euraxess:472173"
+      ],
+      "topics": [
+        "Banking",
+        "Financial methods"
+      ],
+      "notes": "Historical advert, explicitly expired; application deadline passed. Retained despite Statistics taxonomy because actual remit explicitly concerns financial fraud.",
+      "rank": null,
+      "scope": "Additional European institution",
+      "status": "closed",
+      "source_type": "Public employer recruitment notice",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Public full employer-posted description and doctoral/postdoctoral route individually checked30November2026; additional channel discovery beyond benchmark boards.",
+      "source_reports": [
+        {
+          "name": "Employer public notice",
+          "url": "https://euraxess.ec.europa.eu/jobs/472173",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://euraxess.ec.europa.eu/jobs/472173",
+        "https://jobaffinity.fr/apply/izqk2xw4swc8kpcd4f"
+      ],
+      "vacancy_state": "application_deadline_passed",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
+    },
+    {
+      "id": "employer-frankfurt-eumic-2026",
+      "title": "Postdoctoral Researcher in Health Economics / Health Data Science – EU-MIC Project",
+      "institution": "Universitätsmedizin Frankfurt",
+      "country": "Germany",
+      "city": "Frankfurt am Main",
+      "deadline": "2026-11-25",
+      "duration": "2 years initially; possible extension to3",
+      "start": "Not stated",
+      "fit": "Health-economic modelling of mental illness, productivity losses and societal costs; relevant PhD, large health datasets and statistical programming.",
+      "salary": "TV-G-U collective agreement",
+      "source_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19213-0068691233-S",
+      "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19213-0068691233-S",
+      "reference_ids": [
+        "linkedin:4493999904",
+        "employer:frankfurt:19213-0068691233-S"
+      ],
+      "topics": [
+        "General interest",
+        "Labor economics"
+      ],
+      "notes": "Full public employer LinkedIn description confirms doctorate and two-year contract; public employment-service advert confirms25November2026deadline. Historical, not assumed filled.",
+      "rank": null,
+      "scope": "Additional European institution",
+      "status": "closed",
+      "source_type": "Public employer recruitment notice",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Public full employer-posted description and doctoral/postdoctoral route individually checked30November2026; additional channel discovery beyond benchmark boards.",
+      "source_reports": [
+        {
+          "name": "Employer public notice",
+          "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19213-0068691233-S",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://www.arbeitsagentur.de/jobsuche/jobdetail/19213-0068691233-S",
+        "https://www.arbeitsagentur.de/jobsuche/jobdetail/19213-0068691233-S"
+      ],
+      "vacancy_state": "application_deadline_passed",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
     }
   ]
 }

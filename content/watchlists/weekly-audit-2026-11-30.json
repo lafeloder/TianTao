@@ -1,0 +1,1086 @@
+{
+  "checked_on": "2026-11-30",
+  "status": "partial_reference_refresh",
+  "new_jobs": [
+    {
+      "id": "ejm-13040",
+      "title": "Postdoctoral Researcher/Research Economist",
+      "institution": "Ellison Institute of Technology",
+      "country": "United Kingdom",
+      "city": "Oxford",
+      "rank": null,
+      "scope": "Additional European institution",
+      "topics": [
+        "Labor economics",
+        "General interest"
+      ],
+      "deadline": "2026-11-30",
+      "status": "closed",
+      "duration": "Permanent, subject to performance",
+      "start": "Not stated",
+      "salary": "Not stated",
+      "fit": "Explicit postdoctoral route in applied economics ofAI, robotics, innovation and employment.",
+      "source_url": "https://econjobmarket.org/positions/13040",
+      "apply_url": "https://apply.workable.com/ellison-institute-of-technology/j/9EC916FD1F/apply/",
+      "source_type": "Econ Job Market employer advert",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "reference_checked_on": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026: European location, doctorate, explicit postdoctoral route, research scope and actual application dates.",
+      "notes": "Recruiter reports Reviewing applications; no new EJM applications. External application acceptance not independently established.",
+      "reference_ids": [
+        "ejm:13040"
+      ],
+      "source_reports": [
+        {
+          "name": "Econ Job Market employer advert",
+          "url": "https://econjobmarket.org/positions/13040",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://econjobmarket.org/positions/13040",
+        "https://apply.workable.com/ellison-institute-of-technology/j/9EC916FD1F/apply/"
+      ],
+      "search_status": "Reviewing applications",
+      "vacancy_state": "reviewing_applications"
+    },
+    {
+      "id": "ejm-12905",
+      "title": "Postdoctoral Researcher (gn)",
+      "institution": "ESMT Berlin",
+      "country": "Germany",
+      "city": "Berlin",
+      "rank": 12,
+      "scope": "FT Europe top 50",
+      "topics": [
+        "General interest"
+      ],
+      "deadline": "2027-04-15",
+      "status": "open",
+      "duration": "3 years initially; renewable once up to6 years total",
+      "start": "July2027",
+      "salary": "Not stated",
+      "fit": "Macroeconomics, finance and belief formation at the European Expectations Center; PhD in economics or finance by start.",
+      "source_url": "https://econjobmarket.org/positions/12905",
+      "apply_url": "https://jobs.esmt.berlin/apply?id=f47b7c",
+      "source_type": "Econ Job Market employer advert",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "reference_checked_on": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026: European location, doctorate, explicit postdoctoral route, research scope and actual application dates.",
+      "notes": "No teaching.",
+      "reference_ids": [
+        "ejm:12905"
+      ],
+      "source_reports": [
+        {
+          "name": "Econ Job Market employer advert",
+          "url": "https://econjobmarket.org/positions/12905",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://econjobmarket.org/positions/12905",
+        "https://jobs.esmt.berlin/apply?id=f47b7c"
+      ],
+      "search_status": "Accepting applications",
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "ejm-13063",
+      "title": "Postdoctoral Researcher in Biodiversity Economics",
+      "institution": "Aalto University, Department of Economics",
+      "country": "Finland",
+      "city": "Espoo",
+      "rank": 46,
+      "scope": "FT Europe top 50",
+      "topics": [
+        "General interest"
+      ],
+      "deadline": "2027-01-31",
+      "status": "open",
+      "duration": "3 years",
+      "start": "Autumn2027 preferred",
+      "salary": "Not stated",
+      "fit": "Biodiversity economics and natural capital; PhD in economics or related field.",
+      "source_url": "https://econjobmarket.org/positions/13063",
+      "apply_url": "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-biodiversity-economics",
+      "source_type": "Econ Job Market employer advert",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "reference_checked_on": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026: European location, doctorate, explicit postdoctoral route, research scope and actual application dates.",
+      "notes": "31January23:59EET is the actual deadline;28February is display end.",
+      "reference_ids": [
+        "ejm:13063"
+      ],
+      "source_reports": [
+        {
+          "name": "Econ Job Market employer advert",
+          "url": "https://econjobmarket.org/positions/13063",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://econjobmarket.org/positions/13063",
+        "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-biodiversity-economics"
+      ],
+      "search_status": "Accepting applications",
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "ejm-13088",
+      "title": "Postdoctoral Scholar in Talent Economics",
+      "institution": "Ca’ Foscari University Venice, Department of Economics",
+      "country": "Italy",
+      "city": "Venice",
+      "rank": null,
+      "scope": "Additional European institution",
+      "topics": [
+        "Labor economics",
+        "General interest"
+      ],
+      "deadline": "2026-12-23",
+      "status": "open",
+      "duration": "2 years",
+      "start": "Autumn2027 or earlier",
+      "salary": "Not stated",
+      "fit": "Talent, education, innovation and labor economics; PhD by start.",
+      "source_url": "https://econjobmarket.org/positions/13088",
+      "apply_url": "https://econjobmarket.org/positions/13088",
+      "source_type": "Econ Job Market employer advert",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "reference_checked_on": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026: European location, doctorate, explicit postdoctoral route, research scope and actual application dates.",
+      "notes": "Expressions of interest viaEJM. No mandatory teaching.",
+      "reference_ids": [
+        "ejm:13088"
+      ],
+      "source_reports": [
+        {
+          "name": "Econ Job Market employer advert",
+          "url": "https://econjobmarket.org/positions/13088",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://econjobmarket.org/positions/13088"
+      ],
+      "search_status": "Accepting applications",
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "ejm-13086",
+      "title": "Postdoc Applied Economics",
+      "institution": "University of Cologne, Department of Economics",
+      "country": "Germany",
+      "city": "Cologne",
+      "rank": null,
+      "scope": "Additional European institution",
+      "topics": [
+        "General interest"
+      ],
+      "deadline": "2026-12-10",
+      "status": "open",
+      "duration": "3 years; possible extension",
+      "start": "1October2027 or earlier",
+      "salary": "Not stated",
+      "fit": "Applied microeconomics, market design, industrial organization, trade, labor and development; economics PhD.",
+      "source_url": "https://econjobmarket.org/positions/13086",
+      "apply_url": "https://jobportal.uni-koeln.de/",
+      "source_type": "Econ Job Market employer advert",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "reference_checked_on": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026: European location, doctorate, explicit postdoctoral route, research scope and actual application dates.",
+      "notes": "Apply through university portal quotingWiss2611-17, notEJM. Review from1December;27December is display end.",
+      "reference_ids": [
+        "ejm:13086"
+      ],
+      "source_reports": [
+        {
+          "name": "Econ Job Market employer advert",
+          "url": "https://econjobmarket.org/positions/13086",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://econjobmarket.org/positions/13086",
+        "https://jobportal.uni-koeln.de/"
+      ],
+      "search_status": "Accepting applications",
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "ejm-13080",
+      "title": "Postdoctoral Researcher – Industrial Organization (ANR Thin Markets)",
+      "institution": "THEMA, CY Cergy Paris Université",
+      "country": "France",
+      "city": "Cergy",
+      "rank": null,
+      "scope": "Additional European institution",
+      "topics": [
+        "General interest"
+      ],
+      "deadline": "2026-12-07",
+      "status": "open",
+      "duration": "2 years",
+      "start": "1September2027; flexible",
+      "salary": "Not stated",
+      "fit": "Economics PhD; thin markets, platforms, matching and auctions.",
+      "source_url": "https://econjobmarket.org/positions/13080",
+      "apply_url": "https://econjobmarket.org/positions/13080",
+      "source_type": "Econ Job Market employer advert",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "reference_checked_on": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026: European location, doctorate, explicit postdoctoral route, research scope and actual application dates.",
+      "notes": "Deadline7December23:59UTC. No teaching.",
+      "reference_ids": [
+        "ejm:13080"
+      ],
+      "source_reports": [
+        {
+          "name": "Econ Job Market employer advert",
+          "url": "https://econjobmarket.org/positions/13080",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://econjobmarket.org/positions/13080"
+      ],
+      "search_status": "Accepting applications",
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "ejm-13069",
+      "title": "Postdoctoral position in macroeconomics",
+      "institution": "Ghent University, Department of Economics",
+      "country": "Belgium",
+      "city": "Ghent",
+      "rank": null,
+      "scope": "Additional European institution",
+      "topics": [
+        "General interest"
+      ],
+      "deadline": "2026-12-08",
+      "status": "open",
+      "duration": "3 years; nonrenewable",
+      "start": "1February2027 earliest; summer2027 expected",
+      "salary": "Not stated",
+      "fit": "Macroeconomics, growth and applied business cycles; PhD before30September2027.",
+      "source_url": "https://econjobmarket.org/positions/13069",
+      "apply_url": "https://jobs.ugent.be/job/Ghent-Post-doctoral-assistant-department-of-Economics-9000/1378337257/",
+      "source_type": "Econ Job Market employer advert",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "reference_checked_on": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026: European location, doctorate, explicit postdoctoral route, research scope and actual application dates.",
+      "notes": "Deadline8December23:59Brussels. Official reference202611/EB21/DA/027. No guaranteed faculty appointment.",
+      "reference_ids": [
+        "ejm:13069",
+        "openpostdoc:86cbbe3e-5436-4d3c-ab2d-a229125677dd"
+      ],
+      "source_reports": [
+        {
+          "name": "Econ Job Market employer advert",
+          "url": "https://econjobmarket.org/positions/13069",
+          "checked_on": "2026-11-30"
+        },
+        {
+          "name": "OpenPostdoc",
+          "url": "https://www.openpostdoc.org/position/86cbbe3e-5436-4d3c-ab2d-a229125677dd",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://econjobmarket.org/positions/13069",
+        "https://jobs.ugent.be/job/Ghent-Post-doctoral-assistant-department-of-Economics-9000/1378337257/"
+      ],
+      "search_status": "Accepting applications",
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "ejm-13058",
+      "title": "1 Post-Doc Researcher - IGIER Research Center - Università Bocconi",
+      "institution": "Bocconi University, IGIER",
+      "country": "Italy",
+      "city": "Milan",
+      "rank": null,
+      "scope": "Additional European institution",
+      "topics": [
+        "Labor economics",
+        "General interest"
+      ],
+      "deadline": "2026-12-19",
+      "status": "open",
+      "duration": "2 years",
+      "start": "1September2027",
+      "salary": "Not stated",
+      "fit": "Labor/public economics: minimum wages, tax and transfer policy, working poor.",
+      "source_url": "https://econjobmarket.org/positions/13058",
+      "apply_url": "https://jobmarket.unibocconi.eu/?id=1031",
+      "source_type": "Econ Job Market employer advert",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "reference_checked_on": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026: European location, doctorate, explicit postdoctoral route, research scope and actual application dates.",
+      "notes": "Finance classification removed by employer27November. Deadline19December;23December is display end. University department is not automatically ranked as SDA Bocconi.",
+      "reference_ids": [
+        "ejm:13058"
+      ],
+      "source_reports": [
+        {
+          "name": "Econ Job Market employer advert",
+          "url": "https://econjobmarket.org/positions/13058",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://econjobmarket.org/positions/13058",
+        "https://jobmarket.unibocconi.eu/?id=1031"
+      ],
+      "search_status": "Accepting applications",
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "ejm-13054",
+      "title": "Two Postdoctoral Positions in Applied Microeconomics and Economics of Crime",
+      "institution": "Linnaeus University, School of Business and Economics",
+      "country": "Sweden",
+      "city": "Växjö",
+      "rank": null,
+      "scope": "Additional European institution",
+      "topics": [
+        "Labor economics",
+        "General interest"
+      ],
+      "deadline": "2026-12-16",
+      "status": "open",
+      "duration": "3 years; two separate posts",
+      "start": "Not stated",
+      "salary": "Not stated",
+      "fit": "Applied microeconomics, crime, labor and public policy; PhD by appointment.",
+      "source_url": "https://econjobmarket.org/positions/13054",
+      "apply_url": "https://lnu.se/en/meet-linnaeus-university/work-with-us/vacancies-page/?rmpage=job&rmjob=9361&rmlang=UK",
+      "source_type": "Econ Job Market employer advert",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "reference_checked_on": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026: European location, doctorate, explicit postdoctoral route, research scope and actual application dates.",
+      "notes": "ReferencesHR-2026/1491 andHR-2026/1490 require separate applications. Deadline16December23:59Sweden;23December is display end.",
+      "reference_ids": [
+        "ejm:13054"
+      ],
+      "source_reports": [
+        {
+          "name": "Econ Job Market employer advert",
+          "url": "https://econjobmarket.org/positions/13054",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://econjobmarket.org/positions/13054",
+        "https://lnu.se/en/meet-linnaeus-university/work-with-us/vacancies-page/?rmpage=job&rmjob=9361&rmlang=UK"
+      ],
+      "search_status": "Accepting applications",
+      "vacancy_state": "accepting_applications",
+      "additional_apply_urls": [
+        "https://lnu.se/en/meet-linnaeus-university/work-with-us/vacancies-page/?rmpage=job&rmjob=9362&rmlang=UK"
+      ]
+    },
+    {
+      "id": "ejm-13064",
+      "title": "Post Doctoral Fellow",
+      "institution": "Institute for Fiscal Studies",
+      "country": "United Kingdom",
+      "city": "London",
+      "rank": null,
+      "scope": "Additional European institution",
+      "topics": [
+        "Labor economics",
+        "General interest"
+      ],
+      "deadline": "2026-12-09",
+      "status": "open",
+      "duration": "3 years;1 or2 years may be agreed",
+      "start": "1September2027",
+      "salary": "Not stated",
+      "fit": "Education, market design and inequality; economics doctorate or near-completion.",
+      "source_url": "https://econjobmarket.org/positions/13064",
+      "apply_url": "https://econjobmarket.org/positions/13064",
+      "source_type": "Econ Job Market employer advert",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "reference_checked_on": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026: European location, doctorate, explicit postdoctoral route, research scope and actual application dates.",
+      "notes": "Final deadline9December, target8December is separate.",
+      "reference_ids": [
+        "ejm:13064"
+      ],
+      "source_reports": [
+        {
+          "name": "Econ Job Market employer advert",
+          "url": "https://econjobmarket.org/positions/13064",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://econjobmarket.org/positions/13064"
+      ],
+      "search_status": "Accepting applications",
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "openpostdoc-bba24a79-a01e-4019-82ad-a9fb84bdcfd1",
+      "title": "Senior Postdoctoral Researcher; Mental Health Economics",
+      "institution": "University of Oxford",
+      "country": "United Kingdom",
+      "city": "Oxford",
+      "rank": null,
+      "scope": "Additional European institution",
+      "topics": [
+        "General interest"
+      ],
+      "deadline": "2026-12-04",
+      "status": "open",
+      "duration": "Until31December2027",
+      "start": "Not stated",
+      "salary": "GBP50067–59396/year",
+      "fit": "Mental health economics and economic evaluation; relevant PhD and post-qualification research.",
+      "source_url": "https://www.openpostdoc.org/position/bba24a79-a01e-4019-82ad-a9fb84bdcfd1",
+      "apply_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_apply_ind=Y&p_recruitment_id=190128",
+      "source_type": "Official employer recruitment via OpenPostdoc discovery",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026; doctoral/postdoctoral route, Europe, research scope, contract and deadline confirmed.",
+      "notes": "Deadline4December at12:00UK; vacancy190128. Interviews week commencing14December.",
+      "reference_ids": [
+        "openpostdoc:bba24a79-a01e-4019-82ad-a9fb84bdcfd1"
+      ],
+      "source_reports": [
+        {
+          "name": "OpenPostdoc",
+          "url": "https://www.openpostdoc.org/position/bba24a79-a01e-4019-82ad-a9fb84bdcfd1",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://www.openpostdoc.org/position/bba24a79-a01e-4019-82ad-a9fb84bdcfd1",
+        "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_apply_ind=Y&p_recruitment_id=190128"
+      ],
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "openpostdoc-9f67fa9c-46df-4cc9-99a1-6b507938f6bb",
+      "title": "Postdoctoral Research Associate in Biodiversity Finance",
+      "institution": "University of Oxford",
+      "country": "United Kingdom",
+      "city": "Oxford",
+      "rank": null,
+      "scope": "Additional European institution",
+      "topics": [
+        "Corporate finance",
+        "General interest"
+      ],
+      "deadline": "2026-12-11",
+      "status": "open",
+      "duration": "Until30June2028",
+      "start": "Immediately",
+      "salary": "GBP40178–44829/year",
+      "fit": "Biodiversity/sustainable finance and decisions by financial and corporate investors; relevant doctorate.",
+      "source_url": "https://www.openpostdoc.org/position/9f67fa9c-46df-4cc9-99a1-6b507938f6bb",
+      "apply_url": "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_apply_ind=Y&p_recruitment_id=189731",
+      "source_type": "Official employer recruitment via OpenPostdoc discovery",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026; doctoral/postdoctoral route, Europe, research scope, contract and deadline confirmed.",
+      "notes": "Deadline11December at12:00UK; vacancy189731. Finance remit established despite ecology board classification.",
+      "reference_ids": [
+        "openpostdoc:9f67fa9c-46df-4cc9-99a1-6b507938f6bb"
+      ],
+      "source_reports": [
+        {
+          "name": "OpenPostdoc",
+          "url": "https://www.openpostdoc.org/position/9f67fa9c-46df-4cc9-99a1-6b507938f6bb",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://www.openpostdoc.org/position/9f67fa9c-46df-4cc9-99a1-6b507938f6bb",
+        "https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.display_form?p_company=10&p_internal_external=E&p_display_apply_ind=Y&p_recruitment_id=189731"
+      ],
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "openpostdoc-526b4e7c-a519-42e4-b71f-54048c57d23f",
+      "title": "Postdoctoral Researcher or Senior Researcher",
+      "institution": "Turku School of Economics, University of Turku",
+      "country": "Finland",
+      "city": "Turku",
+      "rank": null,
+      "scope": "Additional European institution",
+      "topics": [
+        "General interest"
+      ],
+      "deadline": "2026-12-17",
+      "status": "open",
+      "duration": "1September2027 to31August2030",
+      "start": "1September2027",
+      "salary": "EUR3700–4200/month typical postdoctoral salary",
+      "fit": "Economics of digital healthcare, generativeAI and productivity. Postdoctoral route requires economics PhD by application close.",
+      "source_url": "https://www.openpostdoc.org/position/526b4e7c-a519-42e4-b71f-54048c57d23f",
+      "apply_url": "https://ats.talentadore.com/apply/tutkijatohtorin-tai-erikoistutkijan-maaraaikainen-tehtava-gains-ja-e-digihealth-hankkeissa/ZLnvR2?lang=en&UTUID=21750",
+      "source_type": "Official employer recruitment via OpenPostdoc discovery",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Full employer advertisement individually reviewed 30November2026; doctoral/postdoctoral route, Europe, research scope, contract and deadline confirmed.",
+      "notes": "Official application system required. Deadline17December16:00Helsinki. Separate senior-researcher route accepts near-completion.",
+      "reference_ids": [
+        "openpostdoc:526b4e7c-a519-42e4-b71f-54048c57d23f",
+        "ejm:13053"
+      ],
+      "source_reports": [
+        {
+          "name": "OpenPostdoc",
+          "url": "https://www.openpostdoc.org/position/526b4e7c-a519-42e4-b71f-54048c57d23f",
+          "checked_on": "2026-11-30"
+        },
+        {
+          "name": "Econ Job Market employer advert",
+          "url": "https://econjobmarket.org/positions/13053",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://www.openpostdoc.org/position/526b4e7c-a519-42e4-b71f-54048c57d23f",
+        "https://ats.talentadore.com/apply/tutkijatohtorin-tai-erikoistutkijan-maaraaikainen-tehtava-gains-ja-e-digihealth-hankkeissa/ZLnvR2?lang=en&UTUID=21750",
+        "https://econjobmarket.org/positions/13053"
+      ],
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "euraxess-478218",
+      "title": "Postdoctoral researcher in shareholder engagement and stewardship",
+      "institution": "Tilburg University, Tilburg Law School",
+      "country": "Netherlands",
+      "city": "Tilburg",
+      "deadline": "2026-11-29",
+      "duration": "2 years",
+      "start": "1February2027 preferred",
+      "fit": "Empirical corporate governance and institutional-investor engagement; PhD in finance, economics or related discipline.",
+      "salary": "EUR4925–6682/month gross",
+      "source_url": "https://euraxess.ec.europa.eu/jobs/478218",
+      "apply_url": "https://www.academictransfer.com/365346/",
+      "reference_ids": [
+        "euraxess:478218"
+      ],
+      "topics": [
+        "Corporate finance"
+      ],
+      "notes": "Application deadline passed; not evidence filled. Actual remit and doctoral qualification reviewed in employer-posted advert. Law-school appointment is not automatically ranked as a business school.",
+      "rank": null,
+      "scope": "Additional European institution",
+      "status": "closed",
+      "source_type": "Public employer recruitment notice",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Public full employer-posted description and doctoral/postdoctoral route individually checked30November2026; additional channel discovery beyond benchmark boards.",
+      "source_reports": [
+        {
+          "name": "Employer public notice",
+          "url": "https://euraxess.ec.europa.eu/jobs/478218",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://euraxess.ec.europa.eu/jobs/478218",
+        "https://www.academictransfer.com/365346/"
+      ],
+      "vacancy_state": "application_deadline_passed",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
+    },
+    {
+      "id": "euraxess-481305",
+      "title": "Postdoctoral research and academic position — economics and business/finance routes",
+      "institution": "Tomas Bata University in Zlín, Faculty of Management and Economics",
+      "country": "Czech Republic",
+      "city": "Zlín",
+      "deadline": "2026-12-31",
+      "duration": "Temporary; term not stated",
+      "start": "1February2027 listed; by agreement",
+      "fit": "Macroeconomics, microeconomics and business/finance. Completed doctorate within five years; publication and research requirements.",
+      "salary": "EUR2200–3200; period not specified",
+      "source_url": "https://euraxess.ec.europa.eu/jobs/481305",
+      "apply_url": "https://euraxess.ec.europa.eu/jobs/481305",
+      "reference_ids": [
+        "euraxess:481305"
+      ],
+      "topics": [
+        "General interest"
+      ],
+      "notes": "Employer email application instructions are in the advert; no application submitted. Only economics/business-finance routes retained, not the industrial-engineering route. Deadline listed31December12:00Europe/Prague.",
+      "rank": null,
+      "scope": "Additional European institution",
+      "status": "open",
+      "source_type": "Public employer recruitment notice",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Public full employer-posted description and doctoral/postdoctoral route individually checked30November2026; additional channel discovery beyond benchmark boards.",
+      "source_reports": [
+        {
+          "name": "Employer public notice",
+          "url": "https://euraxess.ec.europa.eu/jobs/481305",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://euraxess.ec.europa.eu/jobs/481305",
+        "https://euraxess.ec.europa.eu/jobs/481305"
+      ],
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "employer-kuleuven-bap2026697",
+      "title": "Postdoctoral Researcher in Agricultural Economics and Sustainability Governance",
+      "institution": "KU Leuven, Division of Agricultural, Food and Resource Economics",
+      "country": "Belgium",
+      "city": "Leuven",
+      "deadline": "2026-12-23",
+      "duration": "3 years; full time, part-time negotiable",
+      "start": "1March2027 or soon thereafter",
+      "fit": "Empirical agricultural/development economics, consumer experiments and econometrics. PhD before start; first-author accepted journal publication required.",
+      "salary": "University salary scales",
+      "source_url": "https://www.kuleuven.be/personeel/jobsite/jobs/60791691?lang=en",
+      "apply_url": "https://www.kuleuven.be/personeel/jobsite/jobs/60791691?lang=en",
+      "reference_ids": [
+        "employer:kuleuven:BAP-2026-697",
+        "linkedin:4495533288"
+      ],
+      "topics": [
+        "General interest"
+      ],
+      "employer_reference": "BAP-2026-697",
+      "notes": "Official employer page confirms doctoral requirement, research remit, contract and deadline23December23:59CET. This department is not automatically assigned the business-school FT rank.",
+      "rank": null,
+      "scope": "Additional European institution",
+      "status": "open",
+      "source_type": "Public employer recruitment notice",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Public full employer-posted description and doctoral/postdoctoral route individually checked30November2026; additional channel discovery beyond benchmark boards.",
+      "source_reports": [
+        {
+          "name": "Employer public notice",
+          "url": "https://www.kuleuven.be/personeel/jobsite/jobs/60791691?lang=en",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://www.kuleuven.be/personeel/jobsite/jobs/60791691?lang=en",
+        "https://www.kuleuven.be/personeel/jobsite/jobs/60791691?lang=en"
+      ],
+      "vacancy_state": "accepting_applications"
+    },
+    {
+      "id": "euraxess-472173",
+      "title": "Postdoctoral Researcher in Data Science & Machine Learning for Financial Fraud Detection",
+      "institution": "Université d’Orléans, Laboratoire d’Économie d’Orléans",
+      "country": "France",
+      "city": "Orléans",
+      "deadline": "2026-11-12",
+      "duration": "Temporary; term not stated",
+      "start": "4January2027",
+      "fit": "Adjacent financial methods: interpretable machine learning for banking, insurance and social-contribution fraud. PhD in finance, econometrics, statistics, data science or related field.",
+      "salary": "Not stated",
+      "source_url": "https://euraxess.ec.europa.eu/jobs/472173",
+      "apply_url": "https://jobaffinity.fr/apply/izqk2xw4swc8kpcd4f",
+      "reference_ids": [
+        "euraxess:472173"
+      ],
+      "topics": [
+        "Banking",
+        "Financial methods"
+      ],
+      "notes": "Historical advert, explicitly expired; application deadline passed. Retained despite Statistics taxonomy because actual remit explicitly concerns financial fraud.",
+      "rank": null,
+      "scope": "Additional European institution",
+      "status": "closed",
+      "source_type": "Public employer recruitment notice",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Public full employer-posted description and doctoral/postdoctoral route individually checked30November2026; additional channel discovery beyond benchmark boards.",
+      "source_reports": [
+        {
+          "name": "Employer public notice",
+          "url": "https://euraxess.ec.europa.eu/jobs/472173",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://euraxess.ec.europa.eu/jobs/472173",
+        "https://jobaffinity.fr/apply/izqk2xw4swc8kpcd4f"
+      ],
+      "vacancy_state": "application_deadline_passed",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
+    },
+    {
+      "id": "employer-frankfurt-eumic-2026",
+      "title": "Postdoctoral Researcher in Health Economics / Health Data Science – EU-MIC Project",
+      "institution": "Universitätsmedizin Frankfurt",
+      "country": "Germany",
+      "city": "Frankfurt am Main",
+      "deadline": "2026-11-25",
+      "duration": "2 years initially; possible extension to3",
+      "start": "Not stated",
+      "fit": "Health-economic modelling of mental illness, productivity losses and societal costs; relevant PhD, large health datasets and statistical programming.",
+      "salary": "TV-G-U collective agreement",
+      "source_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19213-0068691233-S",
+      "apply_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19213-0068691233-S",
+      "reference_ids": [
+        "linkedin:4493999904",
+        "employer:frankfurt:19213-0068691233-S"
+      ],
+      "topics": [
+        "General interest",
+        "Labor economics"
+      ],
+      "notes": "Full public employer LinkedIn description confirms doctorate and two-year contract; public employment-service advert confirms25November2026deadline. Historical, not assumed filled.",
+      "rank": null,
+      "scope": "Additional European institution",
+      "status": "closed",
+      "source_type": "Public employer recruitment notice",
+      "last_verified": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "deadline_authority": "official_employer",
+      "verification": "Public full employer-posted description and doctoral/postdoctoral route individually checked30November2026; additional channel discovery beyond benchmark boards.",
+      "source_reports": [
+        {
+          "name": "Employer public notice",
+          "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19213-0068691233-S",
+          "checked_on": "2026-11-30"
+        }
+      ],
+      "source_urls": [
+        "https://www.arbeitsagentur.de/jobsuche/jobdetail/19213-0068691233-S",
+        "https://www.arbeitsagentur.de/jobsuche/jobdetail/19213-0068691233-S"
+      ],
+      "vacancy_state": "application_deadline_passed",
+      "closure_reason": "Actual application deadline passed. Not evidence that the position is filled."
+    }
+  ],
+  "job_status_changes": [
+    {
+      "id": "ejm-12786",
+      "title": "Postdoctoral Researcher in Political Economy",
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "id": "ejm-12634",
+      "title": "Postdoctoral Researcher in Finance (m/f/d)",
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "id": "ejm-12764",
+      "title": "Research Fellowships CSEF - DISES",
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "id": "openpostdoc-f4b7efed-2d30-41c8-a101-ef03ce31e3f2",
+      "title": "Postdoctoral Researcher in Economics",
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "id": "ejm-12846",
+      "title": "Postdoctoral Research Fellow",
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "id": "openpostdoc-00869174-def1-4e23-9927-1eb3ec62f600",
+      "title": "Up to a 6-Year Postdoc with Tenure Option (f/m/d, 100%) Social Insurance",
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "id": "openpostdoc-ea314678-b02e-4adb-9dae-eb3c440f2f9e",
+      "title": "Postdoctoral position in health economics, Uppsala University",
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "id": "openpostdoc-177eef43-e441-412e-a658-c3dcf4ae2e4a",
+      "title": "Post Doctoral Research Associate in the Economics of Technological Change",
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "id": "ejm-12956",
+      "title": "Postdoc in Experimental and Behavioural Economics",
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "id": "ejm-12941",
+      "title": "Postdoctoral Fellow in Environmental Economics",
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "id": "ejm-12928",
+      "title": "Postdoctoral Researcher (f/m/d, 100%)",
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "id": "ejm-12900",
+      "title": "1 Post-Doc Researcher - Department of Economics - Università Bocconi",
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "id": "ejm-12985",
+      "title": "Postdoctoral Scholar in Economics",
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "id": "ejm-12989",
+      "title": "Research Officer in Income and/or Wealth Inequalities",
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "id": "ejm-13002",
+      "title": "Albert O. Hirschman Postdoc Program (Berlin / Kiel)",
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "id": "ejm-13008",
+      "title": "PostDoc in Quantitative Economics (m/f/d) (Berlin)",
+      "before": "open",
+      "after": "closed"
+    }
+  ],
+  "job_counts": {
+    "total": 161,
+    "active": 69,
+    "historical": 87,
+    "uncertain": 5
+  },
+  "new_primary_paper_reviews": [
+    {
+      "id": "primary-mota-siani-ssrn4613366",
+      "title": "The Risk and Return Trade-off of Capital Structure",
+      "title_aliases": [
+        "Financially Sophisticated Firms"
+      ],
+      "authors": [
+        "Lira Mota",
+        "Kerry Siani"
+      ],
+      "journal": "RFS",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/view/liramota/research",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4613366",
+      "eligibility": {
+        "doi": "10.1093/rfs/hhae030",
+        "journal": "RFS",
+        "title": "The Savings of Corporate Giants",
+        "published": "2024-07-02",
+        "authors": [
+          "Olivier Darmouni",
+          "Lira Mota"
+        ]
+      },
+      "doi_crosscheck_url": "https://api.crossref.org/works/10.1093/rfs/hhae030",
+      "checked_on": "2026-11-30",
+      "publication_status": "Pending incorporation into website paper dataset"
+    },
+    {
+      "id": "primary-back-carlin-jofi70073",
+      "title": "Discretionary Announcement Timing and Stock Returns",
+      "title_aliases": [
+        "American Disclosure Options",
+        "Asset Pricing Implications of Plausible Deniability"
+      ],
+      "authors": [
+        "Kerry Back",
+        "Bruce I. Carlin",
+        "Seyed M. Kazempour",
+        "Chloe L. Xie"
+      ],
+      "journal": "JF",
+      "status": "Published",
+      "publication_date": "2026-09-03",
+      "doi": "10.1111/jofi.70073",
+      "evidence_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.70073",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4648459",
+      "older_rr_disclosure_url": "https://carlin.rice.edu/working-papers/",
+      "doi_crosscheck_url": "https://api.crossref.org/works/10.1111/jofi.70073",
+      "checked_on": "2026-11-30",
+      "rule": "Publisher confirms previous titles and four-author identity. Do not add AmericanDisclosureOptions as currentRR.",
+      "publication_status": "Pending incorporation into website paper dataset"
+    }
+  ],
+  "author_ownership_reviews": [
+    {
+      "names": [
+        "Bruce Carlin",
+        "Bruce I. Carlin"
+      ],
+      "personal_website": "https://carlin.rice.edu/working-papers/",
+      "identity_evidence_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.70073",
+      "reject_scan_source": "https://dylanucla.wordpress.com/2016/09/08/passion-leads-the-way-meet-ucla-finance-professor-bruce-carlin-phd-md/",
+      "reason": "Third-party news about the author; not an owned personal research site."
+    }
+  ],
+  "author_workbook_summary": {
+    "version": 8,
+    "author_rows": 12295,
+    "linked_webpage_rows": 11090,
+    "unresolved_webpage_rows": 1205,
+    "rr_paper_columns": 8,
+    "ssrn_columns": 8,
+    "paper_author_associations": 1888,
+    "all_author_reviews_complete": false,
+    "distinct_meng_gao_researchers_preserved": true
+  },
+  "benchmark_sources": {
+    "papers": [
+      {
+        "name": "Chen Yang paper status",
+        "url": "https://chenyangfinance.github.io/paper-status/",
+        "total_scanned": 76,
+        "reference_screened": 76,
+        "in_scope": 76,
+        "matched": 76,
+        "missing": 0,
+        "scope_excluded": 0,
+        "public_reference_records": 76,
+        "pending_review_records": 0,
+        "checked_on": "2026-11-23",
+        "status": "cached complete snapshot; current full reference refresh incomplete",
+        "note": "",
+        "cached": true,
+        "refresh_attempted_on": "2026-11-30",
+        "refresh_note": "Published coverage uses the complete23November2026snapshot and retains its actual checked date. Complete current snapshots and cross-post identifier alignment require renewed verification. Additional individually employer-verified vacancies are checked30November2026."
+      }
+    ],
+    "jobs": [
+      {
+        "name": "OpenPostdoc",
+        "url": "https://www.openpostdoc.org/board",
+        "total_scanned": 4280,
+        "reference_screened": 74,
+        "in_scope": 70,
+        "matched": 70,
+        "missing": 0,
+        "scope_excluded": 4,
+        "public_reference_records": 70,
+        "pending_review_records": 0,
+        "checked_on": "2026-11-23",
+        "status": "cached complete snapshot; current full reference refresh incomplete",
+        "note": "All active and archived pages across all fields were scanned. Only European economics, finance and explicitly related postdoctoral records are included; mechanically focused jobs mislabeled Economics are excluded.",
+        "cached": true,
+        "refresh_attempted_on": "2026-11-30",
+        "refresh_note": "Published coverage uses the complete23November2026snapshot and retains its actual checked date. Complete current snapshots and cross-post identifier alignment require renewed verification. Additional individually employer-verified vacancies are checked30November2026."
+      },
+      {
+        "name": "Econ Job Market",
+        "url": "https://econjobmarket.org/statuses?page=5",
+        "total_scanned": 489,
+        "reference_screened": 100,
+        "in_scope": 97,
+        "matched": 97,
+        "missing": 0,
+        "scope_excluded": 3,
+        "public_reference_records": 97,
+        "pending_review_records": 0,
+        "checked_on": "2026-11-23",
+        "status": "cached complete snapshot; current full reference refresh incomplete",
+        "note": "All public status and position pages were scanned. Public EJM omits some login-only/free advertisements.",
+        "cached": true,
+        "refresh_attempted_on": "2026-11-30",
+        "refresh_note": "Published coverage uses the complete23November2026snapshot and retains its actual checked date. Complete current snapshots and cross-post identifier alignment require renewed verification. Additional individually employer-verified vacancies are checked30November2026."
+      }
+    ]
+  },
+  "scope_reviews": {
+    "published_additions": [
+      "euraxess-478218",
+      "euraxess-481305",
+      "employer-kuleuven-bap2026697",
+      "euraxess-472173",
+      "employer-frankfurt-eumic-2026"
+    ],
+    "scope_excluded": [
+      {
+        "url": "https://www.london.edu/faculty-and-research/management-science-and-operations/postdoctoral-recruitment?entry=true",
+        "reason": "MSO/operations-research remit without explicit economics/finance research assignment; accepting a finance PhD alone does not establish relevant research scope."
+      },
+      {
+        "url": "https://www.cbs.dk/om-cbs/job-og-karriere/ledige-stillinger/postdoc-cbs-work-life-balance-policy-citizens-policies-and",
+        "reason": "Sociology-oriented work-care-life policy project; no economics research remit established in full employer specification."
+      },
+      {
+        "url": "https://www.cbs.dk/en/about-cbs/job-and-career/vacant-positions/postdoc-position-intellectual-history-corporate-politics",
+        "reason": "Intellectual history/political philosophy appointment; no economics or finance research requirement."
+      },
+      {
+        "url": "https://euraxess.ec.europa.eu/jobs/481344",
+        "reason": "Participatory marketing/consumer-culture project rather than banking, corporate finance, labor economics or general economics research."
+      }
+    ],
+    "pending": [
+      {
+        "url": "https://euraxess.ec.europa.eu/jobs/482043",
+        "reason": "Rate-limited public detail; engineering-versus-economics qualification and remit require full official specification. No public promotion."
+      },
+      {
+        "url": "https://ch.linkedin.com/jobs/view/postdoctoral-researcher-in-labour-education-health-economics-m-f-d-at-universit%C3%A4t-st-gallen-hsg-4284419645",
+        "reason": "LinkedIn404; current official opening not established. Retain candidate for alternative-source follow-up."
+      }
+    ],
+    "existing_duplicates": [
+      "INSEAD StoneCentre=ejm:12951",
+      "Aalto information economics=ejm:13032",
+      "ESSEC trade/land-use=ejm:13046",
+      "EPFL PASU=existing OpenPostdoc record",
+      "Aarhus automation=ejm:12730",
+      "HankenAI/labor=ejm:13030",
+      "Helsinki agricultural economics=existing OpenPostdoc record",
+      "Verona=ejm:12974"
+    ]
+  },
+  "limitations": [
+    "Published complete reference snapshots retain23November2026checked dates. Complete current snapshots and ten OpenPostdoc cross-post identifier links require renewed verification; no fresh full-coverage claim is made.",
+    "Two primary paper reviews await website paper-dataset publication. Publisher-confirmed publication supersedes the olderJF R&R title.",
+    "Expanded-roster ownership and source-by-sourceR&R review remain incomplete;1205worksheet rows lack preferred webpages.",
+    "BlockedJunE.Li source retains previous decision evidence date; alternatives did not establish a current superseding decision."
+  ]
+}
