@@ -33,15 +33,3 @@
 
 - **2025** — Paris December Finance Meeting; IFABS Oxford Conference; IAF Cork PhD Conference.
 - **2024** — UCD PhD Symposium.
-
-## Working Papers in Corporate Finance
-
-### Do Labor Shortages Compromise Workplace Safety?
-
-**with Linghang Zeng**
-
-**Abstract.** Labor shortage may constrain firms’ ability to maintain safe working conditions. Using a text-based measure of labor-shortage exposure for U.S. publicly traded firms from 2006 to 2022, we find that greater labor-shortage exposure is associated with more workplace-safety misconduct and higher related penalties. To address endogeneity concerns, we exploit the 2017 tightening of U.S. immigration policy and use a segment-based shift-share instrumental variable. We find no comparable effects on other types of corporate misconduct. Using OSHA establishment-level data, we find that labor shortage exposure is associated with longer working hours per employee and more workplace injuries and illnesses, consistent with greater work intensity under labor scarcity. Unlike prior evidence that financial slack and employee spending improve workplace safety, neither mitigates the short-run safety costs of labor shortages. Instead, firms substitute capital for labor: in the following year, they increase capital expenditure and R&D, while abnormal net hiring declines. Consistent with this adjustment, the adverse safety association is not significant at longer horizons and is weaker for firms with prior labor shortages. Taken together, the findings suggest that firms face short-run limits to mitigating the safety costs of labor shortages but may adapt over time through labor-saving investment.
-
-**Presentations**
-
-- **2026** — UCD Financial Markets Research Seminar.
