@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-11-30",
+  "updated_on": "2026-12-07",
   "scope": "accounting",
   "journal_names": {
     "TAR": "The Accounting Review",
@@ -2770,7 +2770,9 @@
       "keywords": [
         "Comment Letters",
         "Machine Readable",
-        "Regulatory Scrutiny"
+        "Regulatory Scrutiny",
+        "Sec Comment",
+        "Sec Comment Letters"
       ],
       "evidence_excerpt": " and Emma Xu ) Revise and resubmit at Journal of Accounting and Economics",
       "reference_ids": [
@@ -6801,7 +6803,8 @@
         "Sustainability"
       ],
       "keywords": [
-        "Esg Disclosures"
+        "Esg Disclosures",
+        "Mutual Fund"
       ],
       "evidence_excerpt": "nd Lu, Helen ( R&R at Contemporary Accounting Research.)",
       "reference_ids": [
@@ -9155,15 +9158,330 @@
         "Other Accounting"
       ],
       "keywords": []
+    },
+    {
+      "id": "weekly-20261207-26f15848698c66f9fe",
+      "canonical_paper_id": "weekly-20261207-26f15848698c66f9fe",
+      "title": "Mandatory Pay Range Disclosures in Job Postings",
+      "title_aliases": [
+        "Mandatory Pay Disclosures in Job Postings"
+      ],
+      "authors": [
+        "Jeroen K. G. Koenraadt",
+        "Nico Lehmann",
+        "Edith Leung",
+        "Stephanie van der Veen"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JAR",
+      "journal_name": "Journal of Accounting Research",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6431939",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6431939",
+      "evidence_url": "https://jeroenkoenraadt.com/",
+      "evidence_excerpt": "Paper: Mandatory Pay Range Disclosures in Job Postings. Public author disclosure: R&R. Journal: Journal of Accounting Research.",
+      "source_urls": [
+        "https://jeroenkoenraadt.com/"
+      ],
+      "source_owner_names": [
+        "Jeroen K G Koenraadt"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:06:36.029153+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:6431939"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://jeroenkoenraadt.com/",
+          "source_accessed_at": "2026-12-07T14:06:36.029153+00:00",
+          "status": "R&R",
+          "journal": "JAR"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:06:36.029153+00:00",
+      "fields": [
+        "Disclosure"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261207-1ae32a24d87f0bddac",
+      "canonical_paper_id": "weekly-20261207-1ae32a24d87f0bddac",
+      "title": "Non-disclosure Agreements and the Market for Talent",
+      "title_aliases": [],
+      "authors": [
+        "Ed deHaan",
+        "Tao Wang",
+        "Frank Zhou",
+        "Yuqing Zhou"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JAR",
+      "journal_name": "Journal of Accounting Research",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7541802",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7541802",
+      "evidence_url": "https://www.yuqingzhou.com/research.html",
+      "evidence_excerpt": "Paper: Non-disclosure Agreements and the Market for Talent. Public author disclosure: R&R. Journal: Journal of Accounting Research.",
+      "source_urls": [
+        "https://www.yuqingzhou.com/research.html"
+      ],
+      "source_owner_names": [
+        "Yuqing Zhou"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:07:10.200045+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:7541802"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://www.yuqingzhou.com/research.html",
+          "source_accessed_at": "2026-12-07T14:07:10.200045+00:00",
+          "status": "R&R",
+          "journal": "JAR"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:07:10.200045+00:00",
+      "fields": [
+        "Disclosure"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261207-8be97746c259ca8439",
+      "canonical_paper_id": "weekly-20261207-8be97746c259ca8439",
+      "title": "Labor and Corporate Information Environment",
+      "title_aliases": [
+        "Labor and the Corporate Information Environment",
+        "Labor and the Corporate Information Environment: A Review."
+      ],
+      "authors": [
+        "John Manuel Barrios",
+        "Jung Ho Choi",
+        "Carolyn Deller",
+        "Joseph Pacelli",
+        "Heidi A. Packard"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JAR",
+      "journal_name": "Journal of Accounting Research",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6390718",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6390718",
+      "evidence_url": "https://www.gsb.stanford.edu/sites/default/files/faculty/cv/cv-jungho-choi-10-2026.pdf",
+      "evidence_excerpt": "Paper: Labor and Corporate Information Environment. Public author disclosure: R&R. Journal: Journal of Accounting Research.",
+      "source_urls": [
+        "https://www.gsb.stanford.edu/sites/default/files/faculty/cv/cv-jungho-choi-10-2026.pdf"
+      ],
+      "source_owner_names": [
+        "Jung Ho Choi"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:07:26.637809+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://www.gsb.stanford.edu/sites/default/files/faculty/cv/cv-jungho-choi-10-2026.pdf",
+          "source_accessed_at": "2026-12-07T14:07:26.637809+00:00",
+          "status": "R&R",
+          "journal": "JAR"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:07:26.637809+00:00",
+      "fields": [
+        "Disclosure",
+        "Sustainability"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261207-3a8c582dbf305ee5ec",
+      "canonical_paper_id": "weekly-20261207-3a8c582dbf305ee5ec",
+      "title": "Picking Winners: Managerial Ability and Capital Allocation",
+      "title_aliases": [],
+      "authors": [
+        "Andreas Benz",
+        "Peter R. Demerjian",
+        "Daniel Hoang",
+        "Martin E. Ruckes"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "TAR",
+      "journal_name": "The Accounting Review",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4601628",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4601628",
+      "evidence_url": "https://cf.uni-hohenheim.de/daniel-hoang",
+      "evidence_excerpt": "Paper: Picking Winners: Managerial Ability and Capital Allocation. Public author disclosure: R&R. Journal: The Accounting Review.",
+      "source_urls": [
+        "https://cf.uni-hohenheim.de/daniel-hoang"
+      ],
+      "source_owner_names": [
+        "Daniel Hoang"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:34:00.129721+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:4601628"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://cf.uni-hohenheim.de/daniel-hoang",
+          "source_accessed_at": "2026-12-07T14:34:00.129721+00:00",
+          "status": "R&R",
+          "journal": "TAR"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:34:00.129721+00:00",
+      "fields": [
+        "Other Accounting"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261207-4ff4c49d944ac23a7a",
+      "canonical_paper_id": "weekly-20261207-4ff4c49d944ac23a7a",
+      "title": "SEC Comment Letters on Mutual Fund Disclosures",
+      "title_aliases": [],
+      "authors": [
+        "Chengfeng Du",
+        "Kai Du",
+        "Shuyang Wang",
+        "Zhe Wang"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "TAR",
+      "journal_name": "The Accounting Review",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3998042",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3998042",
+      "evidence_url": "https://sites.google.com/site/zhewang192/research",
+      "evidence_excerpt": "Paper: SEC Comment Letters on Mutual Fund Disclosures. Public author disclosure: R&R. Journal: The Accounting Review.",
+      "source_urls": [
+        "https://sites.google.com/site/zhewang192/research"
+      ],
+      "source_owner_names": [
+        "Zhe Wang"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T15:03:34.527521+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:3998042"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://sites.google.com/site/zhewang192/research",
+          "source_accessed_at": "2026-12-07T15:03:34.527521+00:00",
+          "status": "R&R",
+          "journal": "TAR"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T15:03:34.527521+00:00",
+      "fields": [
+        "Disclosure"
+      ],
+      "keywords": [
+        "Comment Letters",
+        "Mutual Fund",
+        "Sec Comment",
+        "Sec Comment Letters"
+      ]
     }
   ],
   "counts": {
-    "strict_rr": 236,
+    "strict_rr": 241,
     "reject_and_resubmit": 5,
-    "displayed_total": 241,
+    "displayed_total": 246,
     "strict_by_journal": {
-      "TAR": 72,
-      "JAR": 53,
+      "TAR": 74,
+      "JAR": 56,
       "JAE": 41,
       "CAR": 49,
       "RAST": 14,
@@ -9182,19 +9500,16 @@
   "source_pass_completed": true,
   "not_an_exhaustive_editorial_total": true,
   "weekly_refresh": {
-    "reviewed_on": "2026-11-30",
+    "reviewed_on": "2026-12-07",
     "mode": "fixed_private_master_22_journal_paper_review",
     "new_ids": [
-      "weekly-20261130-080b962e7730f5d8db",
-      "weekly-20261130-de3d5fa0f83a65dfe9",
-      "weekly-20261130-dd3b90e76684d2b678"
+      "weekly-20261207-26f15848698c66f9fe",
+      "weekly-20261207-1ae32a24d87f0bddac",
+      "weekly-20261207-8be97746c259ca8439",
+      "weekly-20261207-3a8c582dbf305ee5ec",
+      "weekly-20261207-4ff4c49d944ac23a7a"
     ],
-    "changed_ids": [
-      "accounting-rr-81f724f42a00abdc67",
-      "accounting-rr-b6a36b3a425577d746",
-      "accounting-rr-ba5c80f3a68d8b77ac",
-      "accounting-rr-c6dfc203e71c73035d"
-    ],
+    "changed_ids": [],
     "complete_scheduled_source_outcome_pass": true,
     "all_author_bodies_successfully_read": false,
     "source_visit_dates_preserved": true,

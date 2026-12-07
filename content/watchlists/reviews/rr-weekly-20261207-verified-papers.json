@@ -1,0 +1,2878 @@
+{
+  "reviewed_on": "2026-12-07",
+  "base_main_commit": "3fc82c740305427976cbe9b96382bcc4e2eee735",
+  "new_papers": [
+    {
+      "id": "weekly-20261207-11ebc53073b6f9132c",
+      "canonical_paper_id": "weekly-20261207-11ebc53073b6f9132c",
+      "title": "Pollution Pricing in Equilibrium: Production, Reallocation, and Aggregate Impacts",
+      "title_aliases": [
+        "Pollution pricing in equilibrium: Production, reallocation, and aggregate impacts"
+      ],
+      "authors": [
+        "R. Andrew Butters",
+        "Jackson Dorsey",
+        "Ivan Rudik"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "AER",
+      "journal_name": "American Economic Review",
+      "status": "R&R",
+      "paper_url": "https://www.nber.org/papers/w35682",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7377858",
+      "evidence_url": "https://www.jacksonfdorsey.com/",
+      "evidence_excerpt": "Paper: Pollution Pricing in Equilibrium: Production, Reallocation, and Aggregate Impacts. Public author disclosure: R&R. Journal: American Economic Review.",
+      "source_urls": [
+        "http://ivanrudik.com/",
+        "https://ivanrudik.com/",
+        "https://www.jacksonfdorsey.com/",
+        "https://www.jacksonfdorsey.com/papers/cv.pdf"
+      ],
+      "source_owner_names": [
+        "Jackson Dorsey",
+        "Ivan Rudik"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:03:10.895081+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "nber:35682",
+        "ssrn:7377858"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://www.jacksonfdorsey.com/",
+          "source_accessed_at": "2026-12-07T14:03:10.895081+00:00",
+          "status": "R&R",
+          "journal": "AER"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:03:10.895081+00:00"
+    },
+    {
+      "id": "weekly-20261207-cb74474cebfcc341f7",
+      "canonical_paper_id": "weekly-20261207-cb74474cebfcc341f7",
+      "title": "Auctions as Experiments",
+      "title_aliases": [],
+      "authors": [
+        "Mira Frick",
+        "Ryota Iijima",
+        "Yuhta Ishii",
+        "Nicholas Wu"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "ECTA",
+      "journal_name": "Econometrica",
+      "status": "R&R",
+      "paper_url": "https://drive.google.com/file/d/1r_Bt0Tw2L8ut70Scz5Igf17TM92JHzfC/view?usp=drive_link",
+      "ssrn_url": "",
+      "evidence_url": "https://nwu.io/research/",
+      "evidence_excerpt": "Paper: Auctions as Experiments. Public author disclosure: R&R. Journal: Econometrica.",
+      "source_urls": [
+        "https://nwu.io/research/",
+        "https://sites.google.com/site/mirafrickecon/home"
+      ],
+      "source_owner_names": [
+        "Nicholas Wu",
+        "Mira Frick"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:11:11.039941+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "gdrive:1r_Bt0Tw2L8ut70Scz5Igf17TM92JHzfC"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://nwu.io/research/",
+          "source_accessed_at": "2026-12-07T14:11:11.039941+00:00",
+          "status": "R&R",
+          "journal": "ECTA"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:11:11.039941+00:00"
+    },
+    {
+      "id": "weekly-20261207-8da371f8e8adf615c3",
+      "canonical_paper_id": "weekly-20261207-8da371f8e8adf615c3",
+      "title": "The Economics of Purity Norms: Caste, Social Interaction, and Women's Work in India",
+      "title_aliases": [],
+      "authors": [
+        "Patrick Agte",
+        "Arielle Bernhardt"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JPE",
+      "journal_name": "Journal of Political Economy",
+      "status": "R&R",
+      "paper_url": "https://patrickagte.github.io/patrickagte/AB_2026.pdf",
+      "ssrn_url": "",
+      "evidence_url": "https://www.patrickagte.com/",
+      "evidence_excerpt": "Paper: The Economics of Purity Norms: Caste, Social Interaction, and Women's Work in India. Public author disclosure: R&R. Journal: Journal of Political Economy.",
+      "source_urls": [
+        "https://www.patrickagte.com/"
+      ],
+      "source_owner_names": [
+        "Patrick Agte"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:06:21.963441+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "paper-url:https://patrickagte.github.io/patrickagte/AB_2026.pdf"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://www.patrickagte.com/",
+          "source_accessed_at": "2026-12-07T14:06:21.963441+00:00",
+          "status": "R&R",
+          "journal": "JPE"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:06:21.963441+00:00"
+    },
+    {
+      "id": "weekly-20261207-da5b8e7bc5652a6171",
+      "canonical_paper_id": "weekly-20261207-da5b8e7bc5652a6171",
+      "title": "The Economics and Measurement of Analyst Coverage Initiations",
+      "title_aliases": [],
+      "authors": [
+        "Jay Heon Jung",
+        "Yong Yu",
+        "Wuyang Zhao"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.jayheonjung.com/research",
+      "evidence_excerpt": "Paper: The Economics and Measurement of Analyst Coverage Initiations. Public author disclosure: R&R. Journal: Management Science.",
+      "source_urls": [
+        "https://www.jayheonjung.com/research"
+      ],
+      "source_owner_names": [
+        "Jay Heon Jung"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:04:47.851955+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://www.jayheonjung.com/research",
+          "source_accessed_at": "2026-12-07T14:04:47.851955+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:04:47.851955+00:00"
+    },
+    {
+      "id": "weekly-20261207-1d4abd75367013f838",
+      "canonical_paper_id": "weekly-20261207-1d4abd75367013f838",
+      "title": "Sufficient Statistics for the Misallocation Costs of Inflation",
+      "title_aliases": [
+        "The Misallocation Costs of Inflation: A Sufficient Statistics Approach"
+      ],
+      "authors": [
+        "Klaus Adam",
+        "Andrey Alexandrov",
+        "Henning Weber"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "AER",
+      "journal_name": "American Economic Review",
+      "status": "R&R",
+      "paper_url": "https://storage.e.jimdo.com/file/016efc04-3f29-4389-8db9-e5f562589b85/AER_2nd_rev.pdf",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6659220",
+      "evidence_url": "https://www.klaus-adam.com/",
+      "evidence_excerpt": "Paper: Sufficient Statistics for the Misallocation Costs of Inflation. Public author disclosure: R&R. Journal: American Economic Review.",
+      "source_urls": [
+        "https://www.klaus-adam.com/",
+        "https://www.klaus-adam.com/work-in-progress/"
+      ],
+      "source_owner_names": [
+        "Klaus Adam"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:06:18.648629+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "paper-url:https://storage.e.jimdo.com/file/016efc04-3f29-4389-8db9-e5f562589b85/AER_2nd_rev.pdf",
+        "ssrn:6659220"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://www.klaus-adam.com/",
+          "source_accessed_at": "2026-12-07T14:06:18.648629+00:00",
+          "status": "R&R",
+          "journal": "AER"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:06:18.648629+00:00"
+    },
+    {
+      "id": "weekly-20261207-25a0e1d55805506090",
+      "canonical_paper_id": "weekly-20261207-25a0e1d55805506090",
+      "title": "Do People Have Economic Expectations?",
+      "title_aliases": [],
+      "authors": [
+        "Peter Andre",
+        "Felix Chopra",
+        "Luca Michels",
+        "Johannes Wohlfart"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "AER",
+      "journal_name": "American Economic Review",
+      "status": "R&R",
+      "paper_url": "https://drive.google.com/file/d/1nKGXT32oorBCRdqNA1nnlkH50W44mEYt/view?usp=drive_link",
+      "ssrn_url": "",
+      "evidence_url": "https://www.peter-andre.com/",
+      "evidence_excerpt": "Paper: Do People Have Economic Expectations?. Public author disclosure: R&R. Journal: American Economic Review.",
+      "source_urls": [
+        "https://www.peter-andre.com/"
+      ],
+      "source_owner_names": [
+        "Peter Andre"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:06:24.204344+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "gdrive:1nKGXT32oorBCRdqNA1nnlkH50W44mEYt",
+        "ssrn:6535439",
+        "ssrn:6540450"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://www.peter-andre.com/",
+          "source_accessed_at": "2026-12-07T14:06:24.204344+00:00",
+          "status": "R&R",
+          "journal": "AER"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:06:24.204344+00:00"
+    },
+    {
+      "id": "weekly-20261207-154efb174cc550d695",
+      "canonical_paper_id": "weekly-20261207-154efb174cc550d695",
+      "title": "Friend or Foe: Delegating to an AI whose Alignment is Unknown",
+      "title_aliases": [],
+      "authors": [
+        "Drew Fudenberg",
+        "Annie Liang"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "AER",
+      "journal_name": "American Economic Review",
+      "status": "R&R",
+      "paper_url": "https://anniehliang.com/papers/pages/ai-alignment.html",
+      "ssrn_url": "",
+      "evidence_url": "https://anniehliang.com/",
+      "evidence_excerpt": "Paper: Friend or Foe: Delegating to an AI whose Alignment is Unknown. Public author disclosure: R&R. Journal: American Economic Review.",
+      "source_urls": [
+        "https://anniehliang.com/",
+        "https://anniehliang.com/CV-AnnieLiang.pdf"
+      ],
+      "source_owner_names": [
+        "Annie Liang"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:06:25.707976+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://anniehliang.com/",
+          "source_accessed_at": "2026-12-07T14:06:25.707976+00:00",
+          "status": "R&R",
+          "journal": "AER"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:06:25.707976+00:00"
+    },
+    {
+      "id": "weekly-20261207-26f15848698c66f9fe",
+      "canonical_paper_id": "weekly-20261207-26f15848698c66f9fe",
+      "title": "Mandatory Pay Range Disclosures in Job Postings",
+      "title_aliases": [
+        "Mandatory Pay Disclosures in Job Postings"
+      ],
+      "authors": [
+        "Jeroen K. G. Koenraadt",
+        "Nico Lehmann",
+        "Edith Leung",
+        "Stephanie van der Veen"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JAR",
+      "journal_name": "Journal of Accounting Research",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6431939",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6431939",
+      "evidence_url": "https://jeroenkoenraadt.com/",
+      "evidence_excerpt": "Paper: Mandatory Pay Range Disclosures in Job Postings. Public author disclosure: R&R. Journal: Journal of Accounting Research.",
+      "source_urls": [
+        "https://jeroenkoenraadt.com/"
+      ],
+      "source_owner_names": [
+        "Jeroen K G Koenraadt"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:06:36.029153+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:6431939"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://jeroenkoenraadt.com/",
+          "source_accessed_at": "2026-12-07T14:06:36.029153+00:00",
+          "status": "R&R",
+          "journal": "JAR"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:06:36.029153+00:00"
+    },
+    {
+      "id": "weekly-20261123-c361fea528b88aed88",
+      "canonical_paper_id": "weekly-20261123-c361fea528b88aed88",
+      "title": "Personal Financial Distress and Litigious Behavior",
+      "title_aliases": [],
+      "authors": [
+        "Paul G. Freed"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "RFS",
+      "journal_name": "The Review of Financial Studies",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4760919",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4760919",
+      "evidence_url": "https://pgfreedfinance.github.io/publications/",
+      "evidence_excerpt": "Paper: Personal Financial Distress and Litigious Behavior. Public author disclosure: R&R. Journal: The Review of Financial Studies.",
+      "source_urls": [
+        "https://pgfreedfinance.github.io/publications/"
+      ],
+      "source_owner_names": [
+        "Paul G. Freed"
+      ],
+      "first_seen": "2026-11-23",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:06:55.686947+00:00",
+      "applicable_views": [
+        "finance"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:4760919"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://pgfreedfinance.github.io/publications/",
+          "source_accessed_at": "2026-12-07T14:06:55.686947+00:00",
+          "status": "R&R",
+          "journal": "RFS"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:06:55.686947+00:00"
+    },
+    {
+      "id": "weekly-20261207-1ae32a24d87f0bddac",
+      "canonical_paper_id": "weekly-20261207-1ae32a24d87f0bddac",
+      "title": "Non-disclosure Agreements and the Market for Talent",
+      "title_aliases": [],
+      "authors": [
+        "Ed deHaan",
+        "Tao Wang",
+        "Frank Zhou",
+        "Yuqing Zhou"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JAR",
+      "journal_name": "Journal of Accounting Research",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7541802",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7541802",
+      "evidence_url": "https://www.yuqingzhou.com/research.html",
+      "evidence_excerpt": "Paper: Non-disclosure Agreements and the Market for Talent. Public author disclosure: R&R. Journal: Journal of Accounting Research.",
+      "source_urls": [
+        "https://www.yuqingzhou.com/research.html"
+      ],
+      "source_owner_names": [
+        "Yuqing Zhou"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:07:10.200045+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:7541802"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://www.yuqingzhou.com/research.html",
+          "source_accessed_at": "2026-12-07T14:07:10.200045+00:00",
+          "status": "R&R",
+          "journal": "JAR"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:07:10.200045+00:00"
+    },
+    {
+      "id": "weekly-20261207-92c7d4722d5395f7c3",
+      "canonical_paper_id": "weekly-20261207-92c7d4722d5395f7c3",
+      "title": "Private Equity Buyouts of High-Tech Targets",
+      "title_aliases": [],
+      "authors": [
+        "Paul M. Nary",
+        "Harbir Singh"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "SMJ",
+      "journal_name": "Strategic Management Journal",
+      "status": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2018/07/CV_P_Nary_Nov_2026-2.pdf",
+      "evidence_excerpt": "Paper: Private Equity Buyouts of High-Tech Targets. Public author disclosure: R&R. Journal: Strategic Management Journal.",
+      "source_urls": [
+        "https://faculty.wharton.upenn.edu/wp-content/uploads/2018/07/CV_P_Nary_Nov_2026-2.pdf",
+        "https://static1.squarespace.com/static/652ed4953e374b08a061c8fe/t/6af1d41063cfc12a0cb8e963/1794233360501/CV_P_Nary_November_2026.pdf"
+      ],
+      "source_owner_names": [
+        "Paul Nary"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:07:41.414281+00:00",
+      "applicable_views": [
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2018/07/CV_P_Nary_Nov_2026-2.pdf",
+          "source_accessed_at": "2026-12-07T14:07:41.414281+00:00",
+          "status": "R&R",
+          "journal": "SMJ"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:07:41.414281+00:00"
+    },
+    {
+      "id": "weekly-20261207-f286cc7e8b79b5571a",
+      "canonical_paper_id": "weekly-20261207-f286cc7e8b79b5571a",
+      "title": "Why Do Americans No Longer Work So Much More Than Non-Americans?",
+      "title_aliases": [],
+      "authors": [
+        "Serdar Birinci",
+        "Loukas Karabarbounis",
+        "Kurt See"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "QJE",
+      "journal_name": "The Quarterly Journal of Economics",
+      "status": "Reject & Resubmit",
+      "paper_url": "https://www.nber.org/papers/w35020",
+      "ssrn_url": "",
+      "evidence_url": "https://kurtsee.weebly.com/research.html",
+      "evidence_excerpt": "Paper: Why Do Americans No Longer Work So Much More Than Non-Americans?. Public author disclosure: Reject & Resubmit. Journal: The Quarterly Journal of Economics.",
+      "source_urls": [
+        "https://kurtsee.weebly.com/research.html"
+      ],
+      "source_owner_names": [
+        "Kurt See"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:13:33.103513+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "doi:10.21034/wp.813",
+        "nber:35020"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://kurtsee.weebly.com/research.html",
+          "source_accessed_at": "2026-12-07T14:13:33.103513+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "QJE"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:13:33.103513+00:00"
+    },
+    {
+      "id": "weekly-20261207-4e083d9b0f0f0e0ec0",
+      "canonical_paper_id": "weekly-20261207-4e083d9b0f0f0e0ec0",
+      "title": "Life-Cycle Fertility, Human Capital, and Family Polices: A Discrete-Continuous Choice Framework",
+      "title_aliases": [],
+      "authors": [
+        "George-Levi Gayle",
+        "Andrés Hincapié",
+        "Robert A. Miller"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JPE",
+      "journal_name": "Journal of Political Economy",
+      "status": "R&R",
+      "paper_url": "https://sites.wustl.edu/glgayle/files/2026/12/Gayle_Hincapie_Miller_LifeCycleFertility_JPE_May2025.pdf",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.wustl.edu/glgayle/research-2/",
+      "evidence_excerpt": "Paper: Life-Cycle Fertility, Human Capital, and Family Polices: A Discrete-Continuous Choice Framework. Public author disclosure: R&R. Journal: Journal of Political Economy.",
+      "source_urls": [
+        "https://sites.wustl.edu/glgayle/research-2/"
+      ],
+      "source_owner_names": [
+        "George-Levi Gayle"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:13:46.494889+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "paper-url:https://sites.wustl.edu/glgayle/files/2026/12/Gayle_Hincapie_Miller_LifeCycleFertility_JPE_May2025.pdf"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://sites.wustl.edu/glgayle/research-2/",
+          "source_accessed_at": "2026-12-07T14:13:46.494889+00:00",
+          "status": "R&R",
+          "journal": "JPE"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:13:46.494889+00:00"
+    },
+    {
+      "id": "weekly-20261207-a083e835816b5a3f72",
+      "canonical_paper_id": "weekly-20261207-a083e835816b5a3f72",
+      "title": "AI-Native Firms",
+      "title_aliases": [],
+      "authors": [
+        "Hyunjin Kim",
+        "Rembrand Koning"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "OS",
+      "journal_name": "Organization Science",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/abstract=6905079",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6905079",
+      "evidence_url": "https://www.kimhyunjin.com/research",
+      "evidence_excerpt": "Paper: AI-Native Firms. Public author disclosure: R&R. Journal: Organization Science.",
+      "source_urls": [
+        "https://www.kimhyunjin.com/research"
+      ],
+      "source_owner_names": [
+        "Hyunjin Kim"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:13:57.731494+00:00",
+      "applicable_views": [
+        "management"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:6905079"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://www.kimhyunjin.com/research",
+          "source_accessed_at": "2026-12-07T14:13:57.731494+00:00",
+          "status": "R&R",
+          "journal": "OS"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:13:57.731494+00:00"
+    },
+    {
+      "id": "weekly-20261207-631c57c29f1ded8527",
+      "canonical_paper_id": "weekly-20261207-631c57c29f1ded8527",
+      "title": "Gendered effects of a leader's calling orientation",
+      "title_aliases": [],
+      "authors": [
+        "Yuna Cho",
+        "Soojin Oh",
+        "Kira Schabram"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "OS",
+      "journal_name": "Organization Science",
+      "status": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.yuna-cho.com/research",
+      "evidence_excerpt": "Paper: Gendered effects of a leader's calling orientation. Public author disclosure: R&R. Journal: Organization Science.",
+      "source_urls": [
+        "https://www.yuna-cho.com/research"
+      ],
+      "source_owner_names": [
+        "Yuna Cho"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:14:14.392212+00:00",
+      "applicable_views": [
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://www.yuna-cho.com/research",
+          "source_accessed_at": "2026-12-07T14:14:14.392212+00:00",
+          "status": "R&R",
+          "journal": "OS"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:14:14.392212+00:00"
+    },
+    {
+      "id": "weekly-20261207-439169e93cef06a23b",
+      "canonical_paper_id": "weekly-20261207-439169e93cef06a23b",
+      "title": "Under-training by Employers in Informal Labor Markets: Evidence from Burundi",
+      "title_aliases": [],
+      "authors": [
+        "Luisa Cefala",
+        "Pedro Naso",
+        "Michel Ndayikeza",
+        "Nicholas Swanson"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JPE",
+      "journal_name": "Journal of Political Economy",
+      "status": "R&R",
+      "paper_url": "https://drive.google.com/file/d/1l00NDXxf-q3GSKU3g8Yo9ivM1cu6M51D/view?usp=drive_link",
+      "ssrn_url": "",
+      "evidence_url": "https://nicholasgswanson.github.io/research/",
+      "evidence_excerpt": "Paper: Under-training by Employers in Informal Labor Markets: Evidence from Burundi. Public author disclosure: R&R. Journal: Journal of Political Economy.",
+      "source_urls": [
+        "https://nicholasgswanson.github.io/research/"
+      ],
+      "source_owner_names": [
+        "Nicholas Swanson"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:15:44.829153+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "gdrive:1l00NDXxf-q3GSKU3g8Yo9ivM1cu6M51D"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://nicholasgswanson.github.io/research/",
+          "source_accessed_at": "2026-12-07T14:15:44.829153+00:00",
+          "status": "R&R",
+          "journal": "JPE"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:15:44.829153+00:00"
+    },
+    {
+      "id": "weekly-20261123-567d369d704b706150",
+      "canonical_paper_id": "weekly-20261123-567d369d704b706150",
+      "title": "Adapting for Scale? Experimental Evidence on Technology-Aided Instruction in India",
+      "title_aliases": [],
+      "authors": [
+        "Karthik Muralidharan",
+        "Abhijeet Singh"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JPE",
+      "journal_name": "Journal of Political Economy",
+      "status": "R&R",
+      "paper_url": "https://www.nber.org/papers/w34205",
+      "ssrn_url": "",
+      "evidence_url": "https://econweb.ucsd.edu/~kamurali/Research.html",
+      "evidence_excerpt": "Paper: Adapting for Scale? Experimental Evidence on Technology-Aided Instruction in India. Public author disclosure: R&R. Journal: Journal of Political Economy.",
+      "source_urls": [
+        "https://econweb.ucsd.edu/~kamurali/Research.html"
+      ],
+      "source_owner_names": [
+        "Karthik Muralidharan"
+      ],
+      "first_seen": "2026-11-23",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:15:38.879282+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "nber:34205",
+        "paper-url:https://econweb.ucsd.edu/~kamurali/papers/Working Papers/Adapting for Scale? Experimental Evidence on Technology-Aided Instruction in India (Current Draft).pdf"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://econweb.ucsd.edu/~kamurali/Research.html",
+          "source_accessed_at": "2026-12-07T14:15:38.879282+00:00",
+          "status": "R&R",
+          "journal": "JPE"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:15:38.879282+00:00"
+    },
+    {
+      "id": "weekly-20261207-6a66adb987de494fa1",
+      "canonical_paper_id": "weekly-20261207-6a66adb987de494fa1",
+      "title": "Micro Shocks and Macro Fluctuations in the Information Network",
+      "title_aliases": [],
+      "authors": [
+        "Zhen Huo",
+        "Minghao Li",
+        "Jieran Wu",
+        "Huan Xiong"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "ECTA",
+      "journal_name": "Econometrica",
+      "status": "R&R",
+      "paper_url": "https://zhenhuo.weebly.com/uploads/2/6/4/8/26480716/manuscript_maintext.pdf",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7078998",
+      "evidence_url": "https://zhenhuo.weebly.com/research.html",
+      "evidence_excerpt": "Paper: Micro Shocks and Macro Fluctuations in the Information Network. Public author disclosure: R&R. Journal: Econometrica.",
+      "source_urls": [
+        "https://zhenhuo.weebly.com/research.html"
+      ],
+      "source_owner_names": [
+        "Zhen Huo"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:15:55.369932+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "paper-url:https://zhenhuo.weebly.com/uploads/2/6/4/8/26480716/supp_appendix.pdf",
+        "ssrn:7078998"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://zhenhuo.weebly.com/research.html",
+          "source_accessed_at": "2026-12-07T14:15:55.369932+00:00",
+          "status": "R&R",
+          "journal": "ECTA"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:15:55.369932+00:00"
+    },
+    {
+      "id": "weekly-20261207-759f3f4a00be0c1100",
+      "canonical_paper_id": "weekly-20261207-759f3f4a00be0c1100",
+      "title": "Giving up and Moving on: Temporal Shifts in Attention and Responses to Increasingly Unsolvable Problems",
+      "title_aliases": [],
+      "authors": [
+        "Jay Park",
+        "Phil Bromiley",
+        "John Joseph",
+        "Xavier Sobrepere"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "SMJ",
+      "journal_name": "Strategic Management Journal",
+      "status": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.uci.edu/jaypark/research/",
+      "evidence_excerpt": "Paper: Giving up and Moving on: Temporal Shifts in Attention and Responses to Increasingly Unsolvable Problems. Public author disclosure: R&R. Journal: Strategic Management Journal.",
+      "source_urls": [
+        "https://sites.uci.edu/jaypark/research/"
+      ],
+      "source_owner_names": [
+        "Jay Park"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:16:53.774503+00:00",
+      "applicable_views": [
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://sites.uci.edu/jaypark/research/",
+          "source_accessed_at": "2026-12-07T14:16:53.774503+00:00",
+          "status": "R&R",
+          "journal": "SMJ"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:16:53.774503+00:00"
+    },
+    {
+      "id": "weekly-20261207-dc1c76dc57f345346d",
+      "canonical_paper_id": "weekly-20261207-dc1c76dc57f345346d",
+      "title": "Repeated Matching Games: An Empirical Framework",
+      "title_aliases": [],
+      "authors": [
+        "Pauline Corblet",
+        "Jeremy T. Fox",
+        "Alfred Galichon"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "ECTA",
+      "journal_name": "Econometrica",
+      "status": "R&R",
+      "paper_url": "https://arxiv.org/abs/2510.02737",
+      "ssrn_url": "",
+      "evidence_url": "https://fox.web.rice.edu/",
+      "evidence_excerpt": "Paper: Repeated Matching Games: An Empirical Framework. Public author disclosure: R&R. Journal: Econometrica.",
+      "source_urls": [
+        "https://fox.web.rice.edu/"
+      ],
+      "source_owner_names": [
+        "Jeremy T. Fox"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:23:11.472553+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "arxiv:2510.02737"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://fox.web.rice.edu/",
+          "source_accessed_at": "2026-12-07T14:23:11.472553+00:00",
+          "status": "R&R",
+          "journal": "ECTA"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:23:11.472553+00:00"
+    },
+    {
+      "id": "weekly-20261207-7e78f82f9bb9417247",
+      "canonical_paper_id": "weekly-20261207-7e78f82f9bb9417247",
+      "title": "Retail Investors and Analysts",
+      "title_aliases": [],
+      "authors": [
+        "R. David McLean",
+        "Jeffrey Pontiff",
+        "Christopher Reilly"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "RFS",
+      "journal_name": "The Review of Financial Studies",
+      "status": "Reject & Resubmit",
+      "paper_url": "https://haslam.utk.edu/wp-content/uploads/2022/09/Retail-Investors-and-Analysts-McLean-1.pdf",
+      "ssrn_url": "",
+      "evidence_url": "https://www.reillyfinance.com/research",
+      "evidence_excerpt": "Paper: Retail Investors and Analysts. Public author disclosure: Reject & Resubmit. Journal: The Review of Financial Studies.",
+      "source_urls": [
+        "https://www.reillyfinance.com/research"
+      ],
+      "source_owner_names": [
+        "Christopher Reilly"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:06:52.845381+00:00",
+      "applicable_views": [
+        "finance"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://www.reillyfinance.com/research",
+          "source_accessed_at": "2026-12-07T14:06:52.845381+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "RFS"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:06:52.845381+00:00"
+    },
+    {
+      "id": "weekly-20261207-060f1c56843379655d",
+      "canonical_paper_id": "weekly-20261207-060f1c56843379655d",
+      "title": "A Multivariate Covariate-Enhanced False Discovery Rate Method: Evidence from Technical Trading in Currency Markets",
+      "title_aliases": [],
+      "authors": [
+        "Ilias Filippou",
+        "Po-Hsuan Hsu",
+        "Tren Ma",
+        "Georgios Sermpinis",
+        "Mark P. Taylor"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JFQA",
+      "journal_name": "Journal of Financial and Quantitative Analysis",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4716505",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4716505",
+      "evidence_url": "https://trenma.github.io/research/",
+      "evidence_excerpt": "Paper: A Multivariate Covariate-Enhanced False Discovery Rate Method: Evidence from Technical Trading in Currency Markets. Public author disclosure: R&R. Journal: Journal of Financial and Quantitative Analysis.",
+      "source_urls": [
+        "https://trenma.github.io/research/"
+      ],
+      "source_owner_names": [
+        "Tren Ma"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:13:31.088546+00:00",
+      "applicable_views": [
+        "finance"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:4716505"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://trenma.github.io/research/",
+          "source_accessed_at": "2026-12-07T14:13:31.088546+00:00",
+          "status": "R&R",
+          "journal": "JFQA"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:13:31.088546+00:00"
+    },
+    {
+      "id": "weekly-20261207-c1e912e754ac188315",
+      "canonical_paper_id": "weekly-20261207-c1e912e754ac188315",
+      "title": "Human-Computer Interactions in Demand Forecasting and Labor Scheduling Decisions",
+      "title_aliases": [],
+      "authors": [
+        "Jorge A. Tamayo",
+        "Caleb Kwon",
+        "Ananth Raman"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "https://www.hbs.edu/ris/Publication%20Files/Human-Computer%20Interactions%20in%20Demand%20Forecasting%20and%20Labor%20Scheduling%20Decisions_cae7bcc3-eacb-4957-9ad9-7eb4e9a32eea.pdf",
+      "ssrn_url": "",
+      "evidence_url": "https://www.jorge-tamayo.com/research",
+      "evidence_excerpt": "Paper: Human-Computer Interactions in Demand Forecasting and Labor Scheduling Decisions. Public author disclosure: R&R. Journal: Management Science.",
+      "source_urls": [
+        "http://www.jorge-tamayo.com/research",
+        "https://www.jorge-tamayo.com/research"
+      ],
+      "source_owner_names": [
+        "Jorge A. Tamayo"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:07:01.888350+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://www.jorge-tamayo.com/research",
+          "source_accessed_at": "2026-12-07T14:07:01.888350+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:07:01.888350+00:00"
+    },
+    {
+      "id": "weekly-20261207-8be97746c259ca8439",
+      "canonical_paper_id": "weekly-20261207-8be97746c259ca8439",
+      "title": "Labor and Corporate Information Environment",
+      "title_aliases": [
+        "Labor and the Corporate Information Environment",
+        "Labor and the Corporate Information Environment: A Review."
+      ],
+      "authors": [
+        "John Manuel Barrios",
+        "Jung Ho Choi",
+        "Carolyn Deller",
+        "Joseph Pacelli",
+        "Heidi A. Packard"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JAR",
+      "journal_name": "Journal of Accounting Research",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6390718",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6390718",
+      "evidence_url": "https://www.gsb.stanford.edu/sites/default/files/faculty/cv/cv-jungho-choi-10-2026.pdf",
+      "evidence_excerpt": "Paper: Labor and Corporate Information Environment. Public author disclosure: R&R. Journal: Journal of Accounting Research.",
+      "source_urls": [
+        "https://www.gsb.stanford.edu/sites/default/files/faculty/cv/cv-jungho-choi-10-2026.pdf"
+      ],
+      "source_owner_names": [
+        "Jung Ho Choi"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:07:26.637809+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://www.gsb.stanford.edu/sites/default/files/faculty/cv/cv-jungho-choi-10-2026.pdf",
+          "source_accessed_at": "2026-12-07T14:07:26.637809+00:00",
+          "status": "R&R",
+          "journal": "JAR"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:07:26.637809+00:00"
+    },
+    {
+      "id": "weekly-20261207-3a8c582dbf305ee5ec",
+      "canonical_paper_id": "weekly-20261207-3a8c582dbf305ee5ec",
+      "title": "Picking Winners: Managerial Ability and Capital Allocation",
+      "title_aliases": [],
+      "authors": [
+        "Andreas Benz",
+        "Peter R. Demerjian",
+        "Daniel Hoang",
+        "Martin E. Ruckes"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "TAR",
+      "journal_name": "The Accounting Review",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4601628",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4601628",
+      "evidence_url": "https://cf.uni-hohenheim.de/daniel-hoang",
+      "evidence_excerpt": "Paper: Picking Winners: Managerial Ability and Capital Allocation. Public author disclosure: R&R. Journal: The Accounting Review.",
+      "source_urls": [
+        "https://cf.uni-hohenheim.de/daniel-hoang"
+      ],
+      "source_owner_names": [
+        "Daniel Hoang"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:34:00.129721+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:4601628"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://cf.uni-hohenheim.de/daniel-hoang",
+          "source_accessed_at": "2026-12-07T14:34:00.129721+00:00",
+          "status": "R&R",
+          "journal": "TAR"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:34:00.129721+00:00"
+    },
+    {
+      "id": "weekly-20261207-7658e7ba9fe191198f",
+      "canonical_paper_id": "weekly-20261207-7658e7ba9fe191198f",
+      "title": "Organizing for Innovation: How Team Configurations Vary With Modularity and Breadth of Application",
+      "title_aliases": [],
+      "authors": [
+        "Keyvan Vakili",
+        "Sarah Kaplan"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "SMJ",
+      "journal_name": "Strategic Management Journal",
+      "status": "R&R",
+      "paper_url": "https://keyvanvakili.github.io/underreviewpaper/2019-02-01-organizing-for-innovation",
+      "ssrn_url": "",
+      "evidence_url": "http://www.keyvanvakili.com/cv/",
+      "evidence_excerpt": "Paper: Organizing for Innovation: How Team Configurations Vary With Modularity and Breadth of Application. Public author disclosure: R&R. Journal: Strategic Management Journal.",
+      "source_urls": [
+        "http://www.keyvanvakili.com/cv/",
+        "http://www.keyvanvakili.com/underreviewpapers/"
+      ],
+      "source_owner_names": [
+        "Keyvan Vakili"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:16:49.642110+00:00",
+      "applicable_views": [
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "http://www.keyvanvakili.com/cv/",
+          "source_accessed_at": "2026-12-07T14:16:49.642110+00:00",
+          "status": "R&R",
+          "journal": "SMJ"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:16:49.642110+00:00"
+    },
+    {
+      "id": "weekly-20261207-c31d56b2b554c70410",
+      "canonical_paper_id": "weekly-20261207-c31d56b2b554c70410",
+      "title": "Alt-banking or alt-private equity? BDCs and the rise of private lending",
+      "title_aliases": [
+        "The Growth of Private Lending and Retail Access to Alternative Investments"
+      ],
+      "authors": [
+        "David T. Robinson",
+        "Melanie Wallskog"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "RF",
+      "journal_name": "Review of Finance",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5433596",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5433596",
+      "evidence_url": "https://melaniewallskog.github.io/files/wallskog_cv.pdf",
+      "evidence_excerpt": "Paper: Alt-banking or alt-private equity? BDCs and the rise of private lending. Public author disclosure: R&R. Journal: Review of Finance.",
+      "source_urls": [
+        "https://melaniewallskog.github.io/files/wallskog_cv.pdf"
+      ],
+      "source_owner_names": [
+        "Melanie Wallskog"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:48:00.604432+00:00",
+      "applicable_views": [
+        "finance"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:5433596"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://melaniewallskog.github.io/files/wallskog_cv.pdf",
+          "source_accessed_at": "2026-12-07T14:48:00.604432+00:00",
+          "status": "R&R",
+          "journal": "RF"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:48:00.604432+00:00"
+    },
+    {
+      "id": "weekly-20261207-988376cb9832cb2b24",
+      "canonical_paper_id": "weekly-20261207-988376cb9832cb2b24",
+      "title": "Do Local Bank Branches Shape Mortgage Origination?",
+      "title_aliases": [],
+      "authors": [
+        "Janet Gao",
+        "Yufeng Wu",
+        "Tim Zhang"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JFE",
+      "journal_name": "Journal of Financial Economics",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4329311",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4329311",
+      "evidence_url": "https://sites.google.com/site/yufengwufinance/home",
+      "evidence_excerpt": "Paper: Do Local Bank Branches Shape Mortgage Origination?. Public author disclosure: R&R. Journal: Journal of Financial Economics.",
+      "source_urls": [
+        "https://sites.google.com/site/tengtimzhang/research",
+        "https://sites.google.com/site/yufengwufinance/home"
+      ],
+      "source_owner_names": [
+        "Tim Zhang",
+        "Yufeng Wu"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T15:02:09.594686+00:00",
+      "applicable_views": [
+        "finance"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:4329311"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://sites.google.com/site/yufengwufinance/home",
+          "source_accessed_at": "2026-12-07T15:02:09.594686+00:00",
+          "status": "R&R",
+          "journal": "JFE"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T15:02:09.594686+00:00"
+    },
+    {
+      "id": "weekly-20261207-4ff4c49d944ac23a7a",
+      "canonical_paper_id": "weekly-20261207-4ff4c49d944ac23a7a",
+      "title": "SEC Comment Letters on Mutual Fund Disclosures",
+      "title_aliases": [],
+      "authors": [
+        "Chengfeng Du",
+        "Kai Du",
+        "Shuyang Wang",
+        "Zhe Wang"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "TAR",
+      "journal_name": "The Accounting Review",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3998042",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3998042",
+      "evidence_url": "https://sites.google.com/site/zhewang192/research",
+      "evidence_excerpt": "Paper: SEC Comment Letters on Mutual Fund Disclosures. Public author disclosure: R&R. Journal: The Accounting Review.",
+      "source_urls": [
+        "https://sites.google.com/site/zhewang192/research"
+      ],
+      "source_owner_names": [
+        "Zhe Wang"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T15:03:34.527521+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:3998042"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://sites.google.com/site/zhewang192/research",
+          "source_accessed_at": "2026-12-07T15:03:34.527521+00:00",
+          "status": "R&R",
+          "journal": "TAR"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T15:03:34.527521+00:00"
+    },
+    {
+      "id": "weekly-20261207-65a5e0fde6098f8c8b",
+      "canonical_paper_id": "weekly-20261207-65a5e0fde6098f8c8b",
+      "title": "Choosing Pension Fund Investment Consultants",
+      "title_aliases": [],
+      "authors": [
+        "Aleksandar Andonov",
+        "Matteo Bonetti",
+        "Irina Stefanescu"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4306217",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4306217",
+      "evidence_url": "https://sites.google.com/site/irinastefanescu0189/research",
+      "evidence_excerpt": "Paper: Choosing Pension Fund Investment Consultants. Public author disclosure: R&R. Journal: Management Science.",
+      "source_urls": [
+        "https://sites.google.com/site/irinastefanescu0189/research"
+      ],
+      "source_owner_names": [
+        "Irina Stefanescu"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T15:11:40.371205+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:4306217"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://sites.google.com/site/irinastefanescu0189/research",
+          "source_accessed_at": "2026-12-07T15:11:40.371205+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T15:11:40.371205+00:00"
+    },
+    {
+      "id": "weekly-20261207-32de30482d8cca97f1",
+      "canonical_paper_id": "weekly-20261207-32de30482d8cca97f1",
+      "title": "Can Machines Understand Analyst Skills?",
+      "title_aliases": [],
+      "authors": [
+        "Sean Cao",
+        "Norman Guo",
+        "Houping Xiao",
+        "Baozhong Yang"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JF",
+      "journal_name": "The Journal of Finance",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4742174",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4742174",
+      "evidence_url": "https://sites.google.com/view/baozhongyang/research",
+      "evidence_excerpt": "Paper: Can Machines Understand Analyst Skills?. Public author disclosure: R&R. Journal: The Journal of Finance.",
+      "source_urls": [
+        "https://sites.google.com/view/baozhongyang/research"
+      ],
+      "source_owner_names": [
+        "Baozhong Yang"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T15:12:34.435834+00:00",
+      "applicable_views": [
+        "finance"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:4742174"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://sites.google.com/view/baozhongyang/research",
+          "source_accessed_at": "2026-12-07T15:12:34.435834+00:00",
+          "status": "R&R",
+          "journal": "JF"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T15:12:34.435834+00:00"
+    },
+    {
+      "id": "weekly-20261207-a877b5fa382f1000b9",
+      "canonical_paper_id": "weekly-20261207-a877b5fa382f1000b9",
+      "title": "The Paradox of Opportunity: Socioeconomic Origins of Financial Gender Gaps",
+      "title_aliases": [],
+      "authors": [
+        "Athena Tsouderou",
+        "Şelale Tüzel"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JFE",
+      "journal_name": "Journal of Financial Economics",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4860259",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4860259",
+      "evidence_url": "https://sites.google.com/view/athenatsouderou/research",
+      "evidence_excerpt": "Paper: The Paradox of Opportunity: Socioeconomic Origins of Financial Gender Gaps. Public author disclosure: R&R. Journal: Journal of Financial Economics.",
+      "source_urls": [
+        "https://sites.google.com/view/athenatsouderou/research"
+      ],
+      "source_owner_names": [
+        "Athena Tsouderou"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T15:14:35.680217+00:00",
+      "applicable_views": [
+        "finance"
+      ],
+      "working_paper_identifiers": [
+        "gdrive:1Uh5VuNymoNrmv1wTdtFIg990wYbMbOEl",
+        "ssrn:4860259"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://sites.google.com/view/athenatsouderou/research",
+          "source_accessed_at": "2026-12-07T15:14:35.680217+00:00",
+          "status": "R&R",
+          "journal": "JFE"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T15:14:35.680217+00:00"
+    },
+    {
+      "id": "weekly-20261207-30c412627601ff6048",
+      "canonical_paper_id": "weekly-20261207-30c412627601ff6048",
+      "title": "Do Too Many Cooks Spoil the Broth? How Reporting to Multiple Managers Affects Worker Performance",
+      "title_aliases": [],
+      "authors": [
+        "Rocio Bonet",
+        "Juan Pablo Madiedo",
+        "Fabrizio Salvador",
+        "Athena Tsouderou"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "OS",
+      "journal_name": "Organization Science",
+      "status": "R&R",
+      "paper_url": "https://drive.google.com/file/d/1Y8F-BvdxXezri3yc4n1DYV_R2Nzji7Pz/view?usp=sharing",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/view/athenatsouderou/research",
+      "evidence_excerpt": "Paper: Do Too Many Cooks Spoil the Broth? How Reporting to Multiple Managers Affects Worker Performance. Public author disclosure: R&R. Journal: Organization Science.",
+      "source_urls": [
+        "https://sites.google.com/view/athenatsouderou/research"
+      ],
+      "source_owner_names": [
+        "Athena Tsouderou"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T15:14:35.680217+00:00",
+      "applicable_views": [
+        "management"
+      ],
+      "working_paper_identifiers": [
+        "gdrive:1Y8F-BvdxXezri3yc4n1DYV_R2Nzji7Pz"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://sites.google.com/view/athenatsouderou/research",
+          "source_accessed_at": "2026-12-07T15:14:35.680217+00:00",
+          "status": "R&R",
+          "journal": "OS"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T15:14:35.680217+00:00"
+    },
+    {
+      "id": "weekly-20261207-ee12d26c57ba62e69b",
+      "canonical_paper_id": "weekly-20261207-ee12d26c57ba62e69b",
+      "title": "How Anti-ESG Pressure Affects Investment: Evidence from Retirement Savings",
+      "title_aliases": [],
+      "authors": [
+        "Jane Danyu Zhang"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JF",
+      "journal_name": "The Journal of Finance",
+      "status": "Reject & Resubmit",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4898300",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4898300",
+      "evidence_url": "https://sites.google.com/view/danyu-zhang/research",
+      "evidence_excerpt": "Paper: How Anti-ESG Pressure Affects Investment: Evidence from Retirement Savings. Public author disclosure: Reject & Resubmit. Journal: The Journal of Finance.",
+      "source_urls": [
+        "https://sites.google.com/view/danyu-zhang/research"
+      ],
+      "source_owner_names": [
+        "Jane Danyu Zhang"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T15:16:02.010594+00:00",
+      "applicable_views": [
+        "finance"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://sites.google.com/view/danyu-zhang/research",
+          "source_accessed_at": "2026-12-07T15:16:02.010594+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "JF"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T15:16:02.010594+00:00"
+    },
+    {
+      "id": "weekly-20261207-6318dd14431cefba90",
+      "canonical_paper_id": "weekly-20261207-6318dd14431cefba90",
+      "title": "Job Ads as Signals : Evidence from a Priced Amenity and Worker Beliefs",
+      "title_aliases": [
+        "Job Ads as Signals: Evidence from a Priced Amenity and Worker Beliefs"
+      ],
+      "authors": [
+        "Pawel Adrjan",
+        "Mária Balgová",
+        "Simon Jäger",
+        "Jonas Jessen",
+        "Jason Sockin"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "AER",
+      "journal_name": "American Economic Review",
+      "status": "Reject & Resubmit",
+      "paper_url": "https://www.ifo.de/en/cesifo/publications/2026/working-paper/job-ads-signals-evidence-priced-amenity-and-worker-beliefs",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/view/jasonsockin/home/working-papers",
+      "evidence_excerpt": "Paper: Job Ads as Signals : Evidence from a Priced Amenity and Worker Beliefs. Public author disclosure: Reject & Resubmit. Journal: American Economic Review.",
+      "source_urls": [
+        "https://sites.google.com/view/jasonsockin/home/working-papers",
+        "https://sites.google.com/view/jesseneconomist/work-in-progress"
+      ],
+      "source_owner_names": [
+        "Jonas Jessen",
+        "Jason Sockin"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T15:03:57.136112+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "dropbox:9r2x39oe8aalo0vk7icbc",
+        "paper-url:https://www.dropbox.com/scl/fi/9r2x39oe8aalo0vk7icbc/Adrjan-et-al.-2026-Job-Ads-as-Signals.pdf?rlkey=4v7kzf5ldjhz1c0mj0s8ldc0l&dl=0"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://sites.google.com/view/jasonsockin/home/working-papers",
+          "source_accessed_at": "2026-12-07T15:03:57.136112+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "AER"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T15:03:57.136112+00:00"
+    },
+    {
+      "id": "weekly-20261207-cbb768c55cc70741bc",
+      "canonical_paper_id": "weekly-20261207-cbb768c55cc70741bc",
+      "title": "Inflation Risk, Ambiguity, and the Cross-Section of Stock Returns",
+      "title_aliases": [],
+      "authors": [
+        "Ming Zeng",
+        "Guihai Zhao"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JFQA",
+      "journal_name": "Journal of Financial and Quantitative Analysis",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4567085",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4567085",
+      "evidence_url": "https://sites.google.com/view/ming-zeng/working-papers",
+      "evidence_excerpt": "Paper: Inflation Risk, Ambiguity, and the Cross-Section of Stock Returns. Public author disclosure: R&R. Journal: Journal of Financial and Quantitative Analysis.",
+      "source_urls": [
+        "https://sites.google.com/view/ming-zeng/working-papers"
+      ],
+      "source_owner_names": [
+        "Ming Zeng"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T15:17:07.143814+00:00",
+      "applicable_views": [
+        "finance"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:4567085"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://sites.google.com/view/ming-zeng/working-papers",
+          "source_accessed_at": "2026-12-07T15:17:07.143814+00:00",
+          "status": "R&R",
+          "journal": "JFQA"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T15:17:07.143814+00:00"
+    }
+  ],
+  "reviewed_actions": [
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-11ebc53073b6f9132c",
+      "title": "Pollution Pricing in Equilibrium: Production, Reallocation, and Aggregate Impacts",
+      "views": [
+        "economics"
+      ],
+      "journal": "AER",
+      "status": "R&R",
+      "manual_approval_basis": "Current own Dorsey card explicitly states AER revise and resubmit; primary NBER35682 and SSRN7377858 corroborate the complete three-author working paper. The current Crossref query returned no identified same-paper formal journal publication."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-cb74474cebfcc341f7",
+      "title": "Auctions as Experiments",
+      "views": [
+        "economics"
+      ],
+      "journal": "ECTA",
+      "status": "R&R",
+      "manual_approval_basis": "Current own Nicholas Wu card binds this complete title and all three named collaborators to Econometrica R&R. Frick/Iijima/Ishii primary pages independently corroborate the four-author project; no stronger same-paper decision in current acquired author sources."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-8da371f8e8adf615c3",
+      "title": "The Economics of Purity Norms: Caste, Social Interaction, and Women's Work in India",
+      "views": [
+        "economics"
+      ],
+      "journal": "JPE",
+      "status": "R&R",
+      "manual_approval_basis": "Current own Patrick Agte page states this full current title, joint with Arielle Bernhardt and JPE R&R in the same card. The June2026 LSE/STICERD primary seminar confirms the same two-author project; the separate JPE Microeconomics forthcoming item in his CV has a different title and byline."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-da5b8e7bc5652a6171",
+      "title": "The Economics and Measurement of Analyst Coverage Initiations",
+      "views": [
+        "finance",
+        "management"
+      ],
+      "journal": "MS",
+      "status": "R&R",
+      "manual_approval_basis": "Individually isolated the own Jay Heon Jung paper section between adjacent working papers; title, MS decision and both fully named collaborators Yong Yu and Wuyang Zhao are literal in this one bounded section. No stronger status for this same paper was identified."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-1d4abd75367013f838",
+      "title": "Sufficient Statistics for the Misallocation Costs of Inflation",
+      "views": [
+        "economics"
+      ],
+      "journal": "AER",
+      "status": "R&R",
+      "manual_approval_basis": "Current own Klaus Adam record explicitly says revised and resubmitted to AER and names Alexandrov and Weber. December2026 draft uses the current title; SSRN6659220 carries the older Misallocation Costs of Inflation: A Sufficient Statistics Approach title with the same three authors. A working-paper registration is not journal publication."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-25a0e1d55805506090",
+      "title": "Do People Have Economic Expectations?",
+      "views": [
+        "economics"
+      ],
+      "journal": "AER",
+      "status": "R&R",
+      "manual_approval_basis": "Current own Peter Andre complete paper card states AER R&R and names Chopra, Michels and Wohlfart. Primary SSRN6535439 and6540450 and NBER November2026 agenda corroborate the same complete four-author working paper, not separate journal publications."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-154efb174cc550d695",
+      "title": "Friend or Foe: Delegating to an AI whose Alignment is Unknown",
+      "views": [
+        "economics"
+      ],
+      "journal": "AER",
+      "status": "R&R",
+      "manual_approval_basis": "Current own Annie Liang card and paper-specific BibTeX literally list Drew Fudenberg and Annie Liang and AER revise and resubmit. The EC26 extended abstract is separately identified and does not establish a formal journal acceptance."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-26f15848698c66f9fe",
+      "title": "Mandatory Pay Range Disclosures in Job Postings",
+      "views": [
+        "accounting"
+      ],
+      "journal": "JAR",
+      "status": "R&R",
+      "manual_approval_basis": "Current acquired own Koenraadt card explicitly says JAR R&R and lists Lehmann, Leung and van der Veen. Primary SSRN6431939 verifies the same full four-author working paper under the shorter title Mandatory Pay Disclosures in Job Postings. The current own-page title takes priority; its full owner heading supplies K. G."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261123-c361fea528b88aed88",
+      "title": "Personal Financial Distress and Litigious Behavior",
+      "views": [
+        "finance"
+      ],
+      "journal": "RFS",
+      "status": "R&R",
+      "manual_approval_basis": "Current own Paul G. Freed card explicitly says sole-authored and RFS revise and resubmit. Primary SSRN4760919 confirms the same full title and sole full author with a November2026 revision; no stronger same-paper decision identified."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-1ae32a24d87f0bddac",
+      "title": "Non-disclosure Agreements and the Market for Talent",
+      "views": [
+        "accounting"
+      ],
+      "journal": "JAR",
+      "status": "R&R",
+      "manual_approval_basis": "Current own Yuqing Zhou paper card literally lists deHaan, Wang and Frank Zhou with JAR R&R. Primary SSRN7541802 corroborates all four complete authors and exact same working-paper identity; no stronger publication decision identified."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-92c7d4722d5395f7c3",
+      "title": "Private Equity Buyouts of High-Tech Targets",
+      "views": [
+        "management"
+      ],
+      "journal": "SMJ",
+      "status": "R&R",
+      "manual_approval_basis": "Current acquired own Paul M. Nary November2026 CV explicitly lists Nary and Harbir Singh with first-round SMJ R&R in one citation. Earlier April2026 and September2025 own CVs corroborate this project; his published divestitures/AMR papers have different titles and bylines."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-f286cc7e8b79b5571a",
+      "title": "Why Do Americans No Longer Work So Much More Than Non-Americans?",
+      "views": [
+        "economics"
+      ],
+      "journal": "QJE",
+      "status": "Reject & Resubmit",
+      "manual_approval_basis": "Current own Kurt See card explicitly states Reject and resubmit QJE, separately from strict R&R. Primary NBER35020 and Minneapolis Fed WP813 confirm Birinci, Karabarbounis and See; DOI10.21034/wp.813 is a working paper and not journal publication."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-4e083d9b0f0f0e0ec0",
+      "title": "Life-Cycle Fertility, Human Capital, and Family Polices: A Discrete-Continuous Choice Framework",
+      "views": [
+        "economics"
+      ],
+      "journal": "JPE",
+      "status": "R&R",
+      "manual_approval_basis": "Current own Gayle research card binds the full title, Hincapie and Miller to JPE revise and resubmit. Hincapie own May2025 cover and January2026 CV corroborate the full three-author project and JPE R&R. The paper cover also spells Polices, so no unsupported silent title correction."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-a083e835816b5a3f72",
+      "title": "AI-Native Firms",
+      "views": [
+        "management"
+      ],
+      "journal": "OS",
+      "status": "R&R",
+      "manual_approval_basis": "Current own Hyunjin Kim research card explicitly identifies Rembrand Koning and Organization Science R&R for this full title. Primary SSRN6905079 and HBS Working Paper26-090 confirm the same two-author project; HBS coverage describes a working paper, not a journal publication."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-631c57c29f1ded8527",
+      "title": "Gendered effects of a leader's calling orientation",
+      "views": [
+        "management"
+      ],
+      "journal": "OS",
+      "status": "R&R",
+      "manual_approval_basis": "Current own Yuna Cho single paper card literally names Soojin Oh and Kira Schabram and first Organization Science revise and resubmit. Normalize only the styling-induced space before the possessive. All three full names are literal, no partial initials expanded by guess."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-439169e93cef06a23b",
+      "title": "Under-training by Employers in Informal Labor Markets: Evidence from Burundi",
+      "views": [
+        "economics"
+      ],
+      "journal": "JPE",
+      "status": "R&R",
+      "manual_approval_basis": "Current acquired own Nicholas Swanson research card explicitly states JPE revise and resubmit and fully names Cefala, Naso and Ndayikeza. The NBER Summer2024 development meeting confirms the same four-author working paper; no stronger current author-page decision identified."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261123-567d369d704b706150",
+      "title": "Adapting for Scale? Experimental Evidence on Technology-Aided Instruction in India",
+      "views": [
+        "economics"
+      ],
+      "journal": "JPE",
+      "status": "R&R",
+      "manual_approval_basis": "The current own Karthik Muralidharan research card explicitly names Abhijeet Singh, NBER34205 and JPE R&R in one bounded paper citation. No stronger same-paper decision identified; the linked NBER is a working-paper registration."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-6a66adb987de494fa1",
+      "title": "Micro Shocks and Macro Fluctuations in the Information Network",
+      "views": [
+        "economics"
+      ],
+      "journal": "ECTA",
+      "status": "R&R",
+      "manual_approval_basis": "The current own Zhen Huo single paragraph literally contains the complete four-author byline and Econometrica revise and resubmit. Primary SSRN7078998 independently corroborates the same full title/byline. Select the manuscript_maintext link explicitly labeled paper, rather than its supplementary appendix."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-759f3f4a00be0c1100",
+      "title": "Giving up and Moving on: Temporal Shifts in Attention and Responses to Increasingly Unsolvable Problems",
+      "views": [
+        "management"
+      ],
+      "journal": "SMJ",
+      "status": "R&R",
+      "manual_approval_basis": "Current own Jay Park research card explicitly names Bromiley, Joseph and Sobrepere and second-round SMJ R&R. His January2026 own CV and Joseph primary CV corroborate this four-author project under a closely related longer title. Preserve the current own-page title without overwriting it from old metadata."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-dc1c76dc57f345346d",
+      "title": "Repeated Matching Games: An Empirical Framework",
+      "views": [
+        "economics"
+      ],
+      "journal": "ECTA",
+      "status": "R&R",
+      "manual_approval_basis": "Current own Jeremy T. Fox research citation and April2026 CV explicitly list Pauline Corblet and Alfred Galichon and Econometrica R&R. Primary arXiv2510.02737 confirms the same full three-author project; the preprint does not establish formal journal publication."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-7e78f82f9bb9417247",
+      "title": "Retail Investors and Analysts",
+      "views": [
+        "finance"
+      ],
+      "journal": "RFS",
+      "status": "Reject & Resubmit",
+      "manual_approval_basis": "Current own Reilly bounded card explicitly binds this full title and named McLean/Pontiff collaborators to RFS Reject and Resubmit. Exact-title primary paper cover verifies all three complete bibliographic names. His JFE2025 Taking Sides paper is a separate project, not a publication decision on Retail Investors and Analysts."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-060f1c56843379655d",
+      "title": "A Multivariate Covariate-Enhanced False Discovery Rate Method: Evidence from Technical Trading in Currency Markets",
+      "views": [
+        "finance"
+      ],
+      "journal": "JFQA",
+      "status": "R&R",
+      "manual_approval_basis": "Current own Tren Ma research paper card explicitly states this exact title and JFQA revise and resubmit. The linked primary SSRN4716505 confirms all five complete author names and June2026 working-paper revision. No same-paper formal journal publication or stronger author decision identified."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-c1e912e754ac188315",
+      "title": "Human-Computer Interactions in Demand Forecasting and Labor Scheduling Decisions",
+      "views": [
+        "finance",
+        "management"
+      ],
+      "journal": "MS",
+      "status": "R&R",
+      "manual_approval_basis": "The exact bounded current own Tamayo research card explicitly lists Caleb Kwon and Ananth Raman and MS R&R. The directly observed HBS primary paper cover independently confirms the exact same full three-author title. The INFORMS MSOM vision-statement bibliography calls the cited work a preprint, not a published MS article. SSRN references in other papers were not used as independently verified registration identities; select the actual verified HBS paper cover. Management Science enters both approved views once."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-8be97746c259ca8439",
+      "title": "Labor and Corporate Information Environment",
+      "views": [
+        "accounting"
+      ],
+      "journal": "JAR",
+      "status": "R&R",
+      "manual_approval_basis": "The current own Jung Ho Choi October2026 CV explicitly binds this title and the five collaborator surnames to JAR R&R. Primary Stanford working paper4329 and SSRN6390718 independently supply all five full names and title variants. Stanford research-paper series forthcoming and SSRN working-paper DOI do not establish journal acceptance or publication."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-3a8c582dbf305ee5ec",
+      "title": "Picking Winners: Managerial Ability and Capital Allocation",
+      "views": [
+        "accounting"
+      ],
+      "journal": "TAR",
+      "status": "R&R",
+      "manual_approval_basis": "The exact current owned Daniel Hoang page explicitly names Benz, Demerjian and Ruckes in this paper TAR R&R card. Primary SSRN4601628 and the actual Hohenheim cover independently corroborate the complete four-author title/byline and working-paper identity. No same-paper stronger decision or formal publication was identified."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-7658e7ba9fe191198f",
+      "title": "Organizing for Innovation: How Team Configurations Vary With Modularity and Breadth of Application",
+      "views": [
+        "management"
+      ],
+      "journal": "SMJ",
+      "status": "R&R",
+      "manual_approval_basis": "The current acquired own Keyvan Vakili CV/Under Review entry explicitly names Sarah Kaplan and second SMJ R&R for this complete title. This is the last public author disclosure from older2019 site content, not an independently confirmed December2026 editorial decision. No explicit retirement or stronger same-paper decision was identified; age of the paper alone does not remove a publicly disclosed R&R."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-c31d56b2b554c70410",
+      "title": "Alt-banking or alt-private equity? BDCs and the rise of private lending",
+      "views": [
+        "finance"
+      ],
+      "journal": "RF",
+      "status": "R&R",
+      "manual_approval_basis": "The exact current owned Wallskog CV binds the complete Alt-banking title, David Robinson and Review of Finance revise and resubmit in one citation. Primary SSRN5433596 supplies both complete names including David T. Robinson and the September2026 current Alt-banking title, while the same registration older May2026 metadata and older indexed own page use The Growth of Private Lending and Retail Access to Alternative Investments. Preserve that literal identifier-proved title alias; count the working paper once, without mistaking a working-paper DOI for publication. No stronger same-paper decision or main identity was identified."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-988376cb9832cb2b24",
+      "title": "Do Local Bank Branches Shape Mortgage Origination?",
+      "views": [
+        "finance"
+      ],
+      "journal": "JFE",
+      "status": "R&R",
+      "manual_approval_basis": "The exact current owned Yufeng Wu Google Sites paper card explicitly binds this full title and Janet Gao/Tim Zhang coauthors to JFE Revise&Resubmit. Primary SSRN4329311 and each author primary metadata listing corroborate the complete three-author working paper with October2026 revision. The separate Managerial Control Benefits JFE forthcoming paper has a different title and byline; no stronger decision on Local Bank Branches identified."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-4ff4c49d944ac23a7a",
+      "title": "SEC Comment Letters on Mutual Fund Disclosures",
+      "views": [
+        "accounting"
+      ],
+      "journal": "TAR",
+      "status": "R&R",
+      "manual_approval_basis": "Same-current-source complete four-author TAR R&R card; exact primary SSRN3998042 confirms all four names. No stronger same-paper decision identified."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-65a5e0fde6098f8c8b",
+      "title": "Choosing Pension Fund Investment Consultants",
+      "views": [
+        "finance",
+        "management"
+      ],
+      "journal": "MS",
+      "status": "R&R",
+      "manual_approval_basis": "Current owned Stefanescu card explicitly names Andonov and Bonetti and MS R&R. Full byline recovered despite split W ith typography; exact author-linked working-paper identity preserved. No stronger same-paper decision identified."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-32de30482d8cca97f1",
+      "title": "Can Machines Understand Analyst Skills?",
+      "views": [
+        "finance"
+      ],
+      "journal": "JF",
+      "status": "R&R",
+      "manual_approval_basis": "Current owned Yang card explicitly gives all three collaborators and JF R&R; primary SSRN4742174 and official ICI/Wharton presentation verify the complete four-author identity. No stronger same-paper decision identified."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-a877b5fa382f1000b9",
+      "title": "The Paradox of Opportunity: Socioeconomic Origins of Financial Gender Gaps",
+      "views": [
+        "finance"
+      ],
+      "journal": "JFE",
+      "status": "R&R",
+      "manual_approval_basis": "Current owned Tsouderou card binds the full two-author title to JFE R&R. Exact SSRN4860259 and coauthor own working-paper listing corroborate identity; adjacent RoF forthcoming paper is separate."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-30c412627601ff6048",
+      "title": "Do Too Many Cooks Spoil the Broth? How Reporting to Multiple Managers Affects Worker Performance",
+      "views": [
+        "management"
+      ],
+      "journal": "OS",
+      "status": "R&R",
+      "manual_approval_basis": "Current owned Tsouderou page explicitly provides three collaborators, this complete title, and second-round Organization Science R&R in the same paper card. No stronger same-paper decision identified; unrelated medical papers with similar first phrases are separate."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-ee12d26c57ba62e69b",
+      "title": "How Anti-ESG Pressure Affects Investment: Evidence from Retirement Savings",
+      "views": [
+        "finance"
+      ],
+      "journal": "JF",
+      "status": "Reject & Resubmit",
+      "manual_approval_basis": "Current owned Jane Danyu Zhang card explicitly says Single-authored and Reject and Resubmit, Journal of Finance. Exact SSRN4898300 corroborates sole authorship; no stronger same-paper decision identified. Count separately from strict R&R."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-6318dd14431cefba90",
+      "title": "Job Ads as Signals : Evidence from a Priced Amenity and Worker Beliefs",
+      "views": [
+        "economics"
+      ],
+      "journal": "AER",
+      "status": "Reject & Resubmit",
+      "manual_approval_basis": "Two current owned Jessen/Sockin cards explicitly disclose AER Reject & Resubmit. Official CESifo12794 lists all five authors and the same full title; its working-paper DOI is not journal publication. No stronger same-paper decision identified."
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261207-cbb768c55cc70741bc",
+      "title": "Inflation Risk, Ambiguity, and the Cross-Section of Stock Returns",
+      "views": [
+        "finance"
+      ],
+      "journal": "JFQA",
+      "status": "R&R",
+      "manual_approval_basis": "The exact current owned Ming Zeng working-paper card explicitly names Guihai Zhao and JFQA R&R. Primary SSRN4567085 September2026 revision and the author university-hosted paper cover independently confirm the complete two-author title/byline. No stronger same-paper decision or formal publication identified."
+    },
+    {
+      "type": "paper_identity_correction",
+      "view": "finance",
+      "id": "author-site-expanded-20261012-039",
+      "before": {
+        "id": "author-site-expanded-20261012-039",
+        "title": "Does Loan Securitization Expose Borrowers to Non-Bank Investor Shocks? — Evidence from Insurers",
+        "authors": [
+          "Abhishek Bhardwaj"
+        ],
+        "journal": "JF",
+        "status": "R&R",
+        "evidence_url": "https://abhishek-bhardwaj.com/",
+        "paper_url": "https://www.nber.org/papers/w33449",
+        "ssrn_url": "",
+        "source_author": "Abhishek Bhardwaj",
+        "first_seen": "2026-10-12",
+        "last_verified": "2026-11-30",
+        "source_updated": "",
+        "topics": [],
+        "evidence_excerpt": "R&R, Journal of Finance",
+        "eligibility": {
+          "doi": "10.1017/s0022109024000449",
+          "journal": "JFQA",
+          "title": "Government Investment Stimulus and Household Balance Sheet Externalities",
+          "published": "2025-01-30",
+          "author": "Abhishek Bhardwaj"
+        },
+        "verification": "Own bounded paper record rechecked on the author research page.",
+        "verification_status": "primary_confirmed",
+        "reference_ids": [],
+        "source_scope": "top5",
+        "eligibility_status": "verified",
+        "authors_note": "Only the source author was confirmed in this record; coauthors may not be listed.",
+        "last_attempted": "2026-10-19"
+      },
+      "after": {
+        "id": "author-site-expanded-20261012-039",
+        "title": "Does Loan Securitization Expose Borrowers to Non-Bank Investor Shocks? — Evidence from Insurers",
+        "authors": [
+          "Abhishek Bhardwaj",
+          "Shan Ge",
+          "Saptarshi Mukherjee"
+        ],
+        "journal": "JF",
+        "status": "R&R",
+        "evidence_url": "https://abhishek-bhardwaj.com/",
+        "paper_url": "https://www.nber.org/papers/w33449",
+        "ssrn_url": "",
+        "source_author": "Abhishek Bhardwaj",
+        "first_seen": "2026-10-12",
+        "last_verified": "2026-12-07",
+        "source_updated": "",
+        "topics": [],
+        "evidence_excerpt": "R&R, Journal of Finance",
+        "eligibility": {
+          "doi": "10.1017/s0022109024000449",
+          "journal": "JFQA",
+          "title": "Government Investment Stimulus and Household Balance Sheet Externalities",
+          "published": "2025-01-30",
+          "author": "Abhishek Bhardwaj"
+        },
+        "verification": "Own bounded paper record rechecked on the author research page.",
+        "verification_status": "primary_confirmed",
+        "reference_ids": [],
+        "source_scope": "top5",
+        "eligibility_status": "verified",
+        "authors_note": "Complete author list confirmed from this paper current primary author-page citation.",
+        "last_attempted": "2026-12-07",
+        "authors_complete": true,
+        "author_order_asserted": false,
+        "title_aliases": [],
+        "source_urls": [
+          "https://abhishek-bhardwaj.com/"
+        ],
+        "weekly_verification_history": [
+          {
+            "reviewed_on": "2026-12-07",
+            "source_url": "https://abhishek-bhardwaj.com/",
+            "source_accessed_at": "2026-12-07T14:06:16.263067+00:00",
+            "status": "R&R",
+            "journal": "JF"
+          }
+        ],
+        "last_checked_at": "2026-12-07T14:06:16.263067+00:00"
+      },
+      "basis": "The exact same full existing paper title and JF R&R are present in the current owned Abhishek Bhardwaj homepage and own CV, both explicitly naming Shan Ge and Saptarshi Mukherjee. The existing record only retained the source author and warned that coauthors were missing. Complete this literal byline and retire that obsolete note while preserving paper ID, title, links and decision. The separately conditionally accepted climate and JPE Macro papers are adjacent different titles, not status changes on this paper."
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "view": "economics",
+      "id": "econrr-2f53e2d09c6a6742",
+      "title": "Profit Shifting and International Tax Reforms",
+      "old_status": "R&R",
+      "new_status": "Conditionally Accepted",
+      "old_decision_preserved": true,
+      "source_url": "https://faridtoubal.com/",
+      "source_accessed_at": "2026-12-07T13:59:37.670580+00:00",
+      "evidence_excerpt": "Paper: Profit Shifting and International Tax Reforms. Public author disclosure: Conditionally Accepted. Journal: RESTUD.",
+      "basis": "The exact current own Farid Toubal citation names the same full title and three coauthors and explicitly states Review of Economic Studies conditionally accepted. Preserve the prior R&R and paper ID; do not infer an editorial decision date from this access."
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "view": "finance",
+      "id": "author-roster-20261014-1aa651eedcf3",
+      "title": "Preference Signaling in Labor Markets: Evidence from a Field Experiment",
+      "old_status": "R&R",
+      "new_status": "Conditionally Accepted",
+      "old_decision_preserved": true,
+      "source_url": "https://parasurama.github.io/",
+      "source_accessed_at": "2026-12-07T14:06:11.645302+00:00",
+      "evidence_excerpt": "Paper: Preference Signaling in Labor Markets: Evidence from a Field Experiment. Public author disclosure: Conditionally Accepted. Journal: MS.",
+      "basis": "Individually read the current owned author/coauthor citation: exact same full paper title, named collaborators and explicit target-journal conditional acceptance or acceptance occur in this one bounded record. Preserve the old R&R decision and stable ID. A new source access is not an inferred editorial decision date. Resolve the complete literal collaborator list and named page owner: this corrects an omitted coauthor or an abbreviated existing given name."
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "view": "management",
+      "id": "author-roster-20261014-1aa651eedcf3",
+      "title": "Preference Signaling in Labor Markets: Evidence from a Field Experiment",
+      "old_status": "R&R",
+      "new_status": "Conditionally Accepted",
+      "old_decision_preserved": true,
+      "source_url": "https://parasurama.github.io/",
+      "source_accessed_at": "2026-12-07T14:06:11.645302+00:00",
+      "evidence_excerpt": "Paper: Preference Signaling in Labor Markets: Evidence from a Field Experiment. Public author disclosure: Conditionally Accepted. Journal: Management Science.",
+      "basis": "Individually read the current owned author/coauthor citation: exact same full paper title, named collaborators and explicit target-journal conditional acceptance or acceptance occur in this one bounded record. Preserve the old R&R decision and stable ID. A new source access is not an inferred editorial decision date. Resolve the complete literal collaborator list and named page owner: this corrects an omitted coauthor or an abbreviated existing given name."
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "view": "finance",
+      "id": "conference-4ec9f5b4650aa7c6",
+      "title": "The Market Value of Natural Capital: Evidence from Wetland Changes and Immobile Assets",
+      "old_status": "R&R",
+      "new_status": "Conditionally Accepted",
+      "old_decision_preserved": true,
+      "source_url": "https://claudiorizzi.github.io/index.html",
+      "source_accessed_at": "2026-12-07T14:06:13.162560+00:00",
+      "evidence_excerpt": "Paper: The Market Value of Natural Capital: Evidence from Wetland Changes and Immobile Assets. Public author disclosure: Conditionally Accepted. Journal: MS.",
+      "basis": "Individually read the current owned author/coauthor citation: exact same full paper title, named collaborators and explicit target-journal conditional acceptance or acceptance occur in this one bounded record. Preserve the old R&R decision and stable ID. A new source access is not an inferred editorial decision date."
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "view": "management",
+      "id": "conference-4ec9f5b4650aa7c6",
+      "title": "The Market Value of Natural Capital: Evidence from Wetland Changes and Immobile Assets",
+      "old_status": "R&R",
+      "new_status": "Conditionally Accepted",
+      "old_decision_preserved": true,
+      "source_url": "https://claudiorizzi.github.io/index.html",
+      "source_accessed_at": "2026-12-07T14:06:13.162560+00:00",
+      "evidence_excerpt": "Paper: The Market Value of Natural Capital: Evidence from Wetland Changes and Immobile Assets. Public author disclosure: Conditionally Accepted. Journal: Management Science.",
+      "basis": "Individually read the current owned author/coauthor citation: exact same full paper title, named collaborators and explicit target-journal conditional acceptance or acceptance occur in this one bounded record. Preserve the old R&R decision and stable ID. A new source access is not an inferred editorial decision date."
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "view": "economics",
+      "id": "econrr-c48899c7bedda3eb",
+      "title": "A Sufficient Statistics Approach to Optimal Corporate Taxes",
+      "old_status": "R&R",
+      "new_status": "Conditionally Accepted",
+      "old_decision_preserved": true,
+      "source_url": "https://dustinswonder.github.io/",
+      "source_accessed_at": "2026-12-07T14:06:22.772488+00:00",
+      "evidence_excerpt": "Paper: A Sufficient Statistics Approach to Optimal Corporate Taxes. Public author disclosure: Conditionally Accepted. Journal: JPE.",
+      "basis": "Individually read the current owned author/coauthor citation: exact same full paper title, named collaborators and explicit target-journal conditional acceptance or acceptance occur in this one bounded record. Preserve the old R&R decision and stable ID. A new source access is not an inferred editorial decision date. Resolve the complete literal collaborator list and named page owner: this corrects an omitted coauthor or an abbreviated existing given name."
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "view": "economics",
+      "id": "econrr-445fec1b37379314",
+      "title": "Non-Discriminatory Personalized Pricing",
+      "old_status": "R&R",
+      "new_status": "Conditionally Accepted",
+      "old_decision_preserved": true,
+      "source_url": "https://kaihaoyang.com/",
+      "source_accessed_at": "2026-12-07T14:06:21.389491+00:00",
+      "evidence_excerpt": "Paper: Non-Discriminatory Personalized Pricing. Public author disclosure: Conditionally Accepted. Journal: AER.",
+      "basis": "Individually read the current owned author/coauthor citation: exact same full paper title, named collaborators and explicit target-journal conditional acceptance or acceptance occur in this one bounded record. Preserve the old R&R decision and stable ID. A new source access is not an inferred editorial decision date."
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "view": "finance",
+      "id": "author-site-expanded-20261012-115",
+      "title": "The Impact of a Climate Shock on Credit Markets: El Nino and U.S. Banks",
+      "old_status": "R&R",
+      "new_status": "Accepted",
+      "old_decision_preserved": true,
+      "source_url": "https://www.nicolalimodio.com/",
+      "source_accessed_at": "2026-12-07T14:06:30.838403+00:00",
+      "evidence_excerpt": "Paper: The Impact of a Climate Shock on Credit Markets: El Nino and U.S. Banks. Public author disclosure: Accepted. Journal: RF.",
+      "basis": "Individually read the current owned author/coauthor citation: exact same full paper title, named collaborators and explicit target-journal conditional acceptance or acceptance occur in this one bounded record. Preserve the old R&R decision and stable ID. A new source access is not an inferred editorial decision date."
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "view": "finance",
+      "id": "author-site-expanded-20261012-079",
+      "title": "Matching and Bargaining in Entrepreneurial Finance: Evidence From an Experimental System",
+      "old_status": "R&R",
+      "new_status": "Accepted",
+      "old_decision_preserved": true,
+      "source_url": "https://www.mehranebrahimian.com/research",
+      "source_accessed_at": "2026-12-07T14:06:55.691577+00:00",
+      "evidence_excerpt": "Paper: Matching and Bargaining in Entrepreneurial Finance: Evidence From an Experimental System. Public author disclosure: Accepted. Journal: RF.",
+      "basis": "Individually read the current owned author/coauthor citation: exact same full paper title, named collaborators and explicit target-journal conditional acceptance or acceptance occur in this one bounded record. Preserve the old R&R decision and stable ID. A new source access is not an inferred editorial decision date. Resolve the complete literal collaborator list and named page owner: this corrects an omitted coauthor or an abbreviated existing given name."
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "view": "economics",
+      "id": "econrr-b44322940d9749d2",
+      "title": "Pricing for Coordination",
+      "old_status": "R&R",
+      "new_status": "Conditionally Accepted",
+      "old_decision_preserved": true,
+      "source_url": "https://www.danielrappoport.com/research.html",
+      "source_accessed_at": "2026-12-07T14:07:00.138532+00:00",
+      "evidence_excerpt": "Paper: Pricing for Coordination. Public author disclosure: Conditionally Accepted. Journal: AER.",
+      "basis": "Individually read the current owned author/coauthor citation: exact same full paper title, named collaborators and explicit target-journal conditional acceptance or acceptance occur in this one bounded record. Preserve the old R&R decision and stable ID. A new source access is not an inferred editorial decision date."
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "view": "finance",
+      "id": "weekly-20261019-f2d330617555558d",
+      "title": "Hot Off the Press: News-implied Sovereign Default Risk",
+      "old_status": "R&R",
+      "new_status": "Accepted",
+      "old_decision_preserved": true,
+      "source_url": "https://sites.google.com/view/chukwumadim/research",
+      "source_accessed_at": "2026-12-07T15:03:12.591697+00:00",
+      "evidence_excerpt": "Paper: Hot Off the Press: News-implied Sovereign Default Risk. Public author disclosure: Accepted. Journal: MS.",
+      "basis": "The current owned Chukwuma Dim research card explicitly lists this full title with Koerner,Wolski,Zwart and Management Science, Accepted. The following CICF Best Paper award is separate recognition, not a journal decision for another paper. Preserve the prior R&R and synchronize the shared MS identity across both views."
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "view": "management",
+      "id": "weekly-20261019-f2d330617555558d",
+      "title": "Hot Off the Press: News-implied Sovereign Default Risk",
+      "old_status": "R&R",
+      "new_status": "Accepted",
+      "old_decision_preserved": true,
+      "source_url": "https://sites.google.com/view/chukwumadim/research",
+      "source_accessed_at": "2026-12-07T15:03:12.591697+00:00",
+      "evidence_excerpt": "Paper: Hot Off the Press: News-implied Sovereign Default Risk. Public author disclosure: Accepted. Journal: Management Science.",
+      "basis": "The current owned Chukwuma Dim research card explicitly lists this full title with Koerner,Wolski,Zwart and Management Science, Accepted. The following CICF Best Paper award is separate recognition, not a journal decision for another paper. Preserve the prior R&R and synchronize the shared MS identity across both views."
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "view": "finance",
+      "id": "conference-302f7b65fa2b6538",
+      "title": "Shared Culture and Technological Innovation: Evidence from Corporate R&D Teams",
+      "old_status": "R&R",
+      "new_status": "Forthcoming",
+      "old_decision_preserved": true,
+      "source_url": "https://sites.google.com/site/xiaodingliu1/home",
+      "source_accessed_at": "2026-12-07T15:04:46.304354+00:00",
+      "evidence_excerpt": "Paper: Shared Culture and Technological Innovation: Evidence from Corporate R&D Teams. Public author disclosure: Forthcoming. Journal: JFE.",
+      "basis": "The current owned Xiaoding Liu paper card explicitly binds the same full title and Tristan Fitzgerald coauthor to Journal of Financial Economics forthcoming. Both actual current own-page URL forms give the same disclosure. Preserve the prior R&R rather than counting a failed rediscovery as a status change."
+    }
+  ],
+  "source_scope": {
+    "at": "2026-12-07T15:47:52.575066+00:00",
+    "passed": true,
+    "complete_scheduled_source_outcome_pass": true,
+    "all_roster_bodies_successfully_read": false,
+    "master_input_author_rows": 27209,
+    "master_input_literal_entry_urls": 41077,
+    "master_input_saved_URL_strings": 41324,
+    "master_rows_missing_entry_URLs": 2402,
+    "author_row_counts": {
+      "finance": {
+        "author_rows": 12294,
+        "rows_with_any_completed_source_outcome": 10919,
+        "rows_without_any_valid_source_outcome": 1375,
+        "rows_with_owned_readable_text": 9627,
+        "rows_with_owned_research_text": 5675,
+        "rows_with_current_week_body_available": 9554,
+        "rows_with_older_cached_text_reparse": 1367,
+        "rows_with_at_least_one_failed_source": 3933
+      },
+      "economics": {
+        "author_rows": 6104,
+        "rows_with_any_completed_source_outcome": 5879,
+        "rows_without_any_valid_source_outcome": 225,
+        "rows_with_owned_readable_text": 5515,
+        "rows_with_owned_research_text": 4037,
+        "rows_with_current_week_body_available": 5525,
+        "rows_with_older_cached_text_reparse": 940,
+        "rows_with_at_least_one_failed_source": 2786
+      },
+      "accounting": {
+        "author_rows": 4230,
+        "rows_with_any_completed_source_outcome": 3877,
+        "rows_without_any_valid_source_outcome": 353,
+        "rows_with_owned_readable_text": 3295,
+        "rows_with_owned_research_text": 1639,
+        "rows_with_current_week_body_available": 3388,
+        "rows_with_older_cached_text_reparse": 240,
+        "rows_with_at_least_one_failed_source": 1558
+      },
+      "management": {
+        "author_rows": 4581,
+        "rows_with_any_completed_source_outcome": 4234,
+        "rows_without_any_valid_source_outcome": 347,
+        "rows_with_owned_readable_text": 3559,
+        "rows_with_owned_research_text": 1801,
+        "rows_with_current_week_body_available": 3737,
+        "rows_with_older_cached_text_reparse": 132,
+        "rows_with_at_least_one_failed_source": 1707
+      },
+      "combined": {
+        "author_rows": 27209,
+        "rows_with_any_completed_source_outcome": 24909,
+        "rows_without_any_valid_source_outcome": 2300,
+        "rows_with_owned_readable_text": 21996,
+        "rows_with_owned_research_text": 13152,
+        "rows_with_current_week_body_available": 22204,
+        "rows_with_older_cached_text_reparse": 2679,
+        "rows_with_at_least_one_failed_source": 9984
+      }
+    },
+    "unique_source_counts": {
+      "planned_unique_source_urls": 67238,
+      "completed_context": 67238,
+      "readable_text_parsed_for_all_22": 53431,
+      "current_week_body_available": 51595,
+      "older_saved_body_reparsed": 2832,
+      "owned_research_body": 20093,
+      "latest_attempt_failed_or_restricted": 15513,
+      "no_current_page_GET_attempt_recorded": 14525,
+      "pdf_pages_truncated": 68,
+      "owned_readable_source_urls": 49914,
+      "parse_errors": 5,
+      "explicit_scope_dispositions": 128
+    },
+    "per_roster_source_counts": {
+      "finance": {
+        "associated_unique_source_urls": 27673,
+        "readable_text_parsed_for_all_22": 22013,
+        "current_week_body_available": 20729,
+        "older_saved_body_reparsed": 1493,
+        "latest_attempt_failed_or_restricted": 6942
+      },
+      "economics": {
+        "associated_unique_source_urls": 24157,
+        "readable_text_parsed_for_all_22": 19767,
+        "current_week_body_available": 19076,
+        "older_saved_body_reparsed": 1274,
+        "latest_attempt_failed_or_restricted": 5059
+      },
+      "accounting": {
+        "associated_unique_source_urls": 10712,
+        "readable_text_parsed_for_all_22": 8505,
+        "current_week_body_available": 8345,
+        "older_saved_body_reparsed": 256,
+        "latest_attempt_failed_or_restricted": 2329
+      },
+      "management": {
+        "associated_unique_source_urls": 13236,
+        "readable_text_parsed_for_all_22": 10415,
+        "current_week_body_available": 10409,
+        "older_saved_body_reparsed": 166,
+        "latest_attempt_failed_or_restricted": 2759
+      }
+    },
+    "actual_acquisition_counts": {
+      "source_GET_attempts": 59700,
+      "source_HTTP_responses": 59502,
+      "unique_response_URLs": 56654,
+      "new_downloaded_source_body_snapshots": 51808,
+      "metadata_files_examined": 103,
+      "individual_paper_specific_byline_fetch_included_and_separately_saved": true,
+      "robots_requests_not_inferred_from_page_response_counts": true
+    },
+    "source_events_including_context_replays": 80039,
+    "same_week_or_older_saved_source_reparse_events": 14456,
+    "unfinished_url_contexts": 0,
+    "missing_master_author_source_associations": 0,
+    "excluded_nonresearch_navigation_discoveries": 837,
+    "target_journals": {
+      "JF": "The Journal of Finance",
+      "JFE": "Journal of Financial Economics",
+      "RFS": "The Review of Financial Studies",
+      "RF": "Review of Finance",
+      "JFQA": "Journal of Financial and Quantitative Analysis",
+      "MS": "Management Science",
+      "AER": "American Economic Review",
+      "ECTA": "Econometrica",
+      "JPE": "Journal of Political Economy",
+      "QJE": "The Quarterly Journal of Economics",
+      "RESTUD": "The Review of Economic Studies",
+      "TAR": "The Accounting Review",
+      "JAR": "Journal of Accounting Research",
+      "JAE": "Journal of Accounting and Economics",
+      "CAR": "Contemporary Accounting Research",
+      "RAST": "Review of Accounting Studies",
+      "AOS": "Accounting, Organizations and Society",
+      "AMJ": "Academy of Management Journal",
+      "AMR": "Academy of Management Review",
+      "ASQ": "Administrative Science Quarterly",
+      "OS": "Organization Science",
+      "SMJ": "Strategic Management Journal"
+    },
+    "target_journal_count": 22,
+    "scope_not_rebuilt": true,
+    "row_ids_sha256": "4e93c806b500f76e69aeb55bb06573aed52f92f2dfd83b7b852221b96c1c76f3",
+    "interpretation": [
+      "A complete saved source-outcome pass is not successful reading of all author research pages. Missing URLs, retained restrictions, failed requests, parsing errors and partial documents remain explicit.",
+      "Author rows are not deduplicated natural persons. Four-roster source counts overlap and are not additive.",
+      "Actual physical GET attempts and downloaded body snapshots are deduplicated across collection segments. Reparsed saved bodies are not new visits.",
+      "Personal homepage availability is not R&R body-reading coverage. A failed or unread source is never verified absence of R&R."
+    ],
+    "manual_web_tool_bibliographic_observations_are_separate_from_saved_source_GET_acquisition_counts": true,
+    "actual_acquisition_receipt_reconciliation_method": {
+      "physical_metadata_inventory": 67322,
+      "physical_body_filename_inventory": 51808,
+      "metadata_receipts_reconciled_from_literal_source_ledger": 67315,
+      "orphan_metadata_files_all_read_directly": 7,
+      "deterministic_physical_metadata_integrity_samples": 96,
+      "metadata_files_reopened_this_audit": 103,
+      "every_inventory_file_accounted_for": true,
+      "literal_dated_GET_receipts_not_inferred_from_homepage_coverage": true
+    },
+    "new_paper_status_evidence_requires_actual_current_source_body_not_a_search_index_date": true
+  },
+  "unresolved_candidates_not_counted": true,
+  "private_checkpoint_sha256": {
+    "source-ledger.jsonl": "39d54edeb5c733e51566a8d614e10c9e57e209cfa55b7eea5591f332fb692090",
+    "rr-candidates.jsonl": "b2329007487be5a3c670b57ae0df61fa0e6de0d079dcd6471d1bb4e097c8a529",
+    "manual-paper-reviews.json": "c9076a76e2b68ae88644d82c79787a984fd7b1fbf4a17340898daa33dd34fc79",
+    "manual-status-reviews.json": "f35a8686fe483c9585a685891b5ae2bf4c4e2e4a0a23eb7d2e4316f463d181a6",
+    "approved-actions.json": "534307176a50991f4883bea6b3644a9efa85e3f730e9f44806929c41f1aedef1",
+    "candidate-review-queue.json": "fe476b078fd67a191767726276e4227f7dd37d38973524b1c5d0565180dbbb02"
+  }
+}

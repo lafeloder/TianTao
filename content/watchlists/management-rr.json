@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-11-30",
+  "updated_on": "2026-12-07",
   "scope": "management",
   "journal_names": {
     "AMJ": "Academy of Management Journal",
@@ -7429,44 +7429,6 @@
       ]
     },
     {
-      "id": "weekly-20261019-f2d330617555558d",
-      "canonical_paper_id": "weekly-20261019-f2d330617555558d",
-      "title": "Hot Off the Press: News-implied Sovereign Default Risk",
-      "title_aliases": [],
-      "authors": [
-        "Kevin Koerner",
-        "Marcin Wolski",
-        "Chukwuma Dim",
-        "Sanne Zwart"
-      ],
-      "authors_complete": true,
-      "author_order_asserted": false,
-      "journal": "MS",
-      "journal_name": "Management Science",
-      "status": "R&R",
-      "evidence_url": "https://sites.google.com/view/chukwumadim/research",
-      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3955052",
-      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3955052",
-      "last_verified": "2026-11-23",
-      "reviewed_on": "2026-11-23",
-      "source_original_attempted_at": "2026-11-23T12:35:30.787849+00:00",
-      "fields": [
-        "Other Management"
-      ],
-      "keywords": [],
-      "evidence_excerpt": " & Sanne Zwart R&R Management Science Best Paper Award, CICF 202 2 Conferences: FIRS 20 23, I nquire Europe Conference 2023, EEA Congress ",
-      "reference_ids": [
-        "ssrn:3955052"
-      ],
-      "source_urls": [
-        "https://sites.google.com/view/chukwumadim/research"
-      ],
-      "applicable_views": [
-        "finance",
-        "management"
-      ]
-    },
-    {
       "id": "management-rr-86cbd29edd7b25bb66",
       "canonical_paper_id": "management-rr-86cbd29edd7b25bb66",
       "title": "How Credit Expansion Widened the Gender Gap in Entrepreneurial Survival in Mexico",
@@ -11673,51 +11635,6 @@
       ]
     },
     {
-      "id": "author-roster-20261014-1aa651eedcf3",
-      "canonical_paper_id": "author-roster-20261014-1aa651eedcf3",
-      "title": "Preference Signaling in Labor Markets: Evidence from a Field Experiment",
-      "title_aliases": [
-        "Human-AI Collaboration in Fair Algorithmic Hiring"
-      ],
-      "authors": [
-        "Prasanna Parasurama",
-        "Apostolos Filippas",
-        "John Horton"
-      ],
-      "authors_complete": true,
-      "author_order_asserted": false,
-      "journal": "MS",
-      "journal_name": "Management Science",
-      "status": "R&R",
-      "evidence_url": "https://parasurama.github.io/",
-      "paper_url": "",
-      "ssrn_url": "",
-      "last_verified": "2026-11-23",
-      "reviewed_on": "2026-11-23",
-      "source_original_attempted_at": "2026-11-23T09:42:54.459058+00:00",
-      "fields": [
-        "Human Resources"
-      ],
-      "keywords": [
-        "Field Experiment",
-        "Labor Markets"
-      ],
-      "evidence_excerpt": "ement Science, R&R",
-      "reference_ids": [
-        "url:https://parasurama.github.io/_papers/adv_screener.pdf",
-        "url:https://parasurama.github.io/_papers/boosted.pdf",
-        "url:https://parasurama.github.io/_papers/fair_hiring.pdf"
-      ],
-      "source_urls": [
-        "https://parasurama.github.io/",
-        "https://parasurama.github.io/cv/cv_parasurama.pdf"
-      ],
-      "applicable_views": [
-        "finance",
-        "management"
-      ]
-    },
-    {
       "id": "management-rr-63b8a5edb9968776a9",
       "canonical_paper_id": "management-rr-63b8a5edb9968776a9",
       "title": "Prison entrepreneurship training and recidivism",
@@ -15870,40 +15787,6 @@
       ]
     },
     {
-      "id": "conference-4ec9f5b4650aa7c6",
-      "canonical_paper_id": "conference-4ec9f5b4650aa7c6",
-      "title": "The Market Value of Natural Capital: Evidence from Wetland Changes and Immobile Assets",
-      "title_aliases": [],
-      "authors": [
-        "Claudio Rizzi",
-        "Ryan Lewis"
-      ],
-      "authors_complete": false,
-      "author_order_asserted": false,
-      "journal": "MS",
-      "journal_name": "Management Science",
-      "status": "R&R",
-      "evidence_url": "https://claudiorizzi.github.io/",
-      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4038371",
-      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4038371",
-      "last_verified": "2026-11-16",
-      "reviewed_on": "2026-11-23",
-      "source_original_attempted_at": null,
-      "fields": [
-        "Other Management"
-      ],
-      "keywords": [
-        "Market Value"
-      ],
-      "evidence_excerpt": "R&R, Management Science",
-      "reference_ids": [],
-      "source_urls": [],
-      "applicable_views": [
-        "finance",
-        "management"
-      ]
-    },
-    {
       "id": "management-rr-a4490844857217abaa",
       "canonical_paper_id": "management-rr-a4490844857217abaa",
       "title": "The Market Value of Patent Protection: Evidence from a Randomized Control Trial on Patent Renewal",
@@ -15927,7 +15810,6 @@
       ],
       "keywords": [
         "Control Trial",
-        "Market Value",
         "Randomized Control",
         "Randomized Control Trial"
       ],
@@ -19640,18 +19522,556 @@
         "Other Management"
       ],
       "keywords": []
+    },
+    {
+      "id": "weekly-20261207-da5b8e7bc5652a6171",
+      "canonical_paper_id": "weekly-20261207-da5b8e7bc5652a6171",
+      "title": "The Economics and Measurement of Analyst Coverage Initiations",
+      "title_aliases": [],
+      "authors": [
+        "Jay Heon Jung",
+        "Yong Yu",
+        "Wuyang Zhao"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.jayheonjung.com/research",
+      "evidence_excerpt": "Paper: The Economics and Measurement of Analyst Coverage Initiations. Public author disclosure: R&R. Journal: Management Science.",
+      "source_urls": [
+        "https://www.jayheonjung.com/research"
+      ],
+      "source_owner_names": [
+        "Jay Heon Jung"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:04:47.851955+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://www.jayheonjung.com/research",
+          "source_accessed_at": "2026-12-07T14:04:47.851955+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:04:47.851955+00:00",
+      "fields": [
+        "Other Management"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261207-92c7d4722d5395f7c3",
+      "canonical_paper_id": "weekly-20261207-92c7d4722d5395f7c3",
+      "title": "Private Equity Buyouts of High-Tech Targets",
+      "title_aliases": [],
+      "authors": [
+        "Paul M. Nary",
+        "Harbir Singh"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "SMJ",
+      "journal_name": "Strategic Management Journal",
+      "status": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2018/07/CV_P_Nary_Nov_2026-2.pdf",
+      "evidence_excerpt": "Paper: Private Equity Buyouts of High-Tech Targets. Public author disclosure: R&R. Journal: Strategic Management Journal.",
+      "source_urls": [
+        "https://faculty.wharton.upenn.edu/wp-content/uploads/2018/07/CV_P_Nary_Nov_2026-2.pdf",
+        "https://static1.squarespace.com/static/652ed4953e374b08a061c8fe/t/6af1d41063cfc12a0cb8e963/1794233360501/CV_P_Nary_November_2026.pdf"
+      ],
+      "source_owner_names": [
+        "Paul Nary"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:07:41.414281+00:00",
+      "applicable_views": [
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2018/07/CV_P_Nary_Nov_2026-2.pdf",
+          "source_accessed_at": "2026-12-07T14:07:41.414281+00:00",
+          "status": "R&R",
+          "journal": "SMJ"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:07:41.414281+00:00",
+      "fields": [
+        "Other Management"
+      ],
+      "keywords": [
+        "Private Equity"
+      ]
+    },
+    {
+      "id": "weekly-20261207-a083e835816b5a3f72",
+      "canonical_paper_id": "weekly-20261207-a083e835816b5a3f72",
+      "title": "AI-Native Firms",
+      "title_aliases": [],
+      "authors": [
+        "Hyunjin Kim",
+        "Rembrand Koning"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "OS",
+      "journal_name": "Organization Science",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/abstract=6905079",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6905079",
+      "evidence_url": "https://www.kimhyunjin.com/research",
+      "evidence_excerpt": "Paper: AI-Native Firms. Public author disclosure: R&R. Journal: Organization Science.",
+      "source_urls": [
+        "https://www.kimhyunjin.com/research"
+      ],
+      "source_owner_names": [
+        "Hyunjin Kim"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:13:57.731494+00:00",
+      "applicable_views": [
+        "management"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:6905079"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://www.kimhyunjin.com/research",
+          "source_accessed_at": "2026-12-07T14:13:57.731494+00:00",
+          "status": "R&R",
+          "journal": "OS"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:13:57.731494+00:00",
+      "fields": [
+        "Other Management"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261207-631c57c29f1ded8527",
+      "canonical_paper_id": "weekly-20261207-631c57c29f1ded8527",
+      "title": "Gendered effects of a leader's calling orientation",
+      "title_aliases": [],
+      "authors": [
+        "Yuna Cho",
+        "Soojin Oh",
+        "Kira Schabram"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "OS",
+      "journal_name": "Organization Science",
+      "status": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.yuna-cho.com/research",
+      "evidence_excerpt": "Paper: Gendered effects of a leader's calling orientation. Public author disclosure: R&R. Journal: Organization Science.",
+      "source_urls": [
+        "https://www.yuna-cho.com/research"
+      ],
+      "source_owner_names": [
+        "Yuna Cho"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:14:14.392212+00:00",
+      "applicable_views": [
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://www.yuna-cho.com/research",
+          "source_accessed_at": "2026-12-07T14:14:14.392212+00:00",
+          "status": "R&R",
+          "journal": "OS"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:14:14.392212+00:00",
+      "fields": [
+        "Organizational Behavior",
+        "Human Resources"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261207-759f3f4a00be0c1100",
+      "canonical_paper_id": "weekly-20261207-759f3f4a00be0c1100",
+      "title": "Giving up and Moving on: Temporal Shifts in Attention and Responses to Increasingly Unsolvable Problems",
+      "title_aliases": [],
+      "authors": [
+        "Jay Park",
+        "Phil Bromiley",
+        "John Joseph",
+        "Xavier Sobrepere"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "SMJ",
+      "journal_name": "Strategic Management Journal",
+      "status": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.uci.edu/jaypark/research/",
+      "evidence_excerpt": "Paper: Giving up and Moving on: Temporal Shifts in Attention and Responses to Increasingly Unsolvable Problems. Public author disclosure: R&R. Journal: Strategic Management Journal.",
+      "source_urls": [
+        "https://sites.uci.edu/jaypark/research/"
+      ],
+      "source_owner_names": [
+        "Jay Park"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:16:53.774503+00:00",
+      "applicable_views": [
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://sites.uci.edu/jaypark/research/",
+          "source_accessed_at": "2026-12-07T14:16:53.774503+00:00",
+          "status": "R&R",
+          "journal": "SMJ"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:16:53.774503+00:00",
+      "fields": [
+        "Other Management"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261207-c1e912e754ac188315",
+      "canonical_paper_id": "weekly-20261207-c1e912e754ac188315",
+      "title": "Human-Computer Interactions in Demand Forecasting and Labor Scheduling Decisions",
+      "title_aliases": [],
+      "authors": [
+        "Jorge A. Tamayo",
+        "Caleb Kwon",
+        "Ananth Raman"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "https://www.hbs.edu/ris/Publication%20Files/Human-Computer%20Interactions%20in%20Demand%20Forecasting%20and%20Labor%20Scheduling%20Decisions_cae7bcc3-eacb-4957-9ad9-7eb4e9a32eea.pdf",
+      "ssrn_url": "",
+      "evidence_url": "https://www.jorge-tamayo.com/research",
+      "evidence_excerpt": "Paper: Human-Computer Interactions in Demand Forecasting and Labor Scheduling Decisions. Public author disclosure: R&R. Journal: Management Science.",
+      "source_urls": [
+        "http://www.jorge-tamayo.com/research",
+        "https://www.jorge-tamayo.com/research"
+      ],
+      "source_owner_names": [
+        "Jorge A. Tamayo"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:07:01.888350+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://www.jorge-tamayo.com/research",
+          "source_accessed_at": "2026-12-07T14:07:01.888350+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:07:01.888350+00:00",
+      "fields": [
+        "Human Resources"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261207-7658e7ba9fe191198f",
+      "canonical_paper_id": "weekly-20261207-7658e7ba9fe191198f",
+      "title": "Organizing for Innovation: How Team Configurations Vary With Modularity and Breadth of Application",
+      "title_aliases": [],
+      "authors": [
+        "Keyvan Vakili",
+        "Sarah Kaplan"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "SMJ",
+      "journal_name": "Strategic Management Journal",
+      "status": "R&R",
+      "paper_url": "https://keyvanvakili.github.io/underreviewpaper/2019-02-01-organizing-for-innovation",
+      "ssrn_url": "",
+      "evidence_url": "http://www.keyvanvakili.com/cv/",
+      "evidence_excerpt": "Paper: Organizing for Innovation: How Team Configurations Vary With Modularity and Breadth of Application. Public author disclosure: R&R. Journal: Strategic Management Journal.",
+      "source_urls": [
+        "http://www.keyvanvakili.com/cv/",
+        "http://www.keyvanvakili.com/underreviewpapers/"
+      ],
+      "source_owner_names": [
+        "Keyvan Vakili"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T14:16:49.642110+00:00",
+      "applicable_views": [
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "http://www.keyvanvakili.com/cv/",
+          "source_accessed_at": "2026-12-07T14:16:49.642110+00:00",
+          "status": "R&R",
+          "journal": "SMJ"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T14:16:49.642110+00:00",
+      "fields": [
+        "Organizational Behavior",
+        "Organizations & Institutions",
+        "Innovation & Entrepreneurship"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261207-65a5e0fde6098f8c8b",
+      "canonical_paper_id": "weekly-20261207-65a5e0fde6098f8c8b",
+      "title": "Choosing Pension Fund Investment Consultants",
+      "title_aliases": [],
+      "authors": [
+        "Aleksandar Andonov",
+        "Matteo Bonetti",
+        "Irina Stefanescu"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4306217",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4306217",
+      "evidence_url": "https://sites.google.com/site/irinastefanescu0189/research",
+      "evidence_excerpt": "Paper: Choosing Pension Fund Investment Consultants. Public author disclosure: R&R. Journal: Management Science.",
+      "source_urls": [
+        "https://sites.google.com/site/irinastefanescu0189/research"
+      ],
+      "source_owner_names": [
+        "Irina Stefanescu"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T15:11:40.371205+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:4306217"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://sites.google.com/site/irinastefanescu0189/research",
+          "source_accessed_at": "2026-12-07T15:11:40.371205+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T15:11:40.371205+00:00",
+      "fields": [
+        "Other Management"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261207-30c412627601ff6048",
+      "canonical_paper_id": "weekly-20261207-30c412627601ff6048",
+      "title": "Do Too Many Cooks Spoil the Broth? How Reporting to Multiple Managers Affects Worker Performance",
+      "title_aliases": [],
+      "authors": [
+        "Rocio Bonet",
+        "Juan Pablo Madiedo",
+        "Fabrizio Salvador",
+        "Athena Tsouderou"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "OS",
+      "journal_name": "Organization Science",
+      "status": "R&R",
+      "paper_url": "https://drive.google.com/file/d/1Y8F-BvdxXezri3yc4n1DYV_R2Nzji7Pz/view?usp=sharing",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/view/athenatsouderou/research",
+      "evidence_excerpt": "Paper: Do Too Many Cooks Spoil the Broth? How Reporting to Multiple Managers Affects Worker Performance. Public author disclosure: R&R. Journal: Organization Science.",
+      "source_urls": [
+        "https://sites.google.com/view/athenatsouderou/research"
+      ],
+      "source_owner_names": [
+        "Athena Tsouderou"
+      ],
+      "first_seen": "2026-12-07",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-07T15:14:35.680217+00:00",
+      "applicable_views": [
+        "management"
+      ],
+      "working_paper_identifiers": [
+        "gdrive:1Y8F-BvdxXezri3yc4n1DYV_R2Nzji7Pz"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-07",
+          "source_url": "https://sites.google.com/view/athenatsouderou/research",
+          "source_accessed_at": "2026-12-07T15:14:35.680217+00:00",
+          "status": "R&R",
+          "journal": "OS"
+        }
+      ],
+      "last_verified": "2026-12-07",
+      "last_attempted": "2026-12-07",
+      "last_checked_at": "2026-12-07T15:14:35.680217+00:00",
+      "fields": [
+        "Human Resources"
+      ],
+      "keywords": []
     }
   ],
   "counts": {
-    "strict_rr": 451,
+    "strict_rr": 457,
     "reject_and_resubmit": 64,
-    "displayed_total": 515,
+    "displayed_total": 521,
     "strict_by_journal": {
       "AMJ": 24,
       "AMR": 10,
       "ASQ": 20,
-      "OS": 61,
-      "SMJ": 84,
+      "OS": 64,
+      "SMJ": 87,
       "MS": 252
     },
     "reject_by_journal": {
@@ -19667,26 +20087,23 @@
   "source_pass_completed": true,
   "not_an_exhaustive_editorial_total": true,
   "weekly_refresh": {
-    "reviewed_on": "2026-11-30",
+    "reviewed_on": "2026-12-07",
     "mode": "fixed_private_master_22_journal_paper_review",
     "new_ids": [
-      "weekly-20261130-7a9a57d6e35676ecb8",
-      "weekly-20261130-c8ae7df48354d014c2",
-      "weekly-20261130-1614962a6ea6e4cdec",
-      "weekly-20261130-5b200fb5b6099de4dc",
-      "weekly-20261130-d7c2ae91437a28942f",
-      "weekly-20261130-0b3ddf4074ad59c7da",
-      "weekly-20261130-2386a4aca028a0fcf1",
-      "weekly-20261130-71157c482077e470c6",
-      "weekly-20261130-fba8594d9451f2910e",
-      "weekly-20261130-c39ee16b8e73b0a3c2",
-      "weekly-20261130-66bd4db55321961ecd"
+      "weekly-20261207-da5b8e7bc5652a6171",
+      "weekly-20261207-92c7d4722d5395f7c3",
+      "weekly-20261207-a083e835816b5a3f72",
+      "weekly-20261207-631c57c29f1ded8527",
+      "weekly-20261207-759f3f4a00be0c1100",
+      "weekly-20261207-c1e912e754ac188315",
+      "weekly-20261207-7658e7ba9fe191198f",
+      "weekly-20261207-65a5e0fde6098f8c8b",
+      "weekly-20261207-30c412627601ff6048"
     ],
     "changed_ids": [
-      "management-rr-74a63d77cd3dbfab80",
-      "management-rr-9fa4bb8b5ed5976c41",
-      "management-rr-b9671470955bc85394",
-      "weekly-20261102-56fea6b84bbeefa6"
+      "author-roster-20261014-1aa651eedcf3",
+      "conference-4ec9f5b4650aa7c6",
+      "weekly-20261019-f2d330617555558d"
     ],
     "complete_scheduled_source_outcome_pass": true,
     "all_author_bodies_successfully_read": false,
@@ -19887,6 +20304,214 @@
         ],
         "last_attempted": "2026-11-30",
         "last_checked_at": "2026-11-30T09:53:53.303912+00:00"
+      }
+    },
+    {
+      "id": "weekly-20261019-f2d330617555558d",
+      "canonical_paper_id": "weekly-20261019-f2d330617555558d",
+      "archived_on": "2026-12-07",
+      "reason": "Positive same-paper acceptance/publication/retirement; retained outside the current-revision-only item list. No failed-source deletion.",
+      "paper": {
+        "id": "weekly-20261019-f2d330617555558d",
+        "canonical_paper_id": "weekly-20261019-f2d330617555558d",
+        "title": "Hot Off the Press: News-implied Sovereign Default Risk",
+        "title_aliases": [],
+        "authors": [
+          "Kevin Koerner",
+          "Marcin Wolski",
+          "Chukwuma Dim",
+          "Sanne Zwart"
+        ],
+        "authors_complete": true,
+        "author_order_asserted": false,
+        "journal": "MS",
+        "journal_name": "Management Science",
+        "status": "Accepted",
+        "evidence_url": "https://sites.google.com/view/chukwumadim/research",
+        "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3955052",
+        "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3955052",
+        "last_verified": "2026-12-07",
+        "reviewed_on": "2026-11-23",
+        "source_original_attempted_at": "2026-12-07T15:03:12.591697+00:00",
+        "fields": [
+          "Other Management"
+        ],
+        "keywords": [],
+        "evidence_excerpt": "Paper: Hot Off the Press: News-implied Sovereign Default Risk. Public author disclosure: Accepted. Journal: Management Science.",
+        "reference_ids": [
+          "ssrn:3955052"
+        ],
+        "source_urls": [
+          "https://sites.google.com/view/chukwumadim/research"
+        ],
+        "applicable_views": [
+          "finance",
+          "management"
+        ],
+        "decision_history": [
+          {
+            "journal": "MS",
+            "status": "R&R",
+            "title_at_disclosure": "Hot Off the Press: News-implied Sovereign Default Risk",
+            "source_url": "https://sites.google.com/view/chukwumadim/research",
+            "last_verified_on": "2026-11-23",
+            "source_accessed_at": "2026-11-23T12:35:30.787849+00:00",
+            "evidence_excerpt": " & Sanne Zwart R&R Management Science Best Paper Award, CICF 202 2 Conferences: FIRS 20 23, I nquire Europe Conference 2023, EEA Congress ",
+            "decision_date": null
+          }
+        ],
+        "weekly_verification_history": [
+          {
+            "reviewed_on": "2026-12-07",
+            "source_url": "https://sites.google.com/view/chukwumadim/research",
+            "source_accessed_at": "2026-12-07T15:03:12.591697+00:00",
+            "status": "Accepted",
+            "journal": "MS"
+          }
+        ],
+        "last_attempted": "2026-12-07",
+        "last_checked_at": "2026-12-07T15:03:12.591697+00:00"
+      }
+    },
+    {
+      "id": "author-roster-20261014-1aa651eedcf3",
+      "canonical_paper_id": "author-roster-20261014-1aa651eedcf3",
+      "archived_on": "2026-12-07",
+      "reason": "Positive same-paper acceptance/publication/retirement; retained outside the current-revision-only item list. No failed-source deletion.",
+      "paper": {
+        "id": "author-roster-20261014-1aa651eedcf3",
+        "canonical_paper_id": "author-roster-20261014-1aa651eedcf3",
+        "title": "Preference Signaling in Labor Markets: Evidence from a Field Experiment",
+        "title_aliases": [
+          "Human-AI Collaboration in Fair Algorithmic Hiring"
+        ],
+        "authors": [
+          "Prasanna Parasurama",
+          "Apostolos Filippas",
+          "John Horton",
+          "Diego Urraca"
+        ],
+        "authors_complete": true,
+        "author_order_asserted": false,
+        "journal": "MS",
+        "journal_name": "Management Science",
+        "status": "Conditionally Accepted",
+        "evidence_url": "https://parasurama.github.io/",
+        "paper_url": "",
+        "ssrn_url": "",
+        "last_verified": "2026-12-07",
+        "reviewed_on": "2026-11-23",
+        "source_original_attempted_at": "2026-12-07T14:06:11.645302+00:00",
+        "fields": [
+          "Human Resources"
+        ],
+        "keywords": [
+          "Field Experiment",
+          "Labor Markets"
+        ],
+        "evidence_excerpt": "Paper: Preference Signaling in Labor Markets: Evidence from a Field Experiment. Public author disclosure: Conditionally Accepted. Journal: Management Science.",
+        "reference_ids": [
+          "url:https://parasurama.github.io/_papers/adv_screener.pdf",
+          "url:https://parasurama.github.io/_papers/boosted.pdf",
+          "url:https://parasurama.github.io/_papers/fair_hiring.pdf"
+        ],
+        "source_urls": [
+          "https://parasurama.github.io/",
+          "https://parasurama.github.io/cv/cv_parasurama.pdf"
+        ],
+        "applicable_views": [
+          "finance",
+          "management"
+        ],
+        "decision_history": [
+          {
+            "journal": "MS",
+            "status": "R&R",
+            "title_at_disclosure": "Preference Signaling in Labor Markets: Evidence from a Field Experiment",
+            "source_url": "https://parasurama.github.io/",
+            "last_verified_on": "2026-11-23",
+            "source_accessed_at": "2026-11-23T09:42:54.459058+00:00",
+            "evidence_excerpt": "ement Science, R&R",
+            "decision_date": null
+          }
+        ],
+        "weekly_verification_history": [
+          {
+            "reviewed_on": "2026-12-07",
+            "source_url": "https://parasurama.github.io/",
+            "source_accessed_at": "2026-12-07T14:06:11.645302+00:00",
+            "status": "Conditionally Accepted",
+            "journal": "MS"
+          }
+        ],
+        "last_attempted": "2026-12-07",
+        "last_checked_at": "2026-12-07T14:06:11.645302+00:00"
+      }
+    },
+    {
+      "id": "conference-4ec9f5b4650aa7c6",
+      "canonical_paper_id": "conference-4ec9f5b4650aa7c6",
+      "archived_on": "2026-12-07",
+      "reason": "Positive same-paper acceptance/publication/retirement; retained outside the current-revision-only item list. No failed-source deletion.",
+      "paper": {
+        "id": "conference-4ec9f5b4650aa7c6",
+        "canonical_paper_id": "conference-4ec9f5b4650aa7c6",
+        "title": "The Market Value of Natural Capital: Evidence from Wetland Changes and Immobile Assets",
+        "title_aliases": [],
+        "authors": [
+          "Claudio Rizzi",
+          "Ryan Lewis"
+        ],
+        "authors_complete": false,
+        "author_order_asserted": false,
+        "journal": "MS",
+        "journal_name": "Management Science",
+        "status": "Conditionally Accepted",
+        "evidence_url": "https://claudiorizzi.github.io/index.html",
+        "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4038371",
+        "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4038371",
+        "last_verified": "2026-12-07",
+        "reviewed_on": "2026-11-23",
+        "source_original_attempted_at": "2026-12-07T14:06:13.162560+00:00",
+        "fields": [
+          "Other Management"
+        ],
+        "keywords": [
+          "Market Value"
+        ],
+        "evidence_excerpt": "Paper: The Market Value of Natural Capital: Evidence from Wetland Changes and Immobile Assets. Public author disclosure: Conditionally Accepted. Journal: Management Science.",
+        "reference_ids": [],
+        "source_urls": [
+          "https://claudiorizzi.github.io/",
+          "https://claudiorizzi.github.io/index.html"
+        ],
+        "applicable_views": [
+          "finance",
+          "management"
+        ],
+        "decision_history": [
+          {
+            "journal": "MS",
+            "status": "R&R",
+            "title_at_disclosure": "The Market Value of Natural Capital: Evidence from Wetland Changes and Immobile Assets",
+            "source_url": "https://claudiorizzi.github.io/",
+            "last_verified_on": "2026-11-16",
+            "source_accessed_at": null,
+            "evidence_excerpt": "R&R, Management Science",
+            "decision_date": null
+          }
+        ],
+        "weekly_verification_history": [
+          {
+            "reviewed_on": "2026-12-07",
+            "source_url": "https://claudiorizzi.github.io/index.html",
+            "source_accessed_at": "2026-12-07T14:06:13.162560+00:00",
+            "status": "Conditionally Accepted",
+            "journal": "MS"
+          }
+        ],
+        "last_attempted": "2026-12-07",
+        "last_checked_at": "2026-12-07T14:06:13.162560+00:00"
       }
     }
   ]
