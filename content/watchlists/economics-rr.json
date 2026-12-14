@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-07",
+  "updated_on": "2026-12-14",
   "author_discovery_window": {
     "start": "2016-11-20",
     "end": "2026-11-20"
@@ -18,20 +18,20 @@
     "RESTUD": "The Review of Economic Studies"
   },
   "counts": {
-    "strict_rr": 685,
-    "reject_and_resubmit": 114,
-    "displayed_total": 799,
+    "strict_rr": 686,
+    "reject_and_resubmit": 115,
+    "displayed_total": 801,
     "strict_by_journal": {
-      "AER": 194,
-      "ECTA": 103,
+      "AER": 191,
+      "ECTA": 104,
       "JPE": 152,
-      "QJE": 63,
-      "RESTUD": 173
+      "QJE": 65,
+      "RESTUD": 174
     },
     "reject_by_journal": {
-      "AER": 38,
+      "AER": 40,
       "ECTA": 8,
-      "JPE": 22,
+      "JPE": 21,
       "QJE": 33,
       "RESTUD": 13
     }
@@ -735,9 +735,13 @@
       "title": "Creating High-Opportunity Neighborhoods: Evidence from the HOPE VI Program",
       "title_aliases": [],
       "authors": [
-        "U. S. Census Bureau",
+        "Raj Chetty",
+        "Rebecca Diamond",
         "Thomas B. Foster",
-        "Sonya R. Porter"
+        "Lawrence F. Katz",
+        "Sonya R. Porter",
+        "Matthew Staiger",
+        "Laura Tach"
       ],
       "authors_complete": true,
       "author_order_asserted": false,
@@ -754,13 +758,24 @@
       "keywords": [],
       "status": "R&R",
       "paper_url": "https://www.rebecca-diamond.com/files/hope-vi.pdf",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-14",
       "topics": [
         "Other Economics"
       ],
       "verification_status": "primary_confirmed",
       "ssrn_url": "",
-      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained."
+      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained.",
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://www.rebecca-diamond.com/research/",
+          "source_accessed_at": "2026-12-14T09:47:04.043232+00:00",
+          "status": "R&R",
+          "journal": "AER"
+        }
+      ],
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T09:47:04.043232+00:00"
     },
     {
       "id": "econrr-6a9f9ad1bb2f9d15",
@@ -838,6 +853,7 @@
       "author_order_asserted": false,
       "source_urls": [
         "https://berkeley-econ.github.io/ffinan-site/",
+        "https://sites.google.com/berkeley.edu/ernesto-dal-bo/research",
         "https://sites.google.com/site/claudferraz/research"
       ],
       "reference_ids": [
@@ -846,20 +862,43 @@
         "url:https://www.nber.org/papers/w33251"
       ],
       "journal": "AER",
-      "evidence_url": "https://berkeley-econ.github.io/ffinan-site/",
-      "evidence_excerpt": "When Democracy Refuses to Die: Evaluating a Training Program for New Politicians , with Ernesto Dal Bo, Claudio Ferraz, Pedro Pessoa, 2024, (R&R at the American Economic Review )",
-      "source_original_attempted_at": "2026-11-20T18:47:31.184713+00:00",
+      "evidence_url": "https://sites.google.com/berkeley.edu/ernesto-dal-bo/research",
+      "evidence_excerpt": "Paper: Democratic Renewal: Evaluating a Training Program for New Politicians. Public author disclosure: Conditionally Accepted. Journal: AER.",
+      "source_original_attempted_at": "2026-12-14T10:07:55.155458+00:00",
       "field": "Political Economy",
       "keywords": [],
-      "status": "R&R",
+      "status": "Conditionally Accepted",
       "paper_url": "https://drive.google.com/file/d/1l8OuhRJ1DnpztC5tWwLsx36cx_annPVB/view?usp=sharing",
-      "last_verified": "2026-11-20",
+      "last_verified": "2026-12-14",
       "topics": [
         "Political Economy"
       ],
       "verification_status": "primary_confirmed",
       "ssrn_url": "",
-      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained."
+      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained.",
+      "decision_history": [
+        {
+          "journal": "AER",
+          "status": "R&R",
+          "title_at_disclosure": "Democratic Renewal: Evaluating a Training Program for New Politicians",
+          "source_url": "https://berkeley-econ.github.io/ffinan-site/",
+          "last_verified_on": "2026-11-20",
+          "source_accessed_at": "2026-11-20T18:47:31.184713+00:00",
+          "evidence_excerpt": "When Democracy Refuses to Die: Evaluating a Training Program for New Politicians , with Ernesto Dal Bo, Claudio Ferraz, Pedro Pessoa, 2024, (R&R at the American Economic Review )",
+          "decision_date": null
+        }
+      ],
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://sites.google.com/berkeley.edu/ernesto-dal-bo/research",
+          "source_accessed_at": "2026-12-14T10:07:55.155458+00:00",
+          "status": "Conditionally Accepted",
+          "journal": "AER"
+        }
+      ],
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T10:07:55.155458+00:00"
     },
     {
       "id": "econrr-9d7bc4603265cf30",
@@ -5481,26 +5520,50 @@
       "authors_complete": true,
       "author_order_asserted": false,
       "source_urls": [
-        "https://faculty.som.yale.edu/jasonabaluck/"
+        "https://faculty.som.yale.edu/jasonabaluck/",
+        "https://www.leilaagha.com/research"
       ],
       "reference_ids": [
         "url:https://spinup-000d1a-wp-offload-media.s3.amazonaws.com/faculty/wp-content/uploads/sites/29/2026/04/Trials-Avoid-High-Risk-Patients-and-Underestimate-Drug-Harms.pdf"
       ],
       "journal": "AER",
-      "evidence_url": "https://faculty.som.yale.edu/jasonabaluck/",
-      "evidence_excerpt": "“ Trials Avoid High Risk Patients and Underestimate Drug Harms ” with Leila Agha and Sachin Shah, Revise & Resubmit, American Economic Review .",
-      "source_original_attempted_at": "2026-11-20T18:48:36.472180+00:00",
+      "evidence_url": "https://www.leilaagha.com/research",
+      "evidence_excerpt": "Paper: Trials Avoid High Risk Patients and Underestimate Drug Harms. Public author disclosure: Conditionally Accepted. Journal: AER.",
+      "source_original_attempted_at": "2026-12-14T10:04:35.197568+00:00",
       "field": "Econometrics",
       "keywords": [],
-      "status": "R&R",
+      "status": "Conditionally Accepted",
       "paper_url": "https://spinup-000d1a-wp-offload-media.s3.amazonaws.com/faculty/wp-content/uploads/sites/29/2026/04/Trials-Avoid-High-Risk-Patients-and-Underestimate-Drug-Harms.pdf",
-      "last_verified": "2026-11-20",
+      "last_verified": "2026-12-14",
       "topics": [
         "Econometrics"
       ],
       "verification_status": "primary_confirmed",
       "ssrn_url": "",
-      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained."
+      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained.",
+      "decision_history": [
+        {
+          "journal": "AER",
+          "status": "R&R",
+          "title_at_disclosure": "Trials Avoid High Risk Patients and Underestimate Drug Harms",
+          "source_url": "https://faculty.som.yale.edu/jasonabaluck/",
+          "last_verified_on": "2026-11-20",
+          "source_accessed_at": "2026-11-20T18:48:36.472180+00:00",
+          "evidence_excerpt": "“ Trials Avoid High Risk Patients and Underestimate Drug Harms ” with Leila Agha and Sachin Shah, Revise & Resubmit, American Economic Review .",
+          "decision_date": null
+        }
+      ],
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://www.leilaagha.com/research",
+          "source_accessed_at": "2026-12-14T10:04:35.197568+00:00",
+          "status": "Conditionally Accepted",
+          "journal": "AER"
+        }
+      ],
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T10:04:35.197568+00:00"
     },
     {
       "id": "econrr-92468d111aa2a563",
@@ -5557,22 +5620,45 @@
         "nber:w31253"
       ],
       "journal": "AER",
-      "evidence_url": "https://monicamorlacco.com/",
-      "evidence_excerpt": "Two-Sided Market Power in Firm-to-Firm Trade with Vanessa Alviarez, Michele Fioretti, and Ken Kikkawa R&R, American Economic Review (3rd round)",
-      "source_original_attempted_at": "2026-11-20T18:51:00.505787+00:00",
+      "evidence_url": "https://sites.google.com/view/vanessa-alviarez/research",
+      "evidence_excerpt": "Paper: Two-Sided Market Power In Firm-to-Firm Trade. Public author disclosure: Conditionally Accepted. Journal: AER.",
+      "source_original_attempted_at": "2026-12-14T09:47:44.233199+00:00",
       "field": "International Economics",
       "keywords": [
         "Market Power"
       ],
-      "status": "R&R",
+      "status": "Conditionally Accepted",
       "paper_url": "https://drive.google.com/file/d/1OlSF1I54mFt7iRqo-r-hDw4G260qUAak/view?usp=sharing",
-      "last_verified": "2026-11-20",
+      "last_verified": "2026-12-14",
       "topics": [
         "International Economics"
       ],
       "verification_status": "primary_confirmed",
       "ssrn_url": "",
-      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained."
+      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained.",
+      "decision_history": [
+        {
+          "journal": "AER",
+          "status": "R&R",
+          "title_at_disclosure": "Two-Sided Market Power In Firm-to-Firm Trade",
+          "source_url": "https://monicamorlacco.com/",
+          "last_verified_on": "2026-11-20",
+          "source_accessed_at": "2026-11-20T18:51:00.505787+00:00",
+          "evidence_excerpt": "Two-Sided Market Power in Firm-to-Firm Trade with Vanessa Alviarez, Michele Fioretti, and Ken Kikkawa R&R, American Economic Review (3rd round)",
+          "decision_date": null
+        }
+      ],
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://sites.google.com/view/vanessa-alviarez/research",
+          "source_accessed_at": "2026-12-14T09:47:44.233199+00:00",
+          "status": "Conditionally Accepted",
+          "journal": "AER"
+        }
+      ],
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T09:47:44.233199+00:00"
     },
     {
       "id": "econrr-70842239c0ee8dc6",
@@ -8885,9 +8971,13 @@
       "title": "Non-robustness of diffusion estimates on networks with measurement error",
       "title_aliases": [],
       "authors": [
-        "Paul Goldsmith-Pinkham"
+        "Arun Chandrasekhar",
+        "Paul Goldsmith-Pinkham",
+        "Tyler McCormick",
+        "Samuel Thau",
+        "Jerry Wei"
       ],
-      "authors_complete": false,
+      "authors_complete": true,
       "author_order_asserted": false,
       "source_urls": [
         "https://paulgp.com/papers/cv.html",
@@ -8904,13 +8994,24 @@
       "keywords": [],
       "status": "R&R",
       "paper_url": "https://paulgp.github.io/papers/diffusion_error_CGPMTW.pdf",
-      "last_verified": "2026-11-20",
+      "last_verified": "2026-12-14",
       "topics": [
         "Econometrics"
       ],
       "verification_status": "primary_confirmed",
       "ssrn_url": "",
-      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained."
+      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained.",
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://paulgp.com/papers/cv.pdf",
+          "source_accessed_at": "2026-12-14T09:48:06.260292+00:00",
+          "status": "R&R",
+          "journal": "ECTA"
+        }
+      ],
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T09:48:06.260292+00:00"
     },
     {
       "id": "econrr-0607ce3f141ce749",
@@ -10928,16 +11029,19 @@
     },
     {
       "id": "econrr-aa1a7958f9aa2828",
-      "title": "Cash Transfers and Productive Inclusion: Theory and Evidence from Brazil",
-      "title_aliases": [],
+      "title": "Cash Transfers and Productive Inclusion: Evidence from Bolsa Família",
+      "title_aliases": [
+        "Cash Transfers and Productive Inclusion: Theory and Evidence from Brazil"
+      ],
       "authors": [
-        "Valdemar Pinho Neto",
+        "Michael C. Best",
         "Felipe Lobel",
-        "Michael Best"
+        "Valdemar Pinho Neto"
       ],
       "authors_complete": true,
       "author_order_asserted": false,
       "source_urls": [
+        "https://felipelobel.com/",
         "https://sites.google.com/view/valdemarneto/research"
       ],
       "reference_ids": [],
@@ -10949,13 +11053,24 @@
       "keywords": [],
       "status": "R&R",
       "paper_url": "https://www.nber.org/system/files/working_papers/w35006/w35006.pdf",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-14",
       "topics": [
         "Development Economics"
       ],
       "verification_status": "primary_confirmed",
       "ssrn_url": "",
-      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained."
+      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained.",
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://felipelobel.com/",
+          "source_accessed_at": "2026-12-14T09:45:56.146980+00:00",
+          "status": "R&R",
+          "journal": "JPE"
+        }
+      ],
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T09:45:56.146980+00:00"
     },
     {
       "id": "econrr-a3d5a10657d6d2f0",
@@ -11108,26 +11223,50 @@
         "https://economics.yale.edu/people/aleh-tsyvinski/papers",
         "https://jobboerma.com/research/",
         "https://jobboerma.com/wp-content/uploads/CV.pdf",
-        "https://tobin.yale.edu/sites/default/files/cv/cv_0.pdf"
+        "https://tobin.yale.edu/sites/default/files/cv/cv_0.pdf",
+        "https://www.math.uwaterloo.ca/~wang"
       ],
       "reference_ids": [
         "nber:w31656"
       ],
       "journal": "JPE",
-      "evidence_url": "https://economics.yale.edu/people/aleh-tsyvinski/papers",
-      "evidence_excerpt": "Composite Sorting (with Job Boerma, Ruodu Wang, and Zhenyuan Zhang), May 2025, Revise and Resubmit to Journal of Political Economy . [paper]",
-      "source_original_attempted_at": "2026-11-21T00:35:27.598490+00:00",
+      "evidence_url": "https://www.math.uwaterloo.ca/~wang",
+      "evidence_excerpt": "Paper: Composite Sorting. Public author disclosure: Forthcoming. Journal: JPE.",
+      "source_original_attempted_at": "2026-12-14T09:28:55.922199+00:00",
       "field": "Other Economics",
       "keywords": [],
-      "status": "R&R",
+      "status": "Forthcoming",
       "paper_url": "https://jobboerma.com/wp-content/uploads/composite_sorting.pdf",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-14",
       "topics": [
         "Other Economics"
       ],
       "verification_status": "primary_confirmed",
       "ssrn_url": "",
-      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained."
+      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained.",
+      "decision_history": [
+        {
+          "journal": "JPE",
+          "status": "R&R",
+          "title_at_disclosure": "Composite Sorting",
+          "source_url": "https://economics.yale.edu/people/aleh-tsyvinski/papers",
+          "last_verified_on": "2026-11-21",
+          "source_accessed_at": "2026-11-21T00:35:27.598490+00:00",
+          "evidence_excerpt": "Composite Sorting (with Job Boerma, Ruodu Wang, and Zhenyuan Zhang), May 2025, Revise and Resubmit to Journal of Political Economy . [paper]",
+          "decision_date": null
+        }
+      ],
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://www.math.uwaterloo.ca/~wang",
+          "source_accessed_at": "2026-12-14T09:28:55.922199+00:00",
+          "status": "Forthcoming",
+          "journal": "JPE"
+        }
+      ],
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T09:28:55.922199+00:00"
     },
     {
       "id": "econrr-b250afaefab16da5",
@@ -15279,19 +15418,42 @@
       "reference_ids": [],
       "journal": "JPE",
       "evidence_url": "https://sites.google.com/site/lukaszrachel/home",
-      "evidence_excerpt": "Leisure-Enhancing Technological Change , reject and resubmit at Journal of Political Economy.",
-      "source_original_attempted_at": "2026-11-20T18:50:05.560542+00:00",
+      "evidence_excerpt": "Paper: Leisure-Enhancing Technological Change. Public author disclosure: R&R. Journal: JPE.",
+      "source_original_attempted_at": "2026-12-14T09:45:04.181920+00:00",
       "field": "Other Economics",
       "keywords": [],
-      "status": "Reject & Resubmit",
+      "status": "R&R",
       "paper_url": "https://www.dropbox.com/scl/fi/2e6uhooh7mk1fr3m458e7/PAPER_JPE_revision_FORWEB.pdf?rlkey=ys3lkk3434el4zzufrbkyhdn1&raw=1",
-      "last_verified": "2026-11-20",
+      "last_verified": "2026-12-14",
       "topics": [
         "Other Economics"
       ],
       "verification_status": "primary_confirmed",
       "ssrn_url": "",
-      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained."
+      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained.",
+      "decision_history": [
+        {
+          "journal": "JPE",
+          "status": "Reject & Resubmit",
+          "title_at_disclosure": "Leisure-Enhancing Technological Change",
+          "source_url": "https://sites.google.com/site/lukaszrachel/home",
+          "last_verified_on": "2026-11-20",
+          "source_accessed_at": "2026-11-20T18:50:05.560542+00:00",
+          "evidence_excerpt": "Leisure-Enhancing Technological Change , reject and resubmit at Journal of Political Economy.",
+          "decision_date": null
+        }
+      ],
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://sites.google.com/site/lukaszrachel/home",
+          "source_accessed_at": "2026-12-14T09:45:04.181920+00:00",
+          "status": "R&R",
+          "journal": "JPE"
+        }
+      ],
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T09:45:04.181920+00:00"
     },
     {
       "id": "econrr-3c0be565c837ef09",
@@ -15900,8 +16062,7 @@
       "title_aliases": [],
       "authors": [
         "Katarina Borovickova",
-        "Robert Shimer",
-        "FRB Richmond"
+        "Robert Shimer"
       ],
       "authors_complete": true,
       "author_order_asserted": false,
@@ -15917,13 +16078,24 @@
       "keywords": [],
       "status": "R&R",
       "paper_url": "https://drive.google.com/file/d/1eJKfJdtTB23GVOrapBl7hBsfeVdHNSIt/view?usp=drive_link",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-14",
       "topics": [
         "Labor Economics"
       ],
       "verification_status": "primary_confirmed",
       "ssrn_url": "",
-      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained."
+      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained.",
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://sites.google.com/site/robertshimer/research/workingpapers",
+          "source_accessed_at": "2026-12-14T09:58:34.385209+00:00",
+          "status": "R&R",
+          "journal": "QJE"
+        }
+      ],
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T09:58:34.385209+00:00"
     },
     {
       "id": "econrr-5f0e05ee79abc5b6",
@@ -30435,6 +30607,377 @@
       "last_checked_at": "2026-12-07T15:03:57.136112+00:00",
       "field": "Labor Economics",
       "keywords": []
+    },
+    {
+      "id": "weekly-20261214-488e9c5ae6c396a1dd",
+      "canonical_paper_id": "weekly-20261214-488e9c5ae6c396a1dd",
+      "title": "The Effects of a Shorter Workweek on Employment, Output, and Productivity",
+      "title_aliases": [],
+      "authors": [
+        "Pauline Carry",
+        "Claire Montialoux",
+        "Elio Nimier-David",
+        "Alexandra Roulet",
+        "Nina Roussille"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "QJE",
+      "journal_name": "The Quarterly Journal of Economics",
+      "status": "R&R",
+      "paper_url": "https://www.nber.org/papers/w35917",
+      "ssrn_url": "",
+      "evidence_url": "https://www.nimierdavid.com/research",
+      "evidence_excerpt": "Paper: The Effects of a Shorter Workweek on Employment, Output, and Productivity. Public author disclosure: R&R. Journal: The Quarterly Journal of Economics.",
+      "source_urls": [
+        "https://clairemontialoux.com/",
+        "https://ninaroussille.github.io/",
+        "https://www.nimierdavid.com/research"
+      ],
+      "source_owner_names": [
+        "Claire Montialoux",
+        "Elio Nimier-David",
+        "Nina Roussille"
+      ],
+      "first_seen": "2026-12-14",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-14T09:01:41.559489+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "cepr:DP22090",
+        "gdrive:19xnYa98nB32R0RpBaQx7v6VctGw1d4wa",
+        "nber:35917"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://www.nimierdavid.com/research",
+          "source_accessed_at": "2026-12-14T09:01:41.559489+00:00",
+          "status": "R&R",
+          "journal": "QJE"
+        }
+      ],
+      "last_verified": "2026-12-14",
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T09:01:41.559489+00:00",
+      "field": "Labor Economics",
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261214-3454ddf3e375788de3",
+      "canonical_paper_id": "weekly-20261214-3454ddf3e375788de3",
+      "title": "Measuring Gender Attitudes Toward Men and Women",
+      "title_aliases": [],
+      "authors": [
+        "Joshua T. Dean",
+        "Christine L. Exley",
+        "Muriel Niederle",
+        "Heather Sarsons"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "AER",
+      "journal_name": "American Economic Review",
+      "status": "Reject & Resubmit",
+      "paper_url": "https://www.nber.org/papers/w35761",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/site/clexley/economics",
+      "evidence_excerpt": "Paper: Measuring Gender Attitudes Toward Men and Women. Public author disclosure: Reject & Resubmit. Journal: American Economic Review.",
+      "source_urls": [
+        "https://sites.google.com/site/clexley/economics"
+      ],
+      "source_owner_names": [
+        "Christine L. Exley"
+      ],
+      "first_seen": "2026-12-14",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-14T09:47:15.765468+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "dropbox:kii5304ngzbhbp3jje2wv",
+        "nber:35761"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://sites.google.com/site/clexley/economics",
+          "source_accessed_at": "2026-12-14T09:47:15.765468+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "AER"
+        }
+      ],
+      "last_verified": "2026-12-14",
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T09:47:15.765468+00:00",
+      "field": "Other Economics",
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261214-675954d6fbdc224539",
+      "canonical_paper_id": "weekly-20261214-675954d6fbdc224539",
+      "title": "Market Power and VAT Incidence Along the Production Network",
+      "title_aliases": [],
+      "authors": [
+        "André Clemente",
+        "Felipe Lobel"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "AER",
+      "journal_name": "American Economic Review",
+      "status": "Reject & Resubmit",
+      "paper_url": "https://felipelobel.com/assets/Lo_Cle_VAT.pdf",
+      "ssrn_url": "",
+      "evidence_url": "https://felipelobel.com/",
+      "evidence_excerpt": "Paper: Market Power and VAT Incidence Along the Production Network. Public author disclosure: Reject & Resubmit. Journal: American Economic Review.",
+      "source_urls": [
+        "https://felipelobel.com/"
+      ],
+      "source_owner_names": [
+        "Felipe Lobel"
+      ],
+      "first_seen": "2026-12-14",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-14T09:45:56.146980+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "paper-url:https://felipelobel.com/assets/Lo_Cle_VAT.pdf"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://felipelobel.com/",
+          "source_accessed_at": "2026-12-14T09:45:56.146980+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "AER"
+        }
+      ],
+      "last_verified": "2026-12-14",
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T09:45:56.146980+00:00",
+      "field": "Industrial Organization",
+      "keywords": [
+        "Market Power",
+        "Production Networks"
+      ]
+    },
+    {
+      "id": "weekly-20261214-3e5be410e37652a501",
+      "canonical_paper_id": "weekly-20261214-3e5be410e37652a501",
+      "title": "The Anatomy of Censorship and Propaganda: Evidence from Russian Wikipedias",
+      "title_aliases": [],
+      "authors": [
+        "Ekaterina Zhuravskaya",
+        "Ulrich Matter",
+        "Ruben Durante",
+        "Vladimir Avetian"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "QJE",
+      "journal_name": "The Quarterly Journal of Economics",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7059539",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7059539",
+      "evidence_url": "https://www.parisschoolofeconomics.com/zhuravskaya-ekaterina/body/page2.html",
+      "evidence_excerpt": "Paper: The Anatomy of Censorship and Propaganda: Evidence from Russian Wikipedias. Public author disclosure: R&R. Journal: The Quarterly Journal of Economics.",
+      "source_urls": [
+        "https://www.parisschoolofeconomics.com/zhuravskaya-ekaterina/body/page2.html",
+        "https://www.parisschoolofeconomics.com:443/zhuravskaya-ekaterina/body/page2.html"
+      ],
+      "source_owner_names": [
+        "Ekaterina Zhuravskaya"
+      ],
+      "first_seen": "2026-12-14",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-14T09:58:13.587410+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "cepr:DP21698",
+        "ssrn:7059539"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://www.parisschoolofeconomics.com/zhuravskaya-ekaterina/body/page2.html",
+          "source_accessed_at": "2026-12-14T09:58:13.587410+00:00",
+          "status": "R&R",
+          "journal": "QJE"
+        }
+      ],
+      "last_verified": "2026-12-14",
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T09:58:13.587410+00:00",
+      "field": "Other Economics",
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261214-6056bfb8b545533f77",
+      "canonical_paper_id": "weekly-20261214-6056bfb8b545533f77",
+      "title": "The Role of Industries in Rising Inequality",
+      "title_aliases": [
+        "The role of Industries in rising inequality"
+      ],
+      "authors": [
+        "Juraj Briskar",
+        "Edoardo Di Porto",
+        "Rafael Lopes de Melo",
+        "José V. Rodríguez Mora",
+        "Cristina Tealdi"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "RESTUD",
+      "journal_name": "The Review of Economic Studies",
+      "status": "R&R",
+      "paper_url": "https://docs.iza.org/dp16693.pdf",
+      "ssrn_url": "",
+      "evidence_url": "https://edoardodiporto.jimdofree.com/research/",
+      "evidence_excerpt": "Paper: The Role of Industries in Rising Inequality. Public author disclosure: R&R. Journal: The Review of Economic Studies.",
+      "source_urls": [
+        "https://edoardodiporto.jimdofree.com/research/",
+        "https://sites.google.com/site/rlopesdemelo/research"
+      ],
+      "source_owner_names": [
+        "Rafael Lopes de Melo",
+        "Edoardo Di Porto"
+      ],
+      "first_seen": "2026-12-14",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-14T10:01:02.911373+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "paper-url:https://docs.iza.org/dp16693.pdf"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://edoardodiporto.jimdofree.com/research/",
+          "source_accessed_at": "2026-12-14T10:01:02.911373+00:00",
+          "status": "R&R",
+          "journal": "RESTUD"
+        }
+      ],
+      "last_verified": "2026-12-14",
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T10:01:02.911373+00:00",
+      "field": "Public Economics",
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261214-b01fae0dd85fd31f33",
+      "canonical_paper_id": "weekly-20261214-b01fae0dd85fd31f33",
+      "title": "Asymptotic Variance Theory for Trimmed Least Squares and Trimmed Least Absolute Deviations in Censored Panel Models with Fixed Effects",
+      "title_aliases": [
+        "Comment on Honore (1992), “Trimmed LAD and least squares estimation of truncated and censored regression models with fixed effects"
+      ],
+      "authors": [
+        "Denis Chetverikov",
+        "Jesper R.-V. Sørensen",
+        "Bo Honoré"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "ECTA",
+      "journal_name": "Econometrica",
+      "status": "R&R",
+      "paper_url": "https://denischetverikov.wordpress.com/wp-content/uploads/2026/05/bobit_v21.pdf",
+      "ssrn_url": "",
+      "evidence_url": "https://denischetverikov.wordpress.com/working-papers/",
+      "evidence_excerpt": "Paper: Asymptotic Variance Theory for Trimmed Least Squares and Trimmed Least Absolute Deviations in Censored Panel Models with Fixed Effects. Public author disclosure: R&R. Journal: Econometrica.",
+      "source_urls": [
+        "https://denischetverikov.wordpress.com/working-papers/"
+      ],
+      "source_owner_names": [
+        "Denis Chetverikov"
+      ],
+      "first_seen": "2026-12-14",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-14T10:04:06.588301+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "paper-url:https://denischetverikov.wordpress.com/wp-content/uploads/2026/05/bobit_v21.pdf"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://denischetverikov.wordpress.com/working-papers/",
+          "source_accessed_at": "2026-12-14T10:04:06.588301+00:00",
+          "status": "R&R",
+          "journal": "ECTA"
+        }
+      ],
+      "last_verified": "2026-12-14",
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T10:04:06.588301+00:00",
+      "field": "Microeconomic Theory & Behavior",
+      "keywords": []
     }
   ],
   "cross_discipline_refresh": {
@@ -30464,28 +31007,26 @@
     "interpretation": "Observed public author disclosures. Initials and incomplete bylines are flagged; fresh versus dated saved-body reads remain distinct."
   },
   "weekly_refresh": {
-    "reviewed_on": "2026-12-07",
+    "reviewed_on": "2026-12-14",
     "mode": "fixed_private_master_22_journal_paper_review",
     "new_ids": [
-      "weekly-20261207-11ebc53073b6f9132c",
-      "weekly-20261207-cb74474cebfcc341f7",
-      "weekly-20261207-8da371f8e8adf615c3",
-      "weekly-20261207-1d4abd75367013f838",
-      "weekly-20261207-25a0e1d55805506090",
-      "weekly-20261207-154efb174cc550d695",
-      "weekly-20261207-f286cc7e8b79b5571a",
-      "weekly-20261207-4e083d9b0f0f0e0ec0",
-      "weekly-20261207-439169e93cef06a23b",
-      "weekly-20261123-567d369d704b706150",
-      "weekly-20261207-6a66adb987de494fa1",
-      "weekly-20261207-dc1c76dc57f345346d",
-      "weekly-20261207-6318dd14431cefba90"
+      "weekly-20261214-488e9c5ae6c396a1dd",
+      "weekly-20261214-3454ddf3e375788de3",
+      "weekly-20261214-675954d6fbdc224539",
+      "weekly-20261214-3e5be410e37652a501",
+      "weekly-20261214-6056bfb8b545533f77",
+      "weekly-20261214-b01fae0dd85fd31f33"
     ],
     "changed_ids": [
-      "econrr-2f53e2d09c6a6742",
-      "econrr-445fec1b37379314",
-      "econrr-b44322940d9749d2",
-      "econrr-c48899c7bedda3eb"
+      "econrr-01f60b186b07a29d",
+      "econrr-0cab9ca1a5cb4f6c",
+      "econrr-23c6e9ba8f0855d1",
+      "econrr-2a0787ac36cb1917",
+      "econrr-65135322216c7143",
+      "econrr-7e16e307ce9b0de0",
+      "econrr-aa1a7958f9aa2828",
+      "econrr-c123e65ad498125b",
+      "econrr-c7803790a4bc0883"
     ],
     "complete_scheduled_source_outcome_pass": true,
     "all_author_bodies_successfully_read": false,

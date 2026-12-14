@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-07",
+  "updated_on": "2026-12-14",
   "scope": "management",
   "journal_names": {
     "AMJ": "Academy of Management Journal",
@@ -3089,9 +3089,9 @@
       "journal_name": "Management Science",
       "status": "Reject & Resubmit",
       "evidence_url": "https://sites.google.com/view/ovuncyilmaz/research",
-      "paper_url": "",
-      "ssrn_url": "",
-      "last_verified": "2026-11-21",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7742938",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7742938",
+      "last_verified": "2026-12-14",
       "reviewed_on": "2026-11-23",
       "source_original_attempted_at": "2026-11-21T23:28:47.002069+00:00",
       "fields": [
@@ -3101,12 +3101,24 @@
       "evidence_excerpt": "Consumer choice and assortment optimization under the random threshold multinomial logit model with Zifeng Zhao, Ruxian Wang, and Chenxu Ke. Under revision. Reject & Resubmit, Management Science. The effects of within-cart price increases on consumer behavior: Evidence from field exp",
       "reference_ids": [],
       "source_urls": [
-        "https://sites.google.com/view/ovuncyilmaz/research"
+        "https://sites.google.com/view/ovuncyilmaz/research",
+        "https://sites.google.com/view/zifengzhao/research"
       ],
       "applicable_views": [
         "finance",
         "management"
-      ]
+      ],
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://sites.google.com/view/zifengzhao/research",
+          "source_accessed_at": "2026-12-14T09:47:03.176480+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "MS"
+        }
+      ],
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T09:47:03.176480+00:00"
     },
     {
       "id": "cross-20261122-89ce7895078c0f69",
@@ -3371,44 +3383,6 @@
         "https://sites.google.com/site/xgaoecon/research"
       ],
       "applicable_views": [
-        "management"
-      ]
-    },
-    {
-      "id": "cross-20261122-398823b7258b60c9",
-      "canonical_paper_id": "cross-20261122-398823b7258b60c9",
-      "title": "Costly Confessions",
-      "title_aliases": [],
-      "authors": [
-        "Julia Elisabeth Rose",
-        "Fabio Galeotti"
-      ],
-      "authors_complete": true,
-      "author_order_asserted": false,
-      "journal": "MS",
-      "journal_name": "Management Science",
-      "status": "R&R",
-      "evidence_url": "https://juliaerose.com/",
-      "paper_url": "http://dx.doi.org/10.2139/ssrn.7670918",
-      "ssrn_url": "",
-      "last_verified": "2026-11-23",
-      "reviewed_on": "2026-11-23",
-      "source_original_attempted_at": "2026-11-23T09:31:45.317502+00:00",
-      "fields": [
-        "Other Management"
-      ],
-      "keywords": [],
-      "evidence_excerpt": "abio Galeotti) Revise & Resubmit, Management Science",
-      "reference_ids": [
-        "doi:10.2139/ssrn.7670918",
-        "ssrn:7670918"
-      ],
-      "source_urls": [
-        "https://juliaerose.com/",
-        "https://juliaerose.com/assets/cv-julia-rose.pdf"
-      ],
-      "applicable_views": [
-        "finance",
         "management"
       ]
     },
@@ -6023,7 +5997,6 @@
       ],
       "keywords": [
         "Gender Pay",
-        "Gender Pay Gap",
         "Pay Gap"
       ],
       "evidence_excerpt": " Mortal) under Revise-and-Resubmit at Strategic Management Journal.",
@@ -8681,38 +8654,6 @@
       ]
     },
     {
-      "id": "management-rr-a8b6378150b451f723",
-      "canonical_paper_id": "management-rr-a8b6378150b451f723",
-      "title": "Intraorganizational Networks: Evidence from a Large Organization",
-      "title_aliases": [],
-      "authors": [
-        "Mabel Abraham"
-      ],
-      "authors_complete": false,
-      "author_order_asserted": false,
-      "journal": "ASQ",
-      "journal_name": "Administrative Science Quarterly",
-      "status": "R&R",
-      "evidence_url": "https://mabelabraham.com/wp-content/uploads/2026/09/abraham_CV_2026Sept.pdf",
-      "paper_url": "",
-      "ssrn_url": "",
-      "last_verified": "2026-11-23",
-      "reviewed_on": "2026-11-23",
-      "source_original_attempted_at": "2026-11-23T15:38:03.237954+00:00",
-      "fields": [
-        "Organizations & Institutions"
-      ],
-      "keywords": [],
-      "evidence_excerpt": "al authorship; revise and resubmit, Administrative Science Quarterly) − 2025 Wharton People Analytics Research Paper Competition, Finalist",
-      "reference_ids": [],
-      "source_urls": [
-        "https://mabelabraham.com/wp-content/uploads/2026/09/abraham_CV_2026Sept.pdf"
-      ],
-      "applicable_views": [
-        "management"
-      ]
-    },
-    {
       "id": "management-rr-33ccb4d0cdedfd1d3b",
       "canonical_paper_id": "management-rr-33ccb4d0cdedfd1d3b",
       "title": "Inventor Turnover and Vicarious Learning: How Peer Failures Bias Firms Toward Exploitation Over Exploration",
@@ -10654,42 +10595,6 @@
       ]
     },
     {
-      "id": "author-roster-20261014-62db50abba15",
-      "canonical_paper_id": "author-roster-20261014-62db50abba15",
-      "title": "News Selection and Asset Pricing",
-      "title_aliases": [],
-      "authors": [
-        "Charles Martineau",
-        "Jordi Mondria"
-      ],
-      "authors_complete": false,
-      "author_order_asserted": false,
-      "journal": "MS",
-      "journal_name": "Management Science",
-      "status": "R&R",
-      "evidence_url": "https://www.charlesmartineau.com/",
-      "paper_url": "",
-      "ssrn_url": "",
-      "last_verified": "2026-11-23",
-      "reviewed_on": "2026-11-23",
-      "source_original_attempted_at": "2026-11-23T09:42:53.955804+00:00",
-      "fields": [
-        "Other Management"
-      ],
-      "keywords": [
-        "Asset Pricing"
-      ],
-      "evidence_excerpt": " Asset Pricing R&R at MS.",
-      "reference_ids": [],
-      "source_urls": [
-        "https://www.charlesmartineau.com/"
-      ],
-      "applicable_views": [
-        "finance",
-        "management"
-      ]
-    },
-    {
       "id": "weekly-20261026-b8122327474cb7af",
       "canonical_paper_id": "weekly-20261026-b8122327474cb7af",
       "title": "Nominal Rigidities, Earnings Manipulation, and Securities Regulation",
@@ -10833,11 +10738,13 @@
     {
       "id": "management-rr-b69b5480b0e6f65ae5",
       "canonical_paper_id": "management-rr-b69b5480b0e6f65ae5",
-      "title": "Organizational Claims and Inclusive Job Seekers",
-      "title_aliases": [],
+      "title": "Attracting an Inclusive Workforce: When Organizational Claims Shape the Self-Selection of Inclusive Job Seekers",
+      "title_aliases": [
+        "Organizational Claims and Inclusive Job Seekers"
+      ],
       "authors": [
-        "Mabel Abraham",
         "Michael White",
+        "Mabel Abraham",
         "Sandra Matz"
       ],
       "authors_complete": true,
@@ -10845,25 +10752,38 @@
       "journal": "MS",
       "journal_name": "Management Science",
       "status": "R&R",
-      "evidence_url": "https://mabelabraham.com/wp-content/uploads/2026/09/abraham_CV_2026Sept.pdf",
+      "evidence_url": "https://mabelabraham.com/research",
       "paper_url": "",
       "ssrn_url": "",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-14",
       "reviewed_on": "2026-11-23",
-      "source_original_attempted_at": "2026-11-23T15:38:03.237954+00:00",
+      "source_original_attempted_at": "2026-12-14T10:48:48.773562+00:00",
       "fields": [
         "Organizations & Institutions"
       ],
       "keywords": [],
-      "evidence_excerpt": " Job Seekers. (revise and resubmit, Management Science)",
+      "evidence_excerpt": "The December CV and author's research card report a revision at Management Science under the expanded title.",
       "reference_ids": [],
       "source_urls": [
-        "https://mabelabraham.com/wp-content/uploads/2026/09/abraham_CV_2026Sept.pdf"
+        "https://mabelabraham.com/research",
+        "https://mabelabraham.com/wp-content/uploads/2026/09/abraham_CV_2026Sept.pdf",
+        "https://mabelabraham.com/wp-content/uploads/2026/12/abraham_CV_2026Dec.pdf"
       ],
       "applicable_views": [
         "finance",
         "management"
-      ]
+      ],
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://mabelabraham.com/wp-content/uploads/2026/12/abraham_CV_2026Dec.pdf",
+          "source_accessed_at": "2026-12-14T10:48:48.773562+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T10:48:48.773562+00:00"
     },
     {
       "id": "management-rr-b392f634c228e3cc1e",
@@ -12619,11 +12539,10 @@
       "title": "Returns to Status and Gender",
       "title_aliases": [],
       "authors": [
-        "Tristan L. Botelho",
         "Mabel Abraham",
-        "L. Botelho"
+        "Tristan L. Botelho"
       ],
-      "authors_complete": false,
+      "authors_complete": true,
       "author_order_asserted": false,
       "journal": "SMJ",
       "journal_name": "Strategic Management Journal",
@@ -12631,7 +12550,7 @@
       "evidence_url": "https://tristanbotelho.com/research.html",
       "paper_url": "",
       "ssrn_url": "",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-14",
       "reviewed_on": "2026-11-23",
       "source_original_attempted_at": "2026-11-23T09:43:08.074835+00:00",
       "fields": [
@@ -12644,12 +12563,23 @@
       "evidence_excerpt": "and Gender 1st R&R Strategic Management Journal",
       "reference_ids": [],
       "source_urls": [
-        "https://tristanbotelho.com/research.html",
-        "https://tristanbotelho.com/files/Botelho_Tristan_CV.pdf"
+        "https://tristanbotelho.com/files/Botelho_Tristan_CV.pdf",
+        "https://tristanbotelho.com/research.html"
       ],
       "applicable_views": [
         "management"
-      ]
+      ],
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://tristanbotelho.com/files/Botelho_Tristan_CV.pdf",
+          "source_accessed_at": "2026-12-14T09:48:00.379928+00:00",
+          "status": "R&R",
+          "journal": "SMJ"
+        }
+      ],
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T09:48:00.379928+00:00"
     },
     {
       "id": "management-rr-7755eec4cb3a415876",
@@ -16666,40 +16596,6 @@
       ]
     },
     {
-      "id": "author-roster-20261014-4276b0931797",
-      "canonical_paper_id": "author-roster-20261014-4276b0931797",
-      "title": "The Value of NGO Activism",
-      "title_aliases": [],
-      "authors": [
-        "Janja Brendel",
-        "Cai Chen",
-        "Thomas Keusch",
-        "Zacharias Sautner"
-      ],
-      "authors_complete": false,
-      "author_order_asserted": false,
-      "journal": "MS",
-      "journal_name": "Management Science",
-      "status": "R&R",
-      "evidence_url": "https://www.zachariassautner.com/working-papers",
-      "paper_url": "https://doi.org/10.67929/ecgi-fin-1066-2025",
-      "ssrn_url": "",
-      "last_verified": "2026-10-14",
-      "reviewed_on": "2026-11-23",
-      "source_original_attempted_at": null,
-      "fields": [
-        "Other Management"
-      ],
-      "keywords": [],
-      "evidence_excerpt": "Revise and resubmit, Management Science",
-      "reference_ids": [],
-      "source_urls": [],
-      "applicable_views": [
-        "finance",
-        "management"
-      ]
-    },
-    {
       "id": "management-rr-da3d0b284102862aa0",
       "canonical_paper_id": "management-rr-da3d0b284102862aa0",
       "title": "The Value of the Alma Mater's Location: Returnee Entrepreneurs, Local Embeddedness, and Firm Performance",
@@ -17028,38 +16924,52 @@
     {
       "id": "management-rr-ee5cf7af1107e52a2c",
       "canonical_paper_id": "management-rr-ee5cf7af1107e52a2c",
-      "title": "Unpacking Gender Pay Gap",
-      "title_aliases": [],
-      "authors": [
-        "Mabel Abraham"
+      "title": "A Multi-Firm Assessment of Gender Pay Inequality: How Gaps Vary Across Pay Type and Organizational Contexts",
+      "title_aliases": [
+        "Unpacking Gender Pay Gap"
       ],
-      "authors_complete": false,
+      "authors": [
+        "Mabel Abraham",
+        "Tristan L. Botelho"
+      ],
+      "authors_complete": true,
       "author_order_asserted": false,
       "journal": "SMJ",
       "journal_name": "Strategic Management Journal",
       "status": "R&R",
-      "evidence_url": "https://mabelabraham.com/wp-content/uploads/2026/09/abraham_CV_2026Sept.pdf",
+      "evidence_url": "https://mabelabraham.com/research",
       "paper_url": "",
       "ssrn_url": "",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-14",
       "reviewed_on": "2026-11-23",
-      "source_original_attempted_at": "2026-11-23T15:38:03.237954+00:00",
+      "source_original_attempted_at": "2026-12-14T10:48:48.773562+00:00",
       "fields": [
         "Human Resources"
       ],
       "keywords": [
-        "Gender Pay",
-        "Gender Pay Gap",
-        "Pay Gap"
+        "Gender Pay"
       ],
-      "evidence_excerpt": "al authorship; revise and resubmit, Strategic Management Journal)",
+      "evidence_excerpt": "The December CV identifies both authors and the revised title and reports a revise-and-resubmit decision at Strategic Management Journal.",
       "reference_ids": [],
       "source_urls": [
-        "https://mabelabraham.com/wp-content/uploads/2026/09/abraham_CV_2026Sept.pdf"
+        "https://mabelabraham.com/research",
+        "https://mabelabraham.com/wp-content/uploads/2026/09/abraham_CV_2026Sept.pdf",
+        "https://mabelabraham.com/wp-content/uploads/2026/12/abraham_CV_2026Dec.pdf"
       ],
       "applicable_views": [
         "management"
-      ]
+      ],
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://mabelabraham.com/wp-content/uploads/2026/12/abraham_CV_2026Dec.pdf",
+          "source_accessed_at": "2026-12-14T10:48:48.773562+00:00",
+          "status": "R&R",
+          "journal": "SMJ"
+        }
+      ],
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T10:48:48.773562+00:00"
     },
     {
       "id": "management-rr-0fafb7efa9b2bf08c4",
@@ -17619,41 +17529,6 @@
       ]
     },
     {
-      "id": "management-rr-5423a885883531ad11",
-      "canonical_paper_id": "management-rr-5423a885883531ad11",
-      "title": "When is A/B Testing Useful in Startups?",
-      "title_aliases": [],
-      "authors": [
-        "Anavir Shermon",
-        "Travis Howell",
-        "Ryan Allen",
-        "Todd Hall"
-      ],
-      "authors_complete": true,
-      "author_order_asserted": false,
-      "journal": "OS",
-      "journal_name": "Organization Science",
-      "status": "R&R",
-      "evidence_url": "https://www.travishowell.org/research",
-      "paper_url": "",
-      "ssrn_url": "",
-      "last_verified": "2026-11-23",
-      "reviewed_on": "2026-11-23",
-      "source_original_attempted_at": "2026-11-23T14:14:58.785735+00:00",
-      "fields": [
-        "Innovation & Entrepreneurship"
-      ],
-      "keywords": [],
-      "evidence_excerpt": "and Todd Hall (Revise and Resubmit at Organization Science )",
-      "reference_ids": [],
-      "source_urls": [
-        "https://www.travishowell.org/research"
-      ],
-      "applicable_views": [
-        "management"
-      ]
-    },
-    {
       "id": "management-rr-3b75cdf7e85841c84d",
       "canonical_paper_id": "management-rr-3b75cdf7e85841c84d",
       "title": "When is disruption not so easy? Incumbent strategic repositioning under uncertainty",
@@ -17921,40 +17796,75 @@
     {
       "id": "management-rr-bb4ebac66152bae6e0",
       "canonical_paper_id": "management-rr-bb4ebac66152bae6e0",
-      "title": "Who Gets Connected? Network Drivers of Racial Inequality in Tie Formation",
-      "title_aliases": [],
+      "title": "Who Gets Connected? The Opportunity Structure for Racial Inequality in Workplace Tie Formation",
+      "title_aliases": [
+        "Intraorganizational Networks: Evidence from a Large Organization",
+        "Who Gets Connected? Network Drivers of Racial Inequality in Tie Formation"
+      ],
       "authors": [
+        "Mabel Abraham",
         "Elizabeth Linos",
-        "Sanaz Mobasseri",
-        "Mabel Abraham"
+        "Sanaz Mobasseri"
       ],
       "authors_complete": true,
       "author_order_asserted": false,
-      "journal": "ASQ",
-      "journal_name": "Administrative Science Quarterly",
+      "journal": "OS",
+      "journal_name": "Organization Science",
       "status": "R&R",
-      "evidence_url": "https://static1.squarespace.com/static/67ff8b5578b7020a798245d1/t/683ee7b042c68d24e3714c94/1748953008906/2025-06+Mobasseri+CV.pdf",
+      "evidence_url": "https://mabelabraham.com/research",
       "paper_url": "https://doi.org/10.5465/amproc.2026.13945abstract",
       "ssrn_url": "",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-14",
       "reviewed_on": "2026-11-23",
-      "source_original_attempted_at": "2026-11-23T12:00:51.721274+00:00",
+      "source_original_attempted_at": "2026-12-14T10:48:48.773562+00:00",
       "fields": [
         "Other Management"
       ],
       "keywords": [],
-      "evidence_excerpt": "ie Formation.” R&R at Administrative Science Quarterly * Finalist, Wharton People Analytics White Paper Competition Mobasseri, Sanaz. “The",
+      "evidence_excerpt": "The December CV and current research page disclose an Organization Science revision. The earlier Administrative Science Quarterly disclosure is preserved in the paper history.",
       "reference_ids": [
         "doi:10.5465/amproc.2026.13945abstract",
         "openalex:W7169627303"
       ],
       "source_urls": [
+        "https://mabelabraham.com/research",
+        "https://mabelabraham.com/wp-content/uploads/2026/09/abraham_CV_2026Sept.pdf",
+        "https://mabelabraham.com/wp-content/uploads/2026/12/abraham_CV_2026Dec.pdf",
         "https://static1.squarespace.com/static/67ff8b5578b7020a798245d1/t/683ee7b042c68d24e3714c94/1748953008906/2025-06+Mobasseri+CV.pdf",
         "https://www.sanazmobasseri.com/s/2025-06-Mobasseri-CV.pdf"
       ],
       "applicable_views": [
         "management"
-      ]
+      ],
+      "decision_history": [
+        {
+          "journal": "ASQ",
+          "status": "R&R",
+          "title_at_disclosure": "Who Gets Connected? Network Drivers of Racial Inequality in Tie Formation",
+          "source_url": "https://static1.squarespace.com/static/67ff8b5578b7020a798245d1/t/683ee7b042c68d24e3714c94/1748953008906/2025-06+Mobasseri+CV.pdf",
+          "last_verified_on": "2026-11-23",
+          "decision_date": null,
+          "basis": "Preserved earlier ASQ public disclosure. The December author CV explicitly discloses a later revision at Organization Science."
+        }
+      ],
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://mabelabraham.com/wp-content/uploads/2026/12/abraham_CV_2026Dec.pdf",
+          "source_accessed_at": "2026-12-14T10:48:48.773562+00:00",
+          "status": "R&R",
+          "journal": "OS"
+        },
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://mabelabraham.com/wp-content/uploads/2026/12/abraham_CV_2026Dec.pdf",
+          "source_accessed_at": "2026-12-14T10:48:48.773562+00:00",
+          "status": "R&R",
+          "journal": "OS"
+        }
+      ],
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T10:48:48.773562+00:00"
     },
     {
       "id": "cross-20261122-f36a3de451377fea",
@@ -19942,8 +19852,10 @@
     {
       "id": "weekly-20261207-65a5e0fde6098f8c8b",
       "canonical_paper_id": "weekly-20261207-65a5e0fde6098f8c8b",
-      "title": "Choosing Pension Fund Investment Consultants",
-      "title_aliases": [],
+      "title": "Investment Consultants and Pension Fund Portfolio Decisions",
+      "title_aliases": [
+        "Choosing Pension Fund Investment Consultants"
+      ],
       "authors": [
         "Aleksandar Andonov",
         "Matteo Bonetti",
@@ -19990,11 +19902,18 @@
           "source_accessed_at": "2026-12-07T15:11:40.371205+00:00",
           "status": "R&R",
           "journal": "MS"
+        },
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://sites.google.com/site/irinastefanescu0189/research",
+          "source_accessed_at": "2026-12-14T09:58:04.415776+00:00",
+          "status": "R&R",
+          "journal": "MS"
         }
       ],
-      "last_verified": "2026-12-07",
-      "last_attempted": "2026-12-07",
-      "last_checked_at": "2026-12-07T15:11:40.371205+00:00",
+      "last_verified": "2026-12-14",
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T09:58:04.415776+00:00",
       "fields": [
         "Other Management"
       ],
@@ -20060,25 +19979,461 @@
         "Human Resources"
       ],
       "keywords": []
+    },
+    {
+      "id": "weekly-20261214-cfc4c797305c231ef5",
+      "canonical_paper_id": "weekly-20261214-cfc4c797305c231ef5",
+      "title": "The Novelty Discount: Why Observable Demand Understates the Market Size for Novel Products",
+      "title_aliases": [],
+      "authors": [
+        "Ryan T. Allen",
+        "Conner Rice"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "OS",
+      "journal_name": "Organization Science",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5084612",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5084612",
+      "evidence_url": "https://www.ryantallen.com/research/",
+      "evidence_excerpt": "Paper: The Novelty Discount: Why Observable Demand Understates the Market Size for Novel Products. Public author disclosure: R&R. Journal: Organization Science.",
+      "source_urls": [
+        "https://www.ryantallen.com/research/"
+      ],
+      "source_owner_names": [
+        "Ryan T. Allen"
+      ],
+      "first_seen": "2026-12-14",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-14T09:46:04.058011+00:00",
+      "applicable_views": [
+        "management"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:5084612"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://www.ryantallen.com/research/",
+          "source_accessed_at": "2026-12-14T09:46:04.058011+00:00",
+          "status": "R&R",
+          "journal": "OS"
+        }
+      ],
+      "last_verified": "2026-12-14",
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T09:46:04.058011+00:00",
+      "fields": [
+        "Other Management"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261214-97b887a04764fc358c",
+      "canonical_paper_id": "weekly-20261214-97b887a04764fc358c",
+      "title": "Artificial Intelligence and the Limits of the Solo Firm",
+      "title_aliases": [],
+      "authors": [
+        "Travis Howell",
+        "Ryan T. Allen",
+        "Anavir Shermon",
+        "Todd Hall"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "OS",
+      "journal_name": "Organization Science",
+      "status": "Reject & Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.ryantallen.com/research/",
+      "evidence_excerpt": "Paper: Artificial Intelligence and the Limits of the Solo Firm. Public author disclosure: Reject & Resubmit. Journal: Organization Science.",
+      "source_urls": [
+        "https://www.ryantallen.com/research/"
+      ],
+      "source_owner_names": [
+        "Ryan T. Allen"
+      ],
+      "first_seen": "2026-12-14",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-14T09:46:04.058011+00:00",
+      "applicable_views": [
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://www.ryantallen.com/research/",
+          "source_accessed_at": "2026-12-14T09:46:04.058011+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "OS"
+        }
+      ],
+      "last_verified": "2026-12-14",
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T09:46:04.058011+00:00",
+      "fields": [
+        "Innovation & Entrepreneurship"
+      ],
+      "keywords": [
+        "Artificial Intelligence"
+      ]
+    },
+    {
+      "id": "weekly-20261214-61b83fbe5e1941d0e4",
+      "canonical_paper_id": "weekly-20261214-61b83fbe5e1941d0e4",
+      "title": "Beyond ESG: Executive Pay Metrics and Shareholder Support",
+      "title_aliases": [],
+      "authors": [
+        "Nickolay Gantchev",
+        "Mariassunta Giannetti",
+        "Marcus Hober"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4983921",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4983921",
+      "evidence_url": "https://sites.google.com/site/nickolaygantchev/publications",
+      "evidence_excerpt": "Paper: Beyond ESG: Executive Pay Metrics and Shareholder Support. Public author disclosure: R&R. Journal: Management Science.",
+      "source_urls": [
+        "https://sites.google.com/site/nickolaygantchev/publications",
+        "https://www.nickolaygantchev.com/publications"
+      ],
+      "source_owner_names": [
+        "Nickolay Gantchev"
+      ],
+      "first_seen": "2026-12-14",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-14T10:04:52.384461+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:4983921"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://sites.google.com/site/nickolaygantchev/publications",
+          "source_accessed_at": "2026-12-14T10:04:52.384461+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-12-14",
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T10:04:52.384461+00:00",
+      "fields": [
+        "Sustainability"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261214-c0e80f1a6c01ae070e",
+      "canonical_paper_id": "weekly-20261214-c0e80f1a6c01ae070e",
+      "title": "The Scientific Return of Biodiversity Conservation: Evidence from Fishing Bans along the Yangtze River",
+      "title_aliases": [],
+      "authors": [
+        "Minhao Chen",
+        "Lin William Cong",
+        "Haoyu Gao",
+        "G. Andrew Karolyi",
+        "Hui Wang"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "https://www.nber.org/papers/w35535",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5040405",
+      "evidence_url": "https://www.chenminhao.com/working-paper/",
+      "evidence_excerpt": "Paper: The Scientific Return of Biodiversity Conservation: Evidence from Fishing Bans along the Yangtze River. Public author disclosure: R&R. Journal: Management Science.",
+      "source_urls": [
+        "https://www.chenminhao.com/working-paper/"
+      ],
+      "source_owner_names": [
+        "Minhao Chen"
+      ],
+      "first_seen": "2026-12-14",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-14T10:03:20.361437+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [
+        "nber:35535",
+        "ssrn:5040405"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://www.chenminhao.com/working-paper/",
+          "source_accessed_at": "2026-12-14T10:03:20.361437+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-12-14",
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T10:03:20.361437+00:00",
+      "fields": [
+        "Human Resources"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261214-88c605c69d06977504",
+      "canonical_paper_id": "weekly-20261214-88c605c69d06977504",
+      "title": "Sentiment, Investor Sophistication, and Asset Bubbles",
+      "title_aliases": [
+        "Sentiment, Investor Sophistication , and Asset Bubbles"
+      ],
+      "authors": [
+        "Xuewen Liu",
+        "Pengfei Wang",
+        "Zhongchao Yang"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/view/pengfeiwang/research",
+      "evidence_excerpt": "Paper: Sentiment, Investor Sophistication, and Asset Bubbles. Public author disclosure: R&R. Journal: Management Science.",
+      "source_urls": [
+        "https://sites.google.com/view/pengfeiwang/research"
+      ],
+      "source_owner_names": [
+        "Pengfei Wang"
+      ],
+      "first_seen": "2026-12-14",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-14T10:10:39.621203+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://sites.google.com/view/pengfeiwang/research",
+          "source_accessed_at": "2026-12-14T10:10:39.621203+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-12-14",
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T10:10:39.621203+00:00",
+      "fields": [
+        "Other Management"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261214-f36f14aa1d24399787",
+      "canonical_paper_id": "weekly-20261214-f36f14aa1d24399787",
+      "title": "The role of the human in the loop: The case of franchise agency costs in product assortment planning with predictive analytics",
+      "title_aliases": [],
+      "authors": [
+        "Jen Choi",
+        "Ewelina Forker",
+        "Isabella Grabner",
+        "Karen Sedatole"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4298541",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4298541",
+      "evidence_url": "https://sites.google.com/view/jenchoi/research",
+      "evidence_excerpt": "Paper: The role of the human in the loop: The case of franchise agency costs in product assortment planning with predictive analytics. Public author disclosure: R&R. Journal: Management Science.",
+      "source_urls": [
+        "https://sites.google.com/view/jenchoi/research"
+      ],
+      "source_owner_names": [
+        "Jen Choi"
+      ],
+      "first_seen": "2026-12-14",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-14T09:58:46.884891+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:4298541"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://sites.google.com/view/jenchoi/research",
+          "source_accessed_at": "2026-12-14T09:58:46.884891+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-12-14",
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T09:58:46.884891+00:00",
+      "fields": [
+        "Other Management"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261214-b7c39dc84eabe9270a",
+      "canonical_paper_id": "weekly-20261214-b7c39dc84eabe9270a",
+      "title": "Decentralized Decision-Making in Retail Chains: Evidence from Inventory Management",
+      "title_aliases": [],
+      "authors": [
+        "Victor Aguirregabiria",
+        "Francis Guiton"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "https://arxiv.org/abs/2307.05562",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4069978",
+      "evidence_url": "https://sites.google.com/view/victoraguirregabiriaswebsite/home",
+      "evidence_excerpt": "The CV linked from the author's research website explicitly lists R&R at Management Science for this paper.",
+      "source_urls": [
+        "http://individual.utoronto.ca/vaguirre/cv/cv_aguirre.pdf",
+        "https://sites.google.com/view/victoraguirregabiriaswebsite/home"
+      ],
+      "source_owner_names": [
+        "Victor Aguirregabiria"
+      ],
+      "first_seen": "2026-12-14",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-14T10:41:21.925787+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [
+        "arxiv:2307.05562",
+        "cepr:DP17149",
+        "ssrn:4069978"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "evidence_document_url": "http://individual.utoronto.ca/vaguirre/cv/cv_aguirre.pdf",
+      "source_landing_page_accessed_at": "2026-12-14T09:30:28.708134+00:00",
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "http://individual.utoronto.ca/vaguirre/cv/cv_aguirre.pdf",
+          "source_accessed_at": "2026-12-14T10:41:21.925787+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-12-14",
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T10:41:21.925787+00:00",
+      "fields": [
+        "Innovation & Entrepreneurship"
+      ],
+      "keywords": [
+        "Decision Making"
+      ]
     }
   ],
   "counts": {
-    "strict_rr": 457,
-    "reject_and_resubmit": 64,
-    "displayed_total": 521,
+    "strict_rr": 458,
+    "reject_and_resubmit": 65,
+    "displayed_total": 523,
     "strict_by_journal": {
       "AMJ": 24,
       "AMR": 10,
-      "ASQ": 20,
-      "OS": 64,
+      "ASQ": 18,
+      "OS": 65,
       "SMJ": 87,
-      "MS": 252
+      "MS": 254
     },
     "reject_by_journal": {
       "AMJ": 0,
       "AMR": 0,
       "ASQ": 2,
-      "OS": 9,
+      "OS": 10,
       "SMJ": 10,
       "MS": 43
     }
@@ -20087,23 +20442,29 @@
   "source_pass_completed": true,
   "not_an_exhaustive_editorial_total": true,
   "weekly_refresh": {
-    "reviewed_on": "2026-12-07",
+    "reviewed_on": "2026-12-14",
     "mode": "fixed_private_master_22_journal_paper_review",
     "new_ids": [
-      "weekly-20261207-da5b8e7bc5652a6171",
-      "weekly-20261207-92c7d4722d5395f7c3",
-      "weekly-20261207-a083e835816b5a3f72",
-      "weekly-20261207-631c57c29f1ded8527",
-      "weekly-20261207-759f3f4a00be0c1100",
-      "weekly-20261207-c1e912e754ac188315",
-      "weekly-20261207-7658e7ba9fe191198f",
-      "weekly-20261207-65a5e0fde6098f8c8b",
-      "weekly-20261207-30c412627601ff6048"
+      "weekly-20261214-cfc4c797305c231ef5",
+      "weekly-20261214-97b887a04764fc358c",
+      "weekly-20261214-61b83fbe5e1941d0e4",
+      "weekly-20261214-c0e80f1a6c01ae070e",
+      "weekly-20261214-88c605c69d06977504",
+      "weekly-20261214-f36f14aa1d24399787",
+      "weekly-20261214-b7c39dc84eabe9270a"
     ],
     "changed_ids": [
-      "author-roster-20261014-1aa651eedcf3",
-      "conference-4ec9f5b4650aa7c6",
-      "weekly-20261019-f2d330617555558d"
+      "author-roster-20261014-4276b0931797",
+      "author-roster-20261014-62db50abba15",
+      "cross-20261122-398823b7258b60c9",
+      "cross-20261122-7bcd6bce796a1317",
+      "management-rr-5423a885883531ad11",
+      "management-rr-a8b6378150b451f723",
+      "management-rr-b1eac1f74de341bb4d",
+      "management-rr-b69b5480b0e6f65ae5",
+      "management-rr-bb4ebac66152bae6e0",
+      "management-rr-ee5cf7af1107e52a2c",
+      "weekly-20261207-65a5e0fde6098f8c8b"
     ],
     "complete_scheduled_source_outcome_pass": true,
     "all_author_bodies_successfully_read": false,
@@ -20513,6 +20874,320 @@
         "last_attempted": "2026-12-07",
         "last_checked_at": "2026-12-07T14:06:13.162560+00:00"
       }
+    },
+    {
+      "id": "cross-20261122-398823b7258b60c9",
+      "canonical_paper_id": "cross-20261122-398823b7258b60c9",
+      "archived_on": "2026-12-14",
+      "reason": "Positive same-paper acceptance/publication/retirement; retained outside the current-revision-only item list. No failed-source deletion.",
+      "paper": {
+        "id": "cross-20261122-398823b7258b60c9",
+        "canonical_paper_id": "cross-20261122-398823b7258b60c9",
+        "title": "Costly Confessions",
+        "title_aliases": [],
+        "authors": [
+          "Julia Elisabeth Rose",
+          "Fabio Galeotti"
+        ],
+        "authors_complete": true,
+        "author_order_asserted": false,
+        "journal": "MS",
+        "journal_name": "Management Science",
+        "status": "Accepted",
+        "evidence_url": "https://juliaerose.com/",
+        "paper_url": "http://dx.doi.org/10.2139/ssrn.7670918",
+        "ssrn_url": "",
+        "last_verified": "2026-12-14",
+        "reviewed_on": "2026-11-23",
+        "source_original_attempted_at": "2026-12-14T09:44:21.781282+00:00",
+        "fields": [
+          "Other Management"
+        ],
+        "keywords": [],
+        "evidence_excerpt": "Paper: Costly Confessions. Public author disclosure: Accepted. Journal: Management Science.",
+        "reference_ids": [
+          "doi:10.2139/ssrn.7670918",
+          "ssrn:7670918"
+        ],
+        "source_urls": [
+          "https://juliaerose.com/",
+          "https://juliaerose.com/assets/cv-julia-rose.pdf"
+        ],
+        "applicable_views": [
+          "finance",
+          "management"
+        ],
+        "decision_history": [
+          {
+            "journal": "MS",
+            "status": "R&R",
+            "title_at_disclosure": "Costly Confessions",
+            "source_url": "https://juliaerose.com/",
+            "last_verified_on": "2026-11-23",
+            "source_accessed_at": "2026-11-23T09:31:45.317502+00:00",
+            "evidence_excerpt": "abio Galeotti) Revise & Resubmit, Management Science",
+            "decision_date": null
+          }
+        ],
+        "weekly_verification_history": [
+          {
+            "reviewed_on": "2026-12-14",
+            "source_url": "https://juliaerose.com/",
+            "source_accessed_at": "2026-12-14T09:44:21.781282+00:00",
+            "status": "Accepted",
+            "journal": "MS"
+          }
+        ],
+        "last_attempted": "2026-12-14",
+        "last_checked_at": "2026-12-14T09:44:21.781282+00:00"
+      }
+    },
+    {
+      "id": "author-roster-20261014-62db50abba15",
+      "canonical_paper_id": "author-roster-20261014-62db50abba15",
+      "archived_on": "2026-12-14",
+      "reason": "Positive same-paper acceptance/publication/retirement; retained outside the current-revision-only item list. No failed-source deletion.",
+      "paper": {
+        "id": "author-roster-20261014-62db50abba15",
+        "canonical_paper_id": "author-roster-20261014-62db50abba15",
+        "title": "News Selection and Asset Pricing",
+        "title_aliases": [],
+        "authors": [
+          "Charles Martineau",
+          "Jordi Mondria"
+        ],
+        "authors_complete": false,
+        "author_order_asserted": false,
+        "journal": "MS",
+        "journal_name": "Management Science",
+        "status": "Conditionally Accepted",
+        "evidence_url": "https://www.charlesmartineau.com/",
+        "paper_url": "",
+        "ssrn_url": "",
+        "last_verified": "2026-12-14",
+        "reviewed_on": "2026-11-23",
+        "source_original_attempted_at": "2026-12-14T09:44:08.151145+00:00",
+        "fields": [
+          "Other Management"
+        ],
+        "keywords": [
+          "Asset Pricing"
+        ],
+        "evidence_excerpt": "Paper: News Selection and Asset Pricing. Public author disclosure: Conditionally Accepted. Journal: Management Science.",
+        "reference_ids": [],
+        "source_urls": [
+          "https://www.charlesmartineau.com/"
+        ],
+        "applicable_views": [
+          "finance",
+          "management"
+        ],
+        "decision_history": [
+          {
+            "journal": "MS",
+            "status": "R&R",
+            "title_at_disclosure": "News Selection and Asset Pricing",
+            "source_url": "https://www.charlesmartineau.com/",
+            "last_verified_on": "2026-11-23",
+            "source_accessed_at": "2026-11-23T09:42:53.955804+00:00",
+            "evidence_excerpt": " Asset Pricing R&R at MS.",
+            "decision_date": null
+          }
+        ],
+        "weekly_verification_history": [
+          {
+            "reviewed_on": "2026-12-14",
+            "source_url": "https://www.charlesmartineau.com/",
+            "source_accessed_at": "2026-12-14T09:44:08.151145+00:00",
+            "status": "Conditionally Accepted",
+            "journal": "MS"
+          }
+        ],
+        "last_attempted": "2026-12-14",
+        "last_checked_at": "2026-12-14T09:44:08.151145+00:00"
+      }
+    },
+    {
+      "id": "author-roster-20261014-4276b0931797",
+      "canonical_paper_id": "author-roster-20261014-4276b0931797",
+      "archived_on": "2026-12-14",
+      "reason": "Positive same-paper acceptance/publication/retirement; retained outside the current-revision-only item list. No failed-source deletion.",
+      "paper": {
+        "id": "author-roster-20261014-4276b0931797",
+        "canonical_paper_id": "author-roster-20261014-4276b0931797",
+        "title": "The Value of NGO Activism",
+        "title_aliases": [],
+        "authors": [
+          "Janja Brendel",
+          "Cai Chen",
+          "Thomas Keusch",
+          "Zacharias Sautner"
+        ],
+        "authors_complete": false,
+        "author_order_asserted": false,
+        "journal": "MS",
+        "journal_name": "Management Science",
+        "status": "Forthcoming",
+        "evidence_url": "https://www.bschool.cuhk.edu.hk/staff/brendel-janja/",
+        "paper_url": "https://doi.org/10.67929/ecgi-fin-1066-2025",
+        "ssrn_url": "",
+        "last_verified": "2026-12-14",
+        "reviewed_on": "2026-11-23",
+        "source_original_attempted_at": "2026-12-14T10:24:00.795844+00:00",
+        "fields": [
+          "Other Management"
+        ],
+        "keywords": [],
+        "evidence_excerpt": "Paper: The Value of NGO Activism. Public author disclosure: Forthcoming. Journal: Management Science.",
+        "reference_ids": [],
+        "source_urls": [
+          "https://www.bschool.cuhk.edu.hk/staff/brendel-janja/",
+          "https://www.zachariassautner.com/working-papers"
+        ],
+        "applicable_views": [
+          "finance",
+          "management"
+        ],
+        "decision_history": [
+          {
+            "journal": "MS",
+            "status": "R&R",
+            "title_at_disclosure": "The Value of NGO Activism",
+            "source_url": "https://www.zachariassautner.com/working-papers",
+            "last_verified_on": "2026-10-14",
+            "source_accessed_at": null,
+            "evidence_excerpt": "Revise and resubmit, Management Science",
+            "decision_date": null
+          }
+        ],
+        "weekly_verification_history": [
+          {
+            "reviewed_on": "2026-12-14",
+            "source_url": "https://www.bschool.cuhk.edu.hk/staff/brendel-janja/",
+            "source_accessed_at": "2026-12-14T10:24:00.795844+00:00",
+            "status": "Forthcoming",
+            "journal": "MS"
+          }
+        ],
+        "last_attempted": "2026-12-14",
+        "last_checked_at": "2026-12-14T10:24:00.795844+00:00"
+      }
+    },
+    {
+      "id": "management-rr-5423a885883531ad11",
+      "canonical_paper_id": "management-rr-5423a885883531ad11",
+      "archived_on": "2026-12-14",
+      "reason": "Positive same-paper acceptance/publication/retirement; retained outside the current-revision-only item list. No failed-source deletion.",
+      "paper": {
+        "id": "management-rr-5423a885883531ad11",
+        "canonical_paper_id": "management-rr-5423a885883531ad11",
+        "title": "Controlled Experiments in Uncontrolled Environments: The Limits of A/B Testing in Startups",
+        "title_aliases": [
+          "When is A/B Testing Useful in Startups?"
+        ],
+        "authors": [
+          "Anavir Shermon",
+          "Travis Howell",
+          "Ryan Allen",
+          "Todd Hall"
+        ],
+        "authors_complete": true,
+        "author_order_asserted": false,
+        "journal": "OS",
+        "journal_name": "Organization Science",
+        "status": "Published",
+        "evidence_url": "https://www.ryantallen.com/research/",
+        "paper_url": "",
+        "ssrn_url": "",
+        "last_verified": "2026-12-14",
+        "reviewed_on": "2026-11-23",
+        "source_original_attempted_at": "2026-12-14T09:46:04.058011+00:00",
+        "fields": [
+          "Innovation & Entrepreneurship"
+        ],
+        "keywords": [],
+        "evidence_excerpt": "Paper: Controlled Experiments in Uncontrolled Environments: The Limits of A/B Testing in Startups. Public author disclosure: Published. Journal: Organization Science.",
+        "reference_ids": [],
+        "source_urls": [
+          "https://www.ryantallen.com/research/",
+          "https://www.travishowell.org/research"
+        ],
+        "applicable_views": [
+          "management"
+        ],
+        "decision_history": [
+          {
+            "journal": "OS",
+            "status": "R&R",
+            "title_at_disclosure": "When is A/B Testing Useful in Startups?",
+            "source_url": "https://www.travishowell.org/research",
+            "last_verified_on": "2026-11-23",
+            "source_accessed_at": "2026-11-23T14:14:58.785735+00:00",
+            "evidence_excerpt": "and Todd Hall (Revise and Resubmit at Organization Science )",
+            "decision_date": null
+          }
+        ],
+        "publication_doi": "10.1287/orsc.2025.21384",
+        "published_journal": "Organization Science",
+        "publication_date": "2026-12-08",
+        "publisher_url": "https://pubsonline.informs.org/doi/abs/10.1287/orsc.2025.21384",
+        "weekly_verification_history": [
+          {
+            "reviewed_on": "2026-12-14",
+            "source_url": "https://www.ryantallen.com/research/",
+            "source_accessed_at": "2026-12-14T09:46:04.058011+00:00",
+            "status": "Published",
+            "journal": "OS"
+          }
+        ],
+        "last_attempted": "2026-12-14",
+        "last_checked_at": "2026-12-14T09:46:04.058011+00:00"
+      }
+    }
+  ],
+  "merged_records": [
+    {
+      "id": "management-rr-a8b6378150b451f723",
+      "canonical_paper_id": "management-rr-bb4ebac66152bae6e0",
+      "verified_on": "2026-12-14",
+      "previous_record": {
+        "id": "management-rr-a8b6378150b451f723",
+        "canonical_paper_id": "management-rr-a8b6378150b451f723",
+        "title": "Intraorganizational Networks: Evidence from a Large Organization",
+        "title_aliases": [],
+        "authors": [
+          "Mabel Abraham"
+        ],
+        "authors_complete": false,
+        "author_order_asserted": false,
+        "journal": "ASQ",
+        "journal_name": "Administrative Science Quarterly",
+        "status": "R&R",
+        "evidence_url": "https://mabelabraham.com/wp-content/uploads/2026/09/abraham_CV_2026Sept.pdf",
+        "paper_url": "",
+        "ssrn_url": "",
+        "last_verified": "2026-11-23",
+        "reviewed_on": "2026-11-23",
+        "source_original_attempted_at": "2026-11-23T15:38:03.237954+00:00",
+        "fields": [
+          "Organizations & Institutions"
+        ],
+        "keywords": [],
+        "evidence_excerpt": "al authorship; revise and resubmit, Administrative Science Quarterly) − 2025 Wharton People Analytics Research Paper Competition, Finalist",
+        "reference_ids": [],
+        "source_urls": [
+          "https://mabelabraham.com/wp-content/uploads/2026/09/abraham_CV_2026Sept.pdf"
+        ],
+        "applicable_views": [
+          "management"
+        ]
+      },
+      "evidence_urls": [
+        "https://mabelabraham.com/wp-content/uploads/2026/12/abraham_CV_2026Dec.pdf",
+        "https://mabelabraham.com/wp-content/uploads/2026/09/abraham_CV_2026Sept.pdf",
+        "https://www.sanazmobasseri.com/papers",
+        "https://mabelabraham.com/research"
+      ]
     }
   ]
 }

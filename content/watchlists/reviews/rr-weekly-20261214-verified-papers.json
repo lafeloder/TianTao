@@ -1,0 +1,949 @@
+{
+  "reviewed_on": "2026-12-14",
+  "base_main_commit": "dea954212ba086bbc18277e5044c48ea408671a1",
+  "new_papers": [
+    {
+      "id": "weekly-20261214-488e9c5ae6c396a1dd",
+      "title": "The Effects of a Shorter Workweek on Employment, Output, and Productivity",
+      "authors": [
+        "Pauline Carry",
+        "Claire Montialoux",
+        "Elio Nimier-David",
+        "Alexandra Roulet",
+        "Nina Roussille"
+      ],
+      "journal_name": "The Quarterly Journal of Economics",
+      "status": "R&R",
+      "evidence_url": "https://www.nimierdavid.com/research",
+      "evidence_excerpt": "Paper: The Effects of a Shorter Workweek on Employment, Output, and Productivity. Public author disclosure: R&R. Journal: The Quarterly Journal of Economics.",
+      "source_original_attempted_at": "2026-12-14T09:01:41.559489+00:00"
+    },
+    {
+      "id": "weekly-20261214-29ab11480beca2d6fa",
+      "title": "Sustainable Investing and Public Goods Provision",
+      "authors": [
+        "Ilaria Piatti",
+        "Joel Shapiro",
+        "Xuan Wang"
+      ],
+      "journal_name": "Journal of Financial and Quantitative Analysis",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/site/joeldshapiro",
+      "evidence_excerpt": "Paper: Sustainable Investing and Public Goods Provision. Public author disclosure: R&R. Journal: Journal of Financial and Quantitative Analysis.",
+      "source_original_attempted_at": "2026-12-14T09:04:29.094165+00:00"
+    },
+    {
+      "id": "weekly-20261214-174b52a1d79b7e9544",
+      "title": "Vertical Information Intermediation",
+      "authors": [
+        "Mingze Gao",
+        "Yin Liao",
+        "Zhiyu Wang"
+      ],
+      "journal_name": "Contemporary Accounting Research",
+      "status": "Reject & Resubmit",
+      "evidence_url": "https://mingze-gao.com/research/",
+      "evidence_excerpt": "Paper: Vertical Information Intermediation. Public author disclosure: Reject & Resubmit. Journal: Contemporary Accounting Research.",
+      "source_original_attempted_at": "2026-12-14T09:45:41.997344+00:00"
+    },
+    {
+      "id": "weekly-20261214-3454ddf3e375788de3",
+      "title": "Measuring Gender Attitudes Toward Men and Women",
+      "authors": [
+        "Joshua T. Dean",
+        "Christine L. Exley",
+        "Muriel Niederle",
+        "Heather Sarsons"
+      ],
+      "journal_name": "American Economic Review",
+      "status": "Reject & Resubmit",
+      "evidence_url": "https://sites.google.com/site/clexley/economics",
+      "evidence_excerpt": "Paper: Measuring Gender Attitudes Toward Men and Women. Public author disclosure: Reject & Resubmit. Journal: American Economic Review.",
+      "source_original_attempted_at": "2026-12-14T09:47:15.765468+00:00"
+    },
+    {
+      "id": "weekly-20261214-cfc4c797305c231ef5",
+      "title": "The Novelty Discount: Why Observable Demand Understates the Market Size for Novel Products",
+      "authors": [
+        "Ryan T. Allen",
+        "Conner Rice"
+      ],
+      "journal_name": "Organization Science",
+      "status": "R&R",
+      "evidence_url": "https://www.ryantallen.com/research/",
+      "evidence_excerpt": "Paper: The Novelty Discount: Why Observable Demand Understates the Market Size for Novel Products. Public author disclosure: R&R. Journal: Organization Science.",
+      "source_original_attempted_at": "2026-12-14T09:46:04.058011+00:00"
+    },
+    {
+      "id": "weekly-20261214-97b887a04764fc358c",
+      "title": "Artificial Intelligence and the Limits of the Solo Firm",
+      "authors": [
+        "Travis Howell",
+        "Ryan T. Allen",
+        "Anavir Shermon",
+        "Todd Hall"
+      ],
+      "journal_name": "Organization Science",
+      "status": "Reject & Resubmit",
+      "evidence_url": "https://www.ryantallen.com/research/",
+      "evidence_excerpt": "Paper: Artificial Intelligence and the Limits of the Solo Firm. Public author disclosure: Reject & Resubmit. Journal: Organization Science.",
+      "source_original_attempted_at": "2026-12-14T09:46:04.058011+00:00"
+    },
+    {
+      "id": "weekly-20261214-453e6925a5eb762647",
+      "title": "Are Merger Synergy Disclosures Credible?",
+      "authors": [
+        "Atif Ellahie",
+        "Xuanheng Huang",
+        "Irem Tuna",
+        "Roberto Vincenzi"
+      ],
+      "journal_name": "Review of Accounting Studies",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/view/robertovincenzi/home-page",
+      "evidence_excerpt": "Paper: Are Merger Synergy Disclosures Credible?. Public author disclosure: R&R. Journal: Review of Accounting Studies.",
+      "source_original_attempted_at": "2026-12-14T09:45:49.752115+00:00"
+    },
+    {
+      "id": "weekly-20261214-675954d6fbdc224539",
+      "title": "Market Power and VAT Incidence Along the Production Network",
+      "authors": [
+        "André Clemente",
+        "Felipe Lobel"
+      ],
+      "journal_name": "American Economic Review",
+      "status": "Reject & Resubmit",
+      "evidence_url": "https://felipelobel.com/",
+      "evidence_excerpt": "Paper: Market Power and VAT Incidence Along the Production Network. Public author disclosure: Reject & Resubmit. Journal: American Economic Review.",
+      "source_original_attempted_at": "2026-12-14T09:45:56.146980+00:00"
+    },
+    {
+      "id": "weekly-20261214-be1e90c158f8d8fc0c",
+      "title": "Democratizing Illiquid Assets: Liquidity Transformation and Performance in Interval Funds",
+      "authors": [
+        "Stefano Pegoraro",
+        "Sophie Shive",
+        "Rafael Zambrana"
+      ],
+      "journal_name": "Journal of Financial Economics",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/site/zambranagalacho/home/research",
+      "evidence_excerpt": "Paper: Democratizing Illiquid Assets: Liquidity Transformation and Performance in Interval Funds. Public author disclosure: R&R. Journal: Journal of Financial Economics.",
+      "source_original_attempted_at": "2026-12-14T09:58:53.134598+00:00"
+    },
+    {
+      "id": "weekly-20261123-d318047e1d08fd5106",
+      "title": "Deposit and Credit Reallocation in a Banking Panic: The Role of State-Owned Banks",
+      "authors": [
+        "Viral V. Acharya",
+        "Abhiman Das",
+        "Nirupama Kulkarni",
+        "Prachi Mishra",
+        "Nagpurnanand R. Prabhala"
+      ],
+      "journal_name": "Journal of Financial Economics",
+      "status": "R&R",
+      "evidence_url": "https://www.nirupamakulkarni.com/researchpage",
+      "evidence_excerpt": "Paper: Deposit and Credit Reallocation in a Banking Panic: The Role of State-Owned Banks. Public author disclosure: R&R. Journal: Journal of Financial Economics.",
+      "source_original_attempted_at": "2026-12-14T10:02:43.965514+00:00"
+    },
+    {
+      "id": "weekly-20261214-61b83fbe5e1941d0e4",
+      "title": "Beyond ESG: Executive Pay Metrics and Shareholder Support",
+      "authors": [
+        "Nickolay Gantchev",
+        "Mariassunta Giannetti",
+        "Marcus Hober"
+      ],
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/site/nickolaygantchev/publications",
+      "evidence_excerpt": "Paper: Beyond ESG: Executive Pay Metrics and Shareholder Support. Public author disclosure: R&R. Journal: Management Science.",
+      "source_original_attempted_at": "2026-12-14T10:04:52.384461+00:00"
+    },
+    {
+      "id": "weekly-20261214-3e5be410e37652a501",
+      "title": "The Anatomy of Censorship and Propaganda: Evidence from Russian Wikipedias",
+      "authors": [
+        "Ekaterina Zhuravskaya",
+        "Ulrich Matter",
+        "Ruben Durante",
+        "Vladimir Avetian"
+      ],
+      "journal_name": "The Quarterly Journal of Economics",
+      "status": "R&R",
+      "evidence_url": "https://www.parisschoolofeconomics.com/zhuravskaya-ekaterina/body/page2.html",
+      "evidence_excerpt": "Paper: The Anatomy of Censorship and Propaganda: Evidence from Russian Wikipedias. Public author disclosure: R&R. Journal: The Quarterly Journal of Economics.",
+      "source_original_attempted_at": "2026-12-14T09:58:13.587410+00:00"
+    },
+    {
+      "id": "weekly-20261214-c0e80f1a6c01ae070e",
+      "title": "The Scientific Return of Biodiversity Conservation: Evidence from Fishing Bans along the Yangtze River",
+      "authors": [
+        "Minhao Chen",
+        "Lin William Cong",
+        "Haoyu Gao",
+        "G. Andrew Karolyi",
+        "Hui Wang"
+      ],
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "evidence_url": "https://www.chenminhao.com/working-paper/",
+      "evidence_excerpt": "Paper: The Scientific Return of Biodiversity Conservation: Evidence from Fishing Bans along the Yangtze River. Public author disclosure: R&R. Journal: Management Science.",
+      "source_original_attempted_at": "2026-12-14T10:03:20.361437+00:00"
+    },
+    {
+      "id": "weekly-20261214-a7eb9af80747c57095",
+      "title": "Rise of Factor Investing: Asset Prices, Information Efficiency, and Security Design",
+      "authors": [
+        "Lin William Cong",
+        "Shiyang Huang",
+        "Douglas Xu"
+      ],
+      "journal_name": "The Journal of Finance",
+      "status": "R&R",
+      "evidence_url": "https://www.douglasxu.com/home/research",
+      "evidence_excerpt": "Paper: Rise of Factor Investing: Asset Prices, Information Efficiency, and Security Design. Public author disclosure: R&R. Journal: The Journal of Finance.",
+      "source_original_attempted_at": "2026-12-14T10:01:04.574564+00:00"
+    },
+    {
+      "id": "weekly-20261214-6056bfb8b545533f77",
+      "title": "The Role of Industries in Rising Inequality",
+      "authors": [
+        "Juraj Briskar",
+        "Edoardo Di Porto",
+        "Rafael Lopes de Melo",
+        "José V. Rodríguez Mora",
+        "Cristina Tealdi"
+      ],
+      "journal_name": "The Review of Economic Studies",
+      "status": "R&R",
+      "evidence_url": "https://edoardodiporto.jimdofree.com/research/",
+      "evidence_excerpt": "Paper: The Role of Industries in Rising Inequality. Public author disclosure: R&R. Journal: The Review of Economic Studies.",
+      "source_original_attempted_at": "2026-12-14T10:01:02.911373+00:00"
+    },
+    {
+      "id": "weekly-20261214-b01fae0dd85fd31f33",
+      "title": "Asymptotic Variance Theory for Trimmed Least Squares and Trimmed Least Absolute Deviations in Censored Panel Models with Fixed Effects",
+      "authors": [
+        "Denis Chetverikov",
+        "Jesper R.-V. Sørensen",
+        "Bo Honoré"
+      ],
+      "journal_name": "Econometrica",
+      "status": "R&R",
+      "evidence_url": "https://denischetverikov.wordpress.com/working-papers/",
+      "evidence_excerpt": "Paper: Asymptotic Variance Theory for Trimmed Least Squares and Trimmed Least Absolute Deviations in Censored Panel Models with Fixed Effects. Public author disclosure: R&R. Journal: Econometrica.",
+      "source_original_attempted_at": "2026-12-14T10:04:06.588301+00:00"
+    },
+    {
+      "id": "weekly-20261214-88c605c69d06977504",
+      "title": "Sentiment, Investor Sophistication, and Asset Bubbles",
+      "authors": [
+        "Xuewen Liu",
+        "Pengfei Wang",
+        "Zhongchao Yang"
+      ],
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/view/pengfeiwang/research",
+      "evidence_excerpt": "Paper: Sentiment, Investor Sophistication, and Asset Bubbles. Public author disclosure: R&R. Journal: Management Science.",
+      "source_original_attempted_at": "2026-12-14T10:10:39.621203+00:00"
+    },
+    {
+      "id": "weekly-20261214-f36f14aa1d24399787",
+      "title": "The role of the human in the loop: The case of franchise agency costs in product assortment planning with predictive analytics",
+      "authors": [
+        "Jen Choi",
+        "Ewelina Forker",
+        "Isabella Grabner",
+        "Karen Sedatole"
+      ],
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/view/jenchoi/research",
+      "evidence_excerpt": "Paper: The role of the human in the loop: The case of franchise agency costs in product assortment planning with predictive analytics. Public author disclosure: R&R. Journal: Management Science.",
+      "source_original_attempted_at": "2026-12-14T09:58:46.884891+00:00"
+    },
+    {
+      "id": "weekly-20261214-d8c641873783ed88cf",
+      "title": "The Influence of Customer Innovation on Supplier Contract Adjustments",
+      "authors": [
+        "Chang Suk Bae",
+        "Jae Eun Choi",
+        "Jeong Ho Kim"
+      ],
+      "journal_name": "Journal of Accounting and Economics",
+      "status": "Reject & Resubmit",
+      "evidence_url": "https://sites.google.com/view/jenchoi/research",
+      "evidence_excerpt": "The author's 2026-12-07 research page reported rejection with an invitation to resubmit. The 2026-12-14 update reports resubmission to Journal of Accounting and Economics.",
+      "source_original_attempted_at": "2026-12-14T09:58:46.884891+00:00"
+    },
+    {
+      "id": "weekly-20261214-b7c39dc84eabe9270a",
+      "title": "Decentralized Decision-Making in Retail Chains: Evidence from Inventory Management",
+      "authors": [
+        "Victor Aguirregabiria",
+        "Francis Guiton"
+      ],
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/view/victoraguirregabiriaswebsite/home",
+      "evidence_excerpt": "The CV linked from the author's research website explicitly lists R&R at Management Science for this paper.",
+      "source_original_attempted_at": "2026-12-14T10:41:21.925787+00:00"
+    },
+    {
+      "id": "weekly-20261214-a92cf37608d07e3a92",
+      "title": "Trade credit and renegotiation",
+      "authors": [
+        "Jiri Chod",
+        "Evgeny Lyandres"
+      ],
+      "journal_name": "Journal of Financial Economics",
+      "status": "R&R",
+      "evidence_url": "https://lyandres.com/research.html",
+      "evidence_excerpt": "Paper: Trade credit and renegotiation. Public author disclosure: R&R. Journal: Journal of Financial Economics.",
+      "source_original_attempted_at": "2026-12-14T10:23:34.765464+00:00"
+    },
+    {
+      "id": "weekly-20261214-b4dd9546d77b4493c7",
+      "title": "Generative AI and Entrepreneurship",
+      "authors": [
+        "Abhinav Gupta",
+        "Franklin Qian",
+        "Elena Simintzi",
+        "Yifan Sun"
+      ],
+      "journal_name": "The Review of Financial Studies",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/view/fqian/home",
+      "evidence_excerpt": "Paper: Generative AI and Entrepreneurship. Public author disclosure: R&R. Journal: The Review of Financial Studies.",
+      "source_original_attempted_at": "2026-12-14T09:22:39.089848+00:00"
+    }
+  ],
+  "reviewed_actions": [
+    {
+      "type": "new_paper",
+      "id": "weekly-20261214-488e9c5ae6c396a1dd",
+      "views": [
+        "economics"
+      ],
+      "title": "The Effects of a Shorter Workweek on Employment, Output, and Productivity",
+      "journal": "QJE",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261214-29ab11480beca2d6fa",
+      "views": [
+        "finance"
+      ],
+      "title": "Sustainable Investing and Public Goods Provision",
+      "journal": "JFQA",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261214-174b52a1d79b7e9544",
+      "views": [
+        "accounting"
+      ],
+      "title": "Vertical Information Intermediation",
+      "journal": "CAR",
+      "status": "Reject & Resubmit"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261214-3454ddf3e375788de3",
+      "views": [
+        "economics"
+      ],
+      "title": "Measuring Gender Attitudes Toward Men and Women",
+      "journal": "AER",
+      "status": "Reject & Resubmit"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261214-cfc4c797305c231ef5",
+      "views": [
+        "management"
+      ],
+      "title": "The Novelty Discount: Why Observable Demand Understates the Market Size for Novel Products",
+      "journal": "OS",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261214-97b887a04764fc358c",
+      "views": [
+        "management"
+      ],
+      "title": "Artificial Intelligence and the Limits of the Solo Firm",
+      "journal": "OS",
+      "status": "Reject & Resubmit"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261214-453e6925a5eb762647",
+      "views": [
+        "accounting"
+      ],
+      "title": "Are Merger Synergy Disclosures Credible?",
+      "journal": "RAST",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261214-675954d6fbdc224539",
+      "views": [
+        "economics"
+      ],
+      "title": "Market Power and VAT Incidence Along the Production Network",
+      "journal": "AER",
+      "status": "Reject & Resubmit"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261214-be1e90c158f8d8fc0c",
+      "views": [
+        "finance"
+      ],
+      "title": "Democratizing Illiquid Assets: Liquidity Transformation and Performance in Interval Funds",
+      "journal": "JFE",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261123-d318047e1d08fd5106",
+      "views": [
+        "finance"
+      ],
+      "title": "Deposit and Credit Reallocation in a Banking Panic: The Role of State-Owned Banks",
+      "journal": "JFE",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261214-61b83fbe5e1941d0e4",
+      "views": [
+        "finance",
+        "management"
+      ],
+      "title": "Beyond ESG: Executive Pay Metrics and Shareholder Support",
+      "journal": "MS",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261214-3e5be410e37652a501",
+      "views": [
+        "economics"
+      ],
+      "title": "The Anatomy of Censorship and Propaganda: Evidence from Russian Wikipedias",
+      "journal": "QJE",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261214-c0e80f1a6c01ae070e",
+      "views": [
+        "finance",
+        "management"
+      ],
+      "title": "The Scientific Return of Biodiversity Conservation: Evidence from Fishing Bans along the Yangtze River",
+      "journal": "MS",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261214-a7eb9af80747c57095",
+      "views": [
+        "finance"
+      ],
+      "title": "Rise of Factor Investing: Asset Prices, Information Efficiency, and Security Design",
+      "journal": "JF",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261214-6056bfb8b545533f77",
+      "views": [
+        "economics"
+      ],
+      "title": "The Role of Industries in Rising Inequality",
+      "journal": "RESTUD",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261214-b01fae0dd85fd31f33",
+      "views": [
+        "economics"
+      ],
+      "title": "Asymptotic Variance Theory for Trimmed Least Squares and Trimmed Least Absolute Deviations in Censored Panel Models with Fixed Effects",
+      "journal": "ECTA",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261214-88c605c69d06977504",
+      "views": [
+        "finance",
+        "management"
+      ],
+      "title": "Sentiment, Investor Sophistication, and Asset Bubbles",
+      "journal": "MS",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261214-f36f14aa1d24399787",
+      "views": [
+        "finance",
+        "management"
+      ],
+      "title": "The role of the human in the loop: The case of franchise agency costs in product assortment planning with predictive analytics",
+      "journal": "MS",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261214-d8c641873783ed88cf",
+      "views": [
+        "accounting"
+      ],
+      "title": "The Influence of Customer Innovation on Supplier Contract Adjustments",
+      "journal": "JAE",
+      "status": "Reject & Resubmit"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261214-b7c39dc84eabe9270a",
+      "views": [
+        "finance",
+        "management"
+      ],
+      "title": "Decentralized Decision-Making in Retail Chains: Evidence from Inventory Management",
+      "journal": "MS",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261214-a92cf37608d07e3a92",
+      "views": [
+        "finance"
+      ],
+      "title": "Trade credit and renegotiation",
+      "journal": "JFE",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261214-b4dd9546d77b4493c7",
+      "views": [
+        "finance"
+      ],
+      "title": "Generative AI and Entrepreneurship",
+      "journal": "RFS",
+      "status": "R&R"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "accounting-rr-315900569ae81653a9",
+      "view": "accounting",
+      "title": "Too Sure to Adapt: CEO Overconfidence and Risk-Taking",
+      "source_url": "https://www.aramchandani.com/",
+      "source_accessed_at": "2026-12-14T09:45:54.575625+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "accounting-rr-efa989fb28cb45c417",
+      "view": "accounting",
+      "title": "Covering the Uncovered: Monetary Incentives and Firm Coverage on Seeking Alpha",
+      "source_url": "https://jeroenkoenraadt.com/",
+      "source_accessed_at": "2026-12-14T09:46:04.219855+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "cross-20261122-b322644d75fe43c1",
+      "view": "finance",
+      "title": "Sticky hurdle rates, falling cost of capital, and creative destruction",
+      "source_url": "https://cachikis.github.io/",
+      "source_accessed_at": "2026-12-14T09:44:25.479692+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "weekly-20261019-ba9d10b329e61957",
+      "view": "finance",
+      "title": "Soft Negotiators or Modest Builders? The Role of Renovations in Real Estate Returns?",
+      "source_url": "https://sites.google.com/site/laurentbach/working-papers",
+      "source_accessed_at": "2026-12-14T09:47:32.483366+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "econrr-65135322216c7143",
+      "view": "economics",
+      "title": "Non-robustness of diffusion estimates on networks with measurement error",
+      "source_url": "https://paulgp.com/papers/cv.pdf",
+      "source_accessed_at": "2026-12-14T09:48:06.260292+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "econrr-0cab9ca1a5cb4f6c",
+      "view": "economics",
+      "title": "Creating High-Opportunity Neighborhoods: Evidence from the HOPE VI Program",
+      "source_url": "https://www.rebecca-diamond.com/research/",
+      "source_accessed_at": "2026-12-14T09:47:04.043232+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "econrr-aa1a7958f9aa2828",
+      "view": "economics",
+      "title": "Cash Transfers and Productive Inclusion: Evidence from Bolsa Família",
+      "source_url": "https://felipelobel.com/",
+      "source_accessed_at": "2026-12-14T09:45:56.146980+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "cross-20261122-7bcd6bce796a1317",
+      "view": "finance",
+      "title": "Consumer choice and assortment optimization under the random threshold multinomial logit model",
+      "source_url": "https://sites.google.com/view/zifengzhao/research",
+      "source_accessed_at": "2026-12-14T09:47:03.176480+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "cross-20261122-7bcd6bce796a1317",
+      "view": "management",
+      "title": "Consumer choice and assortment optimization under the random threshold multinomial logit model",
+      "source_url": "https://sites.google.com/view/zifengzhao/research",
+      "source_accessed_at": "2026-12-14T09:47:03.176480+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "accounting-rr-525928fe1a576e443f",
+      "view": "accounting",
+      "title": "Competitive Pay Policies: Industry Insurance and Firm-Specific Incentives",
+      "source_url": "https://kalashjain.me/cv.pdf",
+      "source_accessed_at": "2026-12-14T09:47:59.474693+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "weekly-20261207-65a5e0fde6098f8c8b",
+      "view": "finance",
+      "title": "Investment Consultants and Pension Fund Portfolio Decisions",
+      "source_url": "https://sites.google.com/site/irinastefanescu0189/research",
+      "source_accessed_at": "2026-12-14T09:58:04.415776+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "weekly-20261207-65a5e0fde6098f8c8b",
+      "view": "management",
+      "title": "Investment Consultants and Pension Fund Portfolio Decisions",
+      "source_url": "https://sites.google.com/site/irinastefanescu0189/research",
+      "source_accessed_at": "2026-12-14T09:58:04.415776+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "author-roster-20261014-e5356a12d25d",
+      "view": "finance",
+      "title": "Pricing the Priceless: the Financing Cost of Biodiversity Conservation",
+      "source_url": "https://www.chenminhao.com/working-paper/",
+      "source_accessed_at": "2026-12-14T10:03:20.361437+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "chenyang-072",
+      "view": "finance",
+      "title": "Accounting for Cryptocurrency Value",
+      "source_url": "https://tobin.yale.edu/sites/default/files/cv/cv_0.pdf",
+      "source_accessed_at": "2026-12-14T09:47:35.833958+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "chenyang-031",
+      "view": "finance",
+      "title": "Subjective earnings and employment dynamics",
+      "source_url": "https://www.gonzalopazpardo.com/",
+      "source_accessed_at": "2026-12-14T09:45:02.828862+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "chenyang-011",
+      "view": "finance",
+      "title": "Data as a Networked Asset",
+      "source_url": "https://www.bo-bian.com/research",
+      "source_accessed_at": "2026-12-14T09:44:19.769794+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "chenyang-056",
+      "view": "finance",
+      "title": "Nominal Rigidities and Asset Pricing",
+      "source_url": "https://weberm.org/research.html",
+      "source_accessed_at": "2026-12-14T09:46:56.396453+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "econrr-c123e65ad498125b",
+      "view": "economics",
+      "title": "Assortative Matching and Wages: The Role of Selection",
+      "source_url": "https://sites.google.com/site/robertshimer/research/workingpapers",
+      "source_accessed_at": "2026-12-14T09:58:34.385209+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "management-rr-b1eac1f74de341bb4d",
+      "view": "management",
+      "title": "Returns to Status and Gender",
+      "source_url": "https://tristanbotelho.com/files/Botelho_Tristan_CV.pdf",
+      "source_accessed_at": "2026-12-14T09:48:00.379928+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "management-rr-ee5cf7af1107e52a2c",
+      "view": "management",
+      "title": "A Multi-Firm Assessment of Gender Pay Inequality: How Gaps Vary Across Pay Type and Organizational Contexts",
+      "source_url": "https://mabelabraham.com/wp-content/uploads/2026/12/abraham_CV_2026Dec.pdf",
+      "source_accessed_at": "2026-12-14T10:48:48.773562+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "management-rr-b69b5480b0e6f65ae5",
+      "view": "finance",
+      "title": "Attracting an Inclusive Workforce: When Organizational Claims Shape the Self-Selection of Inclusive Job Seekers",
+      "source_url": "https://mabelabraham.com/wp-content/uploads/2026/12/abraham_CV_2026Dec.pdf",
+      "source_accessed_at": "2026-12-14T10:48:48.773562+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "management-rr-b69b5480b0e6f65ae5",
+      "view": "management",
+      "title": "Attracting an Inclusive Workforce: When Organizational Claims Shape the Self-Selection of Inclusive Job Seekers",
+      "source_url": "https://mabelabraham.com/wp-content/uploads/2026/12/abraham_CV_2026Dec.pdf",
+      "source_accessed_at": "2026-12-14T10:48:48.773562+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "management-rr-bb4ebac66152bae6e0",
+      "view": "management",
+      "title": "Who Gets Connected? The Opportunity Structure for Racial Inequality in Workplace Tie Formation",
+      "source_url": "https://mabelabraham.com/wp-content/uploads/2026/12/abraham_CV_2026Dec.pdf",
+      "source_accessed_at": "2026-12-14T10:48:48.773562+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "author-site-expanded-20261012-017",
+      "view": "finance",
+      "title": "Can Treasury Markets Add and Subtract?",
+      "source_url": "https://sites.google.com/site/howardpkung1",
+      "source_accessed_at": "2026-12-14T09:03:52.810108+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "weekly-20261026-97d5dc00ba3216da",
+      "view": "finance",
+      "title": "Tracing Banks’ Credit Allocation to their Profits",
+      "source_url": "https://sites.google.com/site/anneduquerroy",
+      "source_accessed_at": "2026-12-14T09:02:00.190568+00:00"
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "id": "cross-20261122-dbb0d50a00957c6b",
+      "view": "finance",
+      "title": "Identifying the Portfolio Balance Mechanism",
+      "old_status": "R&R",
+      "new_status": "Accepted",
+      "source_url": "https://www.jefferson-duarte.com/",
+      "source_accessed_at": "2026-12-14T09:02:06.540147+00:00"
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "id": "author-site-expanded-20261012-071",
+      "view": "finance",
+      "title": "Learning in Bank Runs",
+      "old_status": "R&R",
+      "new_status": "Forthcoming",
+      "source_url": "https://sites.google.com/site/joeldshapiro",
+      "source_accessed_at": "2026-12-14T09:04:29.094165+00:00"
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "id": "econrr-c7803790a4bc0883",
+      "view": "economics",
+      "title": "Composite Sorting",
+      "old_status": "R&R",
+      "new_status": "Forthcoming",
+      "source_url": "https://www.math.uwaterloo.ca/~wang",
+      "source_accessed_at": "2026-12-14T09:28:55.922199+00:00"
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "id": "author-roster-20261014-62db50abba15",
+      "view": "finance",
+      "title": "News Selection and Asset Pricing",
+      "old_status": "R&R",
+      "new_status": "Conditionally Accepted",
+      "source_url": "https://www.charlesmartineau.com/",
+      "source_accessed_at": "2026-12-14T09:44:08.151145+00:00"
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "id": "author-roster-20261014-62db50abba15",
+      "view": "management",
+      "title": "News Selection and Asset Pricing",
+      "old_status": "R&R",
+      "new_status": "Conditionally Accepted",
+      "source_url": "https://www.charlesmartineau.com/",
+      "source_accessed_at": "2026-12-14T09:44:08.151145+00:00"
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "id": "cross-20261122-398823b7258b60c9",
+      "view": "finance",
+      "title": "Costly Confessions",
+      "old_status": "R&R",
+      "new_status": "Accepted",
+      "source_url": "https://juliaerose.com/",
+      "source_accessed_at": "2026-12-14T09:44:21.781282+00:00"
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "id": "cross-20261122-398823b7258b60c9",
+      "view": "management",
+      "title": "Costly Confessions",
+      "old_status": "R&R",
+      "new_status": "Accepted",
+      "source_url": "https://juliaerose.com/",
+      "source_accessed_at": "2026-12-14T09:44:21.781282+00:00"
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "id": "weekly-20261026-97d5dc00ba3216da",
+      "view": "finance",
+      "title": "Tracing Banks’ Credit Allocation to their Profits",
+      "old_status": "R&R",
+      "new_status": "Conditionally Accepted",
+      "source_url": "https://sites.google.com/view/adrienmatray/papers",
+      "source_accessed_at": "2026-12-14T10:10:52.161404+00:00"
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "id": "conference-6fc62675a6c92b3f",
+      "view": "finance",
+      "title": "Retention or Regressivity? The Empirical Effects of 401(k) Vesting Schedules",
+      "old_status": "R&R",
+      "new_status": "Forthcoming",
+      "source_url": "https://www.aaronsgoodman.com/",
+      "source_accessed_at": "2026-12-14T09:44:33.823899+00:00"
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "id": "econrr-7e16e307ce9b0de0",
+      "view": "economics",
+      "title": "Two-Sided Market Power In Firm-to-Firm Trade",
+      "old_status": "R&R",
+      "new_status": "Conditionally Accepted",
+      "source_url": "https://sites.google.com/view/vanessa-alviarez/research",
+      "source_accessed_at": "2026-12-14T09:47:44.233199+00:00"
+    },
+    {
+      "type": "corrected_revision_decision",
+      "id": "econrr-01f60b186b07a29d",
+      "view": "economics",
+      "title": "Leisure-Enhancing Technological Change",
+      "old_status": "Reject & Resubmit",
+      "new_status": "R&R",
+      "source_url": "https://sites.google.com/site/lukaszrachel/home",
+      "source_accessed_at": "2026-12-14T09:45:04.181920+00:00"
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "id": "management-rr-5423a885883531ad11",
+      "view": "management",
+      "title": "Controlled Experiments in Uncontrolled Environments: The Limits of A/B Testing in Startups",
+      "old_status": "R&R",
+      "new_status": "Published",
+      "source_url": "https://www.ryantallen.com/research/",
+      "source_accessed_at": "2026-12-14T09:46:04.058011+00:00"
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "id": "cross-20261122-21de28650cee546e",
+      "view": "finance",
+      "title": "Bank-Investor Trading Connections and Firm Access to Bond Markets",
+      "old_status": "R&R",
+      "new_status": "Conditionally Accepted",
+      "source_url": "https://sites.google.com/site/zambranagalacho/home/research",
+      "source_accessed_at": "2026-12-14T09:58:53.134598+00:00"
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "id": "econrr-2a0787ac36cb1917",
+      "view": "economics",
+      "title": "Trials Avoid High Risk Patients and Underestimate Drug Harms",
+      "old_status": "R&R",
+      "new_status": "Conditionally Accepted",
+      "source_url": "https://www.leilaagha.com/research",
+      "source_accessed_at": "2026-12-14T10:04:35.197568+00:00"
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "id": "econrr-23c6e9ba8f0855d1",
+      "view": "economics",
+      "title": "Democratic Renewal: Evaluating a Training Program for New Politicians",
+      "old_status": "R&R",
+      "new_status": "Conditionally Accepted",
+      "source_url": "https://sites.google.com/berkeley.edu/ernesto-dal-bo/research",
+      "source_accessed_at": "2026-12-14T10:07:55.155458+00:00"
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "id": "author-roster-20261014-4276b0931797",
+      "view": "finance",
+      "title": "The Value of NGO Activism",
+      "old_status": "R&R",
+      "new_status": "Forthcoming",
+      "source_url": "https://www.bschool.cuhk.edu.hk/staff/brendel-janja/",
+      "source_accessed_at": "2026-12-14T10:24:00.795844+00:00"
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "id": "author-roster-20261014-4276b0931797",
+      "view": "management",
+      "title": "The Value of NGO Activism",
+      "old_status": "R&R",
+      "new_status": "Forthcoming",
+      "source_url": "https://www.bschool.cuhk.edu.hk/staff/brendel-janja/",
+      "source_accessed_at": "2026-12-14T10:24:00.795844+00:00"
+    },
+    {
+      "type": "corrected_revision_decision",
+      "id": "chenyang-040",
+      "view": "finance",
+      "title": "Creativity without Walls: the Case of Open Innovation",
+      "old_status": "R&R",
+      "new_status": "Reject & Resubmit",
+      "source_url": "https://sites.google.com/site/johnbaijianqiu/",
+      "source_accessed_at": "2026-12-14T09:04:33.343898+00:00"
+    },
+    {
+      "type": "merged_same_paper",
+      "id": "accounting-rr-774f326a5337d0edca",
+      "canonical_paper_id": "accounting-rr-3add904126cd65f8f8",
+      "view": "accounting",
+      "title": "Don’t Get to the Point. Overprecision in Management Forecasts",
+      "source_url": "https://hariramasubramanian.com/",
+      "source_accessed_at": "2026-12-14T09:45:57.622191+00:00"
+    },
+    {
+      "type": "merged_same_paper",
+      "id": "management-rr-a8b6378150b451f723",
+      "canonical_paper_id": "management-rr-bb4ebac66152bae6e0",
+      "view": "management",
+      "title": "Who Gets Connected? The Opportunity Structure for Racial Inequality in Workplace Tie Formation",
+      "source_url": "https://mabelabraham.com/wp-content/uploads/2026/12/abraham_CV_2026Dec.pdf",
+      "source_accessed_at": "2026-12-14T10:48:48.773562+00:00"
+    }
+  ]
+}

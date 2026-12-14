@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-07",
+  "updated_on": "2026-12-14",
   "scope": "accounting",
   "journal_names": {
     "TAR": "The Accounting Review",
@@ -1480,8 +1480,10 @@
     {
       "id": "accounting-rr-525928fe1a576e443f",
       "canonical_paper_id": "accounting-rr-525928fe1a576e443f",
-      "title": "Competitive Pay Policies in CEO Compensation",
-      "title_aliases": [],
+      "title": "Competitive Pay Policies: Industry Insurance and Firm-Specific Incentives",
+      "title_aliases": [
+        "Competitive Pay Policies in CEO Compensation"
+      ],
       "authors": [
         "Stephen F. O'Byrne",
         "Francesco Reggiani",
@@ -1497,15 +1499,13 @@
       "evidence_url": "https://kalashjain.me/cv.pdf",
       "paper_url": "https://doi.org/10.2139/ssrn.4407139",
       "ssrn_url": "",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-14",
       "reviewed_on": "2026-11-23",
       "source_original_attempted_at": "2026-11-23T11:57:02.059572+00:00",
       "fields": [
         "Governance & Incentives"
       ],
-      "keywords": [
-        "Ceo Compensation"
-      ],
+      "keywords": [],
       "evidence_excerpt": "esco Reggiani) R&R, Contemporary Accounting Research",
       "reference_ids": [
         "doi:10.2139/ssrn.4407139",
@@ -1516,7 +1516,18 @@
       ],
       "applicable_views": [
         "accounting"
-      ]
+      ],
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://kalashjain.me/cv.pdf",
+          "source_accessed_at": "2026-12-14T09:47:59.474693+00:00",
+          "status": "R&R",
+          "journal": "CAR"
+        }
+      ],
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T09:47:59.474693+00:00"
     },
     {
       "id": "accounting-rr-b40276dfac2888378d",
@@ -1870,8 +1881,10 @@
     {
       "id": "accounting-rr-efa989fb28cb45c417",
       "canonical_paper_id": "accounting-rr-efa989fb28cb45c417",
-      "title": "Covering the Uncovered: Information Asymmetry and Contributor Incentives on Seeking Alpha",
-      "title_aliases": [],
+      "title": "Covering the Uncovered: Monetary Incentives and Firm Coverage on Seeking Alpha",
+      "title_aliases": [
+        "Covering the Uncovered: Information Asymmetry and Contributor Incentives on Seeking Alpha"
+      ],
       "authors": [
         "Jeroen Koenraadt"
       ],
@@ -1883,7 +1896,7 @@
       "evidence_url": "https://jeroenkoenraadt.com/",
       "paper_url": "https://papers.ssrn.com/abstract=4444230",
       "ssrn_url": "https://papers.ssrn.com/abstract=4444230",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-14",
       "reviewed_on": "2026-11-23",
       "source_original_attempted_at": "2026-11-23T14:12:21.355110+00:00",
       "fields": [
@@ -1891,7 +1904,6 @@
         "Governance & Incentives"
       ],
       "keywords": [
-        "Information Asymmetry",
         "Seeking Alpha"
       ],
       "evidence_excerpt": " Solo-authored Revise and resubmit, Contemporary Accounting Research",
@@ -1904,7 +1916,18 @@
       ],
       "applicable_views": [
         "accounting"
-      ]
+      ],
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://jeroenkoenraadt.com/",
+          "source_accessed_at": "2026-12-14T09:46:04.219855+00:00",
+          "status": "R&R",
+          "journal": "CAR"
+        }
+      ],
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T09:46:04.219855+00:00"
     },
     {
       "id": "accounting-rr-27508e07db126bd95e",
@@ -2789,52 +2812,12 @@
       ]
     },
     {
-      "id": "accounting-rr-774f326a5337d0edca",
-      "canonical_paper_id": "accounting-rr-774f326a5337d0edca",
-      "title": "Don’t Get to the Point. Overprecision in Management Capital Expenditure Forecasts",
-      "title_aliases": [],
-      "authors": [
-        "Hari Ramasubramanian",
-        "Robert H. Davidson",
-        "Adam Du Pon"
-      ],
-      "authors_complete": true,
-      "author_order_asserted": false,
-      "journal": "CAR",
-      "journal_name": "Contemporary Accounting Research",
-      "status": "R&R",
-      "evidence_url": "https://acis.pamplin.vt.edu/content/dam/acis_pamplin_vt_edu/vita/DavidsonCV.pdf",
-      "paper_url": "",
-      "ssrn_url": "",
-      "last_verified": "2026-11-23",
-      "reviewed_on": "2026-11-23",
-      "source_original_attempted_at": "2026-11-23T11:34:48.292884+00:00",
-      "fields": [
-        "Other Accounting"
-      ],
-      "keywords": [
-        "Don T",
-        "Don T Get",
-        "Get To The Point",
-        "Overprecision In Management",
-        "Point Overprecision",
-        "Point Overprecision In Management",
-        "T Get"
-      ],
-      "evidence_excerpt": "asubramanian). Revise and resubmit - first round, Contemporary Accounting Research.",
-      "reference_ids": [],
-      "source_urls": [
-        "https://acis.pamplin.vt.edu/content/dam/acis_pamplin_vt_edu/vita/DavidsonCV.pdf"
-      ],
-      "applicable_views": [
-        "accounting"
-      ]
-    },
-    {
       "id": "accounting-rr-3add904126cd65f8f8",
       "canonical_paper_id": "accounting-rr-3add904126cd65f8f8",
       "title": "Don’t Get to the Point. Overprecision in Management Forecasts",
-      "title_aliases": [],
+      "title_aliases": [
+        "Don’t Get to the Point. Overprecision in Management Capital Expenditure Forecasts"
+      ],
       "authors": [
         "Hari Ramasubramanian",
         "Robert H. Davidson",
@@ -2848,33 +2831,38 @@
       "evidence_url": "https://hariramasubramanian.com/",
       "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4649395",
       "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4649395",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-14",
       "reviewed_on": "2026-11-23",
       "source_original_attempted_at": "2026-11-23T14:06:28.556654+00:00",
       "fields": [
         "Other Accounting"
       ],
       "keywords": [
-        "Don T",
-        "Don T Get",
-        "Get To The Point",
-        "Management Forecasts",
-        "Overprecision In Management",
-        "Point Overprecision",
-        "Point Overprecision In Management",
-        "T Get"
+        "Management Forecasts"
       ],
       "evidence_excerpt": "amasubramanian Revise and Resubmit at Contemporary Accounting Research (2026) View Abstract",
       "reference_ids": [
         "ssrn:4649395"
       ],
       "source_urls": [
+        "https://acis.pamplin.vt.edu/content/dam/acis_pamplin_vt_edu/vita/DavidsonCV.pdf",
         "https://hariramasubramanian.com/",
         "https://hariramasubramanian.com/files/Hari_Ramasubramanian_CV.pdf"
       ],
       "applicable_views": [
         "accounting"
-      ]
+      ],
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://hariramasubramanian.com/",
+          "source_accessed_at": "2026-12-14T09:45:57.622191+00:00",
+          "status": "R&R",
+          "journal": "CAR"
+        }
+      ],
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T09:45:57.622191+00:00"
     },
     {
       "id": "accounting-rr-4678a7130f3fc82043",
@@ -4365,7 +4353,6 @@
         "Capital Markets"
       ],
       "keywords": [
-        "Information Asymmetry",
         "Internal Information"
       ],
       "evidence_excerpt": "or Questions”, Revise and Resubmit (3rd round) at Contemporary Accounting Research.",
@@ -8379,8 +8366,10 @@
     {
       "id": "accounting-rr-315900569ae81653a9",
       "canonical_paper_id": "accounting-rr-315900569ae81653a9",
-      "title": "Too Sure to Adapt: Overconfident CEOs and Risk-Taking",
-      "title_aliases": [],
+      "title": "Too Sure to Adapt: CEO Overconfidence and Risk-Taking",
+      "title_aliases": [
+        "Too Sure to Adapt: Overconfident CEOs and Risk-Taking"
+      ],
       "authors": [
         "Abhishek Ramchandani"
       ],
@@ -8392,7 +8381,7 @@
       "evidence_url": "https://www.aramchandani.com/",
       "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5843182",
       "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5843182",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-14",
       "reviewed_on": "2026-11-23",
       "source_original_attempted_at": "2026-11-23T14:05:48.247528+00:00",
       "fields": [
@@ -8410,7 +8399,18 @@
       ],
       "applicable_views": [
         "accounting"
-      ]
+      ],
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://www.aramchandani.com/",
+          "source_accessed_at": "2026-12-14T09:45:54.575625+00:00",
+          "status": "R&R",
+          "journal": "CAR"
+        }
+      ],
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T09:45:54.575625+00:00"
     },
     {
       "id": "accounting-rr-7a415680b8e80edd1b",
@@ -9473,25 +9473,214 @@
         "Sec Comment",
         "Sec Comment Letters"
       ]
+    },
+    {
+      "id": "weekly-20261214-174b52a1d79b7e9544",
+      "canonical_paper_id": "weekly-20261214-174b52a1d79b7e9544",
+      "title": "Vertical Information Intermediation",
+      "title_aliases": [],
+      "authors": [
+        "Mingze Gao",
+        "Yin Liao",
+        "Zhiyu Wang"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "CAR",
+      "journal_name": "Contemporary Accounting Research",
+      "status": "Reject & Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://mingze-gao.com/research/",
+      "evidence_excerpt": "Paper: Vertical Information Intermediation. Public author disclosure: Reject & Resubmit. Journal: Contemporary Accounting Research.",
+      "source_urls": [
+        "https://mingze-gao.com/research/",
+        "https://mingze-gao.com/research/index.html"
+      ],
+      "source_owner_names": [
+        "Mingze Gao"
+      ],
+      "first_seen": "2026-12-14",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-14T09:45:41.997344+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://mingze-gao.com/research/",
+          "source_accessed_at": "2026-12-14T09:45:41.997344+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "CAR"
+        }
+      ],
+      "last_verified": "2026-12-14",
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T09:45:41.997344+00:00",
+      "fields": [
+        "Disclosure"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261214-453e6925a5eb762647",
+      "canonical_paper_id": "weekly-20261214-453e6925a5eb762647",
+      "title": "Are Merger Synergy Disclosures Credible?",
+      "title_aliases": [],
+      "authors": [
+        "Atif Ellahie",
+        "Xuanheng Huang",
+        "Irem Tuna",
+        "Roberto Vincenzi"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "RAST",
+      "journal_name": "Review of Accounting Studies",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6815098",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6815098",
+      "evidence_url": "https://sites.google.com/view/robertovincenzi/home-page",
+      "evidence_excerpt": "Paper: Are Merger Synergy Disclosures Credible?. Public author disclosure: R&R. Journal: Review of Accounting Studies.",
+      "source_urls": [
+        "https://sites.google.com/view/robertovincenzi/home-page"
+      ],
+      "source_owner_names": [
+        "Roberto Vincenzi"
+      ],
+      "first_seen": "2026-12-14",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-14T09:45:49.752115+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:6815098"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://sites.google.com/view/robertovincenzi/home-page",
+          "source_accessed_at": "2026-12-14T09:45:49.752115+00:00",
+          "status": "R&R",
+          "journal": "RAST"
+        }
+      ],
+      "last_verified": "2026-12-14",
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T09:45:49.752115+00:00",
+      "fields": [
+        "Disclosure"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261214-d8c641873783ed88cf",
+      "canonical_paper_id": "weekly-20261214-d8c641873783ed88cf",
+      "title": "The Influence of Customer Innovation on Supplier Contract Adjustments",
+      "title_aliases": [
+        "Firm Innovation Outcomes and Trade Credit Financing"
+      ],
+      "authors": [
+        "Chang Suk Bae",
+        "Jae Eun Choi",
+        "Jeong Ho Kim"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JAE",
+      "journal_name": "Journal of Accounting and Economics",
+      "status": "Reject & Resubmit",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4945763",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4945763",
+      "evidence_url": "https://sites.google.com/view/jenchoi/research",
+      "evidence_excerpt": "The author's 2026-12-07 research page reported rejection with an invitation to resubmit. The 2026-12-14 update reports resubmission to Journal of Accounting and Economics.",
+      "source_urls": [
+        "https://sites.google.com/view/jenchoi/research"
+      ],
+      "source_owner_names": [
+        "Jen Choi"
+      ],
+      "first_seen": "2026-12-14",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-14T09:58:46.884891+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:4945763"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "resubmission_evidence": {
+        "prior_disclosure_accessed_at": "2026-12-07T15:12:39.639135+00:00",
+        "earlier_decision_wording": "Rejected with an opportunity to resubmit to the Journal of Accounting and Economics",
+        "current_author_action": "Resubmitted to the Journal of Accounting and Economics",
+        "source_url": "https://sites.google.com/view/jenchoi/research",
+        "current_source_accessed_at": "2026-12-14T09:58:46.884891+00:00"
+      },
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-14",
+          "source_url": "https://sites.google.com/view/jenchoi/research",
+          "source_accessed_at": "2026-12-14T09:58:46.884891+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "JAE"
+        }
+      ],
+      "last_verified": "2026-12-14",
+      "last_attempted": "2026-12-14",
+      "last_checked_at": "2026-12-14T09:58:46.884891+00:00",
+      "fields": [
+        "Other Accounting"
+      ],
+      "keywords": []
     }
   ],
   "counts": {
     "strict_rr": 241,
-    "reject_and_resubmit": 5,
-    "displayed_total": 246,
+    "reject_and_resubmit": 7,
+    "displayed_total": 248,
     "strict_by_journal": {
       "TAR": 74,
       "JAR": 56,
       "JAE": 41,
-      "CAR": 49,
-      "RAST": 14,
+      "CAR": 48,
+      "RAST": 15,
       "AOS": 7
     },
     "reject_by_journal": {
       "TAR": 0,
       "JAR": 1,
-      "JAE": 3,
-      "CAR": 0,
+      "JAE": 4,
+      "CAR": 1,
       "RAST": 1,
       "AOS": 0
     }
@@ -9500,16 +9689,20 @@
   "source_pass_completed": true,
   "not_an_exhaustive_editorial_total": true,
   "weekly_refresh": {
-    "reviewed_on": "2026-12-07",
+    "reviewed_on": "2026-12-14",
     "mode": "fixed_private_master_22_journal_paper_review",
     "new_ids": [
-      "weekly-20261207-26f15848698c66f9fe",
-      "weekly-20261207-1ae32a24d87f0bddac",
-      "weekly-20261207-8be97746c259ca8439",
-      "weekly-20261207-3a8c582dbf305ee5ec",
-      "weekly-20261207-4ff4c49d944ac23a7a"
+      "weekly-20261214-174b52a1d79b7e9544",
+      "weekly-20261214-453e6925a5eb762647",
+      "weekly-20261214-d8c641873783ed88cf"
     ],
-    "changed_ids": [],
+    "changed_ids": [
+      "accounting-rr-315900569ae81653a9",
+      "accounting-rr-3add904126cd65f8f8",
+      "accounting-rr-525928fe1a576e443f",
+      "accounting-rr-774f326a5337d0edca",
+      "accounting-rr-efa989fb28cb45c417"
+    ],
     "complete_scheduled_source_outcome_pass": true,
     "all_author_bodies_successfully_read": false,
     "source_visit_dates_preserved": true,
@@ -9779,6 +9972,61 @@
         "last_attempted": "2026-11-30",
         "last_checked_at": "2026-11-30T10:00:17.494026+00:00"
       }
+    }
+  ],
+  "merged_records": [
+    {
+      "id": "accounting-rr-774f326a5337d0edca",
+      "canonical_paper_id": "accounting-rr-3add904126cd65f8f8",
+      "verified_on": "2026-12-14",
+      "previous_record": {
+        "id": "accounting-rr-774f326a5337d0edca",
+        "canonical_paper_id": "accounting-rr-774f326a5337d0edca",
+        "title": "Don’t Get to the Point. Overprecision in Management Capital Expenditure Forecasts",
+        "title_aliases": [],
+        "authors": [
+          "Hari Ramasubramanian",
+          "Robert H. Davidson",
+          "Adam Du Pon"
+        ],
+        "authors_complete": true,
+        "author_order_asserted": false,
+        "journal": "CAR",
+        "journal_name": "Contemporary Accounting Research",
+        "status": "R&R",
+        "evidence_url": "https://acis.pamplin.vt.edu/content/dam/acis_pamplin_vt_edu/vita/DavidsonCV.pdf",
+        "paper_url": "",
+        "ssrn_url": "",
+        "last_verified": "2026-11-23",
+        "reviewed_on": "2026-11-23",
+        "source_original_attempted_at": "2026-11-23T11:34:48.292884+00:00",
+        "fields": [
+          "Other Accounting"
+        ],
+        "keywords": [
+          "Don T",
+          "Don T Get",
+          "Get To The Point",
+          "Overprecision In Management",
+          "Point Overprecision",
+          "Point Overprecision In Management",
+          "T Get"
+        ],
+        "evidence_excerpt": "asubramanian). Revise and resubmit - first round, Contemporary Accounting Research.",
+        "reference_ids": [],
+        "source_urls": [
+          "https://acis.pamplin.vt.edu/content/dam/acis_pamplin_vt_edu/vita/DavidsonCV.pdf"
+        ],
+        "applicable_views": [
+          "accounting"
+        ]
+      },
+      "evidence_urls": [
+        "https://hariramasubramanian.com/",
+        "https://acis.pamplin.vt.edu/content/dam/acis_pamplin_vt_edu/vita/DavidsonCV.pdf",
+        "https://www.iimb.ac.in/sites/default/files/inline-files/Dont-point-overprecision-capex-DDR.pdf",
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4649395"
+      ]
     }
   ]
 }
