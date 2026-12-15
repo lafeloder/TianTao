@@ -1,6 +1,6 @@
 {
   "record_key": "sources",
-  "record_count": 21571,
+  "record_count": 20803,
   "record_shards": [
     "run-report/part-001.json.gz",
     "run-report/part-002.json.gz",
@@ -22,11 +22,10 @@
     "run-report/part-018.json.gz",
     "run-report/part-019.json.gz",
     "run-report/part-020.json.gz",
-    "run-report/part-021.json.gz",
-    "run-report/part-022.json.gz"
+    "run-report/part-021.json.gz"
   ],
   "metadata": {
-    "attempted_on": "2026-11-30",
+    "attempted_on": "2026-12-15",
     "postdoc_refresh_enabled": false
   }
 }

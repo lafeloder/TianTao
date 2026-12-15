@@ -6,7 +6,7 @@
   "author_name_groups": 8867,
   "author_identity_records": 11298,
   "approved_homepages": 8380,
-  "homepages_scanned_this_run": 9422,
+  "homepages_scanned_this_run": 8987,
   "journals": {
     "JF": {
       "status": "complete",
@@ -41,7 +41,7 @@
   },
   "schools": 50,
   "feeds_fetched": 21,
-  "review_queue": 577,
+  "review_queue": 598,
   "schedule": "Weekly on Mondays (GitHub Actions; activation requires repository deployment)",
   "coverage_note": "Homepage coverage is partial. Name/affiliation identities are provisional. A fetched career feed is not an exhaustive vacancy search.",
   "linkedin_note": "Public LinkedIn evidence only. Automated LinkedIn crawling may be blocked; no signed-in or complete LinkedIn coverage is claimed.",
@@ -135,7 +135,7 @@
     "linked_homepages": 5292,
     "homepage_percent": 96.11,
     "searched_by_name": 4670,
-    "homepages_scanned_this_run": 4854,
+    "homepages_scanned_this_run": 4585,
     "basis": "Normalized author name groups from MS publications. Publication/affiliation matches and profile-only links are reported separately; namesakes remain provisional."
   },
   "ms_rr_scan_summary": {
@@ -161,7 +161,7 @@
     "percent": 92.26,
     "basis": "Normalized author name groups with publications in JF, JFE, RFS, JFQA or RF; homepage eligibility must match a publication in those journals."
   },
-  "rr_last_run": "2026-12-14",
+  "rr_last_run": "2026-12-15",
   "conference_author_homepage_coverage": {
     "checked_on": "2026-10-14",
     "scope_years": [
@@ -241,7 +241,7 @@
     "duplicate_title_variants_excluded": 1,
     "audit_file": "rof-alias-rescan-audit.json"
   },
-  "research_pages_scanned_this_run": 8429,
+  "research_pages_scanned_this_run": 8261,
   "postdocs_last_run": "2026-11-30",
   "reject_resubmit_counts_by_journal": {
     "JF": 25,
