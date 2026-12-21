@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-14",
+  "updated_on": "2026-12-21",
   "scope": "accounting",
   "journal_names": {
     "TAR": "The Accounting Review",
@@ -9662,14 +9662,134 @@
         "Other Accounting"
       ],
       "keywords": []
+    },
+    {
+      "id": "weekly-20261221-f90462ed4dc9122fb2",
+      "canonical_paper_id": "weekly-20261221-f90462ed4dc9122fb2",
+      "title": "Common Lender Monitoring and Supply Chain Contract Design",
+      "title_aliases": [],
+      "authors": [
+        "Ting Dai"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "TAR",
+      "journal_name": "The Accounting Review",
+      "status": "R&R",
+      "paper_url": "https://www.fdsm.fudan.edu.cn/abr2025/ABR_2025_107_abstract.pdf",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/view/tingdai/research",
+      "evidence_excerpt": "Paper: Common Lender Monitoring and Supply Chain Contract Design. Public author disclosure: R&R. Journal: The Accounting Review.",
+      "source_urls": [
+        "https://sites.google.com/view/tingdai/research"
+      ],
+      "source_owner_names": [
+        "Ting Dai"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T10:15:56.266651+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "working_paper_identifiers": [
+        "paper-url:https://www.fdsm.fudan.edu.cn/abr2025/ABR_2025_107_abstract.pdf"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://sites.google.com/view/tingdai/research",
+          "source_accessed_at": "2026-12-21T10:15:56.266651+00:00",
+          "status": "R&R",
+          "journal": "TAR"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:15:56.266651+00:00",
+      "fields": [
+        "Other Accounting"
+      ],
+      "keywords": [
+        "Supply Chain"
+      ]
+    },
+    {
+      "id": "weekly-20261221-706015fe4205c236e9",
+      "canonical_paper_id": "weekly-20261221-706015fe4205c236e9",
+      "title": "Contracted Private Disclosures in M&A Agreements",
+      "title_aliases": [],
+      "authors": [
+        "Carol Marquardt",
+        "Monica Neamtiu",
+        "Tommy Zhiyuan Tu"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "TAR",
+      "journal_name": "The Accounting Review",
+      "status": "R&R",
+      "paper_url": "https://www.rotman.utoronto.ca/media/rotman/content-assets/documents/cfea-conference/ContractedDisclosureinM26A_110526.pdf",
+      "ssrn_url": "",
+      "evidence_url": "https://www.baruch.cuny.edu/profiles/faculty/Carol-Marquardt",
+      "evidence_excerpt": "Paper: Contracted Private Disclosures in M&A Agreements. Public author disclosure: R&R. Journal: The Accounting Review.",
+      "source_urls": [
+        "https://www.baruch.cuny.edu/profiles/faculty/Carol-Marquardt"
+      ],
+      "source_owner_names": [
+        "Carol A. Marquardt"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T11:09:24.353465+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "working_paper_identifiers": [
+        "paper-url:https://www.rotman.utoronto.ca/media/rotman/content-assets/documents/cfea-conference/ContractedDisclosureinM26A_110526.pdf"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://www.baruch.cuny.edu/profiles/faculty/Carol-Marquardt",
+          "source_accessed_at": "2026-12-21T11:09:24.353465+00:00",
+          "status": "R&R",
+          "journal": "TAR"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T11:09:24.353465+00:00",
+      "fields": [
+        "Disclosure"
+      ],
+      "keywords": []
     }
   ],
   "counts": {
-    "strict_rr": 241,
+    "strict_rr": 243,
     "reject_and_resubmit": 7,
-    "displayed_total": 248,
+    "displayed_total": 250,
     "strict_by_journal": {
-      "TAR": 74,
+      "TAR": 76,
       "JAR": 56,
       "JAE": 41,
       "CAR": 48,
@@ -9689,20 +9809,13 @@
   "source_pass_completed": true,
   "not_an_exhaustive_editorial_total": true,
   "weekly_refresh": {
-    "reviewed_on": "2026-12-14",
+    "reviewed_on": "2026-12-21",
     "mode": "fixed_private_master_22_journal_paper_review",
     "new_ids": [
-      "weekly-20261214-174b52a1d79b7e9544",
-      "weekly-20261214-453e6925a5eb762647",
-      "weekly-20261214-d8c641873783ed88cf"
+      "weekly-20261221-f90462ed4dc9122fb2",
+      "weekly-20261221-706015fe4205c236e9"
     ],
-    "changed_ids": [
-      "accounting-rr-315900569ae81653a9",
-      "accounting-rr-3add904126cd65f8f8",
-      "accounting-rr-525928fe1a576e443f",
-      "accounting-rr-774f326a5337d0edca",
-      "accounting-rr-efa989fb28cb45c417"
-    ],
+    "changed_ids": [],
     "complete_scheduled_source_outcome_pass": true,
     "all_author_bodies_successfully_read": false,
     "source_visit_dates_preserved": true,

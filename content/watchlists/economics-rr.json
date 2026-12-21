@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-14",
+  "updated_on": "2026-12-21",
   "author_discovery_window": {
     "start": "2016-11-20",
     "end": "2026-11-20"
@@ -18,22 +18,22 @@
     "RESTUD": "The Review of Economic Studies"
   },
   "counts": {
-    "strict_rr": 686,
-    "reject_and_resubmit": 115,
-    "displayed_total": 801,
+    "strict_rr": 700,
+    "reject_and_resubmit": 123,
+    "displayed_total": 823,
     "strict_by_journal": {
-      "AER": 191,
-      "ECTA": 104,
-      "JPE": 152,
-      "QJE": 65,
+      "AER": 196,
+      "ECTA": 107,
+      "JPE": 157,
+      "QJE": 66,
       "RESTUD": 174
     },
     "reject_by_journal": {
-      "AER": 40,
+      "AER": 42,
       "ECTA": 8,
-      "JPE": 21,
-      "QJE": 33,
-      "RESTUD": 13
+      "JPE": 22,
+      "QJE": 36,
+      "RESTUD": 15
     }
   },
   "classification_note": "Counts reflect bounded public disclosures found on the retained sources, after reviewed identity and stronger-status screening. They are not confidential editorial totals or a claim of exhaustive current status. Failed visits and cached source dates are retained. Title-based field/keyword tags are indicative.",
@@ -546,19 +546,23 @@
     },
     {
       "id": "econrr-2f73499b13d3ad9c",
-      "title": "Buy American",
-      "title_aliases": [],
+      "title": "The Effects of “Buy American”: Electric Vehicles and the Inflation Reduction Act",
+      "title_aliases": [
+        "Buy American",
+        "The Effects of “Buy American"
+      ],
       "authors": [
-        "Joseph S. Shapiro",
-        "Felix Tintelnot",
-        "Max Maydanchik",
         "Hunt Allcott",
-        "Reigner Kane"
+        "Reigner Kane",
+        "Maximilian S. Maydanchik",
+        "Joseph S. Shapiro",
+        "Felix Tintelnot"
       ],
       "authors_complete": true,
       "author_order_asserted": false,
       "source_urls": [
         "https://joseph-s-shapiro.com/",
+        "https://joseph-s-shapiro.com/CV_Shapiro.pdf",
         "https://www.felix-tintelnot.com/working-papers"
       ],
       "reference_ids": [],
@@ -570,13 +574,31 @@
       "keywords": [],
       "status": "R&R",
       "paper_url": "https://joseph-s-shapiro.com/research/EVTrade.pdf",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-21",
       "topics": [
         "Other Economics"
       ],
       "verification_status": "primary_confirmed",
       "ssrn_url": "",
-      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained."
+      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained.",
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://joseph-s-shapiro.com/",
+          "source_accessed_at": "2026-12-21T10:12:09.744062+00:00",
+          "status": "R&R",
+          "journal": "AER"
+        },
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://joseph-s-shapiro.com/",
+          "source_accessed_at": "2026-12-21T10:12:09.744062+00:00",
+          "status": "R&R",
+          "journal": "AER"
+        }
+      ],
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:12:09.744062+00:00"
     },
     {
       "id": "econrr-5910a242e34adfb6",
@@ -746,19 +768,20 @@
       "authors_complete": true,
       "author_order_asserted": false,
       "source_urls": [
+        "https://rajchetty.com/CV.pdf",
         "https://www.rebecca-diamond.com/",
         "https://www.rebecca-diamond.com/research/"
       ],
       "reference_ids": [],
       "journal": "AER",
-      "evidence_url": "https://www.rebecca-diamond.com/research/",
-      "evidence_excerpt": "Creating High-Opportunity Neighborhoods: Evidence from the HOPE VI Program PDF ↗ With Raj Chetty, Thomas B. Foster, Lawrence Katz, Sonya R. Porter, Matthew Staiger, and Laura Tach Revise and resubmit, American Economic Review",
-      "source_original_attempted_at": "2026-11-21T00:30:01.311144+00:00",
+      "evidence_url": "https://rajchetty.com/CV.pdf",
+      "evidence_excerpt": "Paper: Creating High-Opportunity Neighborhoods: Evidence from the HOPE VI Program. Public author disclosure: Forthcoming. Journal: AER.",
+      "source_original_attempted_at": "2026-12-21T10:16:43.300662+00:00",
       "field": "Other Economics",
       "keywords": [],
-      "status": "R&R",
+      "status": "Forthcoming",
       "paper_url": "https://www.rebecca-diamond.com/files/hope-vi.pdf",
-      "last_verified": "2026-12-14",
+      "last_verified": "2026-12-21",
       "topics": [
         "Other Economics"
       ],
@@ -772,10 +795,29 @@
           "source_accessed_at": "2026-12-14T09:47:04.043232+00:00",
           "status": "R&R",
           "journal": "AER"
+        },
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://rajchetty.com/CV.pdf",
+          "source_accessed_at": "2026-12-21T10:16:43.300662+00:00",
+          "status": "Forthcoming",
+          "journal": "AER"
         }
       ],
-      "last_attempted": "2026-12-14",
-      "last_checked_at": "2026-12-14T09:47:04.043232+00:00"
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:16:43.300662+00:00",
+      "decision_history": [
+        {
+          "journal": "AER",
+          "status": "R&R",
+          "title_at_disclosure": "Creating High-Opportunity Neighborhoods: Evidence from the HOPE VI Program",
+          "source_url": "https://www.rebecca-diamond.com/research/",
+          "last_verified_on": "2026-12-14",
+          "source_accessed_at": "2026-11-21T00:30:01.311144+00:00",
+          "evidence_excerpt": "Creating High-Opportunity Neighborhoods: Evidence from the HOPE VI Program PDF ↗ With Raj Chetty, Thomas B. Foster, Lawrence Katz, Sonya R. Porter, Matthew Staiger, and Laura Tach Revise and resubmit, American Economic Review",
+          "decision_date": null
+        }
+      ]
     },
     {
       "id": "econrr-6a9f9ad1bb2f9d15",
@@ -4853,39 +4895,6 @@
       "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained."
     },
     {
-      "id": "econrr-9f51e8fd9a830e19",
-      "title": "The Effects of “Buy American",
-      "title_aliases": [],
-      "authors": [
-        "Joseph S. Shapiro",
-        "Felix Tintelnot",
-        "Max Maydanchik",
-        "Hunt Allcott",
-        "Reigner Kane"
-      ],
-      "authors_complete": true,
-      "author_order_asserted": false,
-      "source_urls": [
-        "https://joseph-s-shapiro.com/CV_Shapiro.pdf"
-      ],
-      "reference_ids": [],
-      "journal": "AER",
-      "evidence_url": "https://joseph-s-shapiro.com/CV_Shapiro.pdf",
-      "evidence_excerpt": "“The Effects of “Buy American”: Electric Vehicles and the Inflation Reduction Act” (with Hunt Allcott, Reigner Kane, Max Maydanchik, and Felix Tintelnot) American Economic Review, revise and resubmit",
-      "source_original_attempted_at": "2026-11-21T00:43:00.973722+00:00",
-      "field": "Other Economics",
-      "keywords": [],
-      "status": "R&R",
-      "paper_url": "",
-      "last_verified": "2026-11-21",
-      "topics": [
-        "Other Economics"
-      ],
-      "verification_status": "primary_confirmed",
-      "ssrn_url": "",
-      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained."
-    },
-    {
       "id": "econrr-8ecf865ceb605f56",
       "title": "The Empirical Distribution of Firm Dynamics and Its Macro Implications",
       "title_aliases": [],
@@ -5727,14 +5736,16 @@
       "title": "Unobserved Heterogeneity, State Dependence, and Health Plan Choices",
       "title_aliases": [],
       "authors": [
-        "Mark Shepard",
         "Ariel Pakes",
-        "Jack Porter"
+        "Jack R. Porter",
+        "Mark Shepard",
+        "Sophie Calder-Wang"
       ],
-      "authors_complete": false,
+      "authors_complete": true,
       "author_order_asserted": false,
       "source_urls": [
-        "https://mshepard32.github.io/website/CV_Mark_Shepard.pdf"
+        "https://mshepard32.github.io/website/CV_Mark_Shepard.pdf",
+        "https://www.sophiecalderwang.com/research-1"
       ],
       "reference_ids": [],
       "journal": "AER",
@@ -5745,13 +5756,24 @@
       "keywords": [],
       "status": "R&R",
       "paper_url": "",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-21",
       "topics": [
         "Health Economics"
       ],
       "verification_status": "primary_confirmed",
       "ssrn_url": "",
-      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained."
+      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained.",
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://www.sophiecalderwang.com/research-1",
+          "source_accessed_at": "2026-12-21T10:15:34.428574+00:00",
+          "status": "R&R",
+          "journal": "AER"
+        }
+      ],
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:15:34.428574+00:00"
     },
     {
       "id": "econrr-3c360edd5de86242",
@@ -10898,9 +10920,10 @@
       "title": "Breaking the Spiral of Silence",
       "title_aliases": [],
       "authors": [
+        "Yuen Ho",
         "Yihong Huang"
       ],
-      "authors_complete": false,
+      "authors_complete": true,
       "author_order_asserted": false,
       "source_urls": [
         "https://yihonghuang.com/research"
@@ -10908,19 +10931,42 @@
       "reference_ids": [],
       "journal": "JPE",
       "evidence_url": "https://yihonghuang.com/research",
-      "evidence_excerpt": "Breaking the Spiral of Silence Yuen Ho Revise and Resubmit, Journal of Political Economy",
-      "source_original_attempted_at": "2026-11-16T09:32:29.497099+00:00",
+      "evidence_excerpt": "Paper: Breaking the Spiral of Silence. Public author disclosure: Forthcoming. Journal: JPE.",
+      "source_original_attempted_at": "2026-12-21T10:15:33.973449+00:00",
       "field": "Other Economics",
       "keywords": [],
-      "status": "R&R",
+      "status": "Forthcoming",
       "paper_url": "",
-      "last_verified": "2026-11-16",
+      "last_verified": "2026-12-21",
       "topics": [
         "Other Economics"
       ],
       "verification_status": "primary_confirmed",
       "ssrn_url": "",
-      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained."
+      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained.",
+      "decision_history": [
+        {
+          "journal": "JPE",
+          "status": "R&R",
+          "title_at_disclosure": "Breaking the Spiral of Silence",
+          "source_url": "https://yihonghuang.com/research",
+          "last_verified_on": "2026-11-16",
+          "source_accessed_at": "2026-11-16T09:32:29.497099+00:00",
+          "evidence_excerpt": "Breaking the Spiral of Silence Yuen Ho Revise and Resubmit, Journal of Political Economy",
+          "decision_date": null
+        }
+      ],
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://yihonghuang.com/research",
+          "source_accessed_at": "2026-12-21T10:15:33.973449+00:00",
+          "status": "Forthcoming",
+          "journal": "JPE"
+        }
+      ],
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:15:33.973449+00:00"
     },
     {
       "id": "econrr-09872d3a2cff4845",
@@ -14933,13 +14979,18 @@
     {
       "id": "econrr-ee883ae9713935bf",
       "title": "Wasserstein-Robust Counterfactuals",
-      "title_aliases": [],
-      "authors": [
-        "Thomas M Russell"
+      "title_aliases": [
+        "A Dual Approach to Robust Counterfactuals",
+        "A Dual Approach to Wasserstein-Robust Counterfactuals"
       ],
-      "authors_complete": false,
+      "authors": [
+        "Jiaying Gu",
+        "Thomas M. Russell"
+      ],
+      "authors_complete": true,
       "author_order_asserted": false,
       "source_urls": [
+        "http://jiayinggu.weebly.com/research.html",
         "https://sites.google.com/view/thomasmrussell/home"
       ],
       "reference_ids": [
@@ -14953,13 +15004,24 @@
       "keywords": [],
       "status": "R&R",
       "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4517842",
-      "last_verified": "2026-11-20",
+      "last_verified": "2026-12-21",
       "topics": [
         "Other Economics"
       ],
       "verification_status": "primary_confirmed",
       "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4517842",
-      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained."
+      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained.",
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "http://jiayinggu.weebly.com/research.html",
+          "source_accessed_at": "2026-12-21T11:06:03.203429+00:00",
+          "status": "R&R",
+          "journal": "JPE"
+        }
+      ],
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T11:06:03.203429+00:00"
     },
     {
       "id": "econrr-69d5cd0d8d029e77",
@@ -23273,14 +23335,17 @@
     },
     {
       "id": "econrr-e95f517ea827a4f7",
-      "title": "The Financial (In)Stability Real Interest Rate, R",
-      "title_aliases": [],
-      "authors": [
-        "Gianluca Benigno",
-        "A. Queralto",
-        "M.Del Negro"
+      "title": "The Financial (In)Stability Real Interest Rate, R**",
+      "title_aliases": [
+        "The Financial (In)Stability Real Interest Rate, R"
       ],
-      "authors_complete": false,
+      "authors": [
+        "Ozge Akinci",
+        "Gianluca Benigno",
+        "Marco Del Negro",
+        "Albert Queralto"
+      ],
+      "authors_complete": true,
       "author_order_asserted": false,
       "source_urls": [
         "https://sites.google.com/view/gianlucabenigno",
@@ -23295,13 +23360,24 @@
       "keywords": [],
       "status": "R&R",
       "paper_url": "",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-21",
       "topics": [
         "Financial Economics"
       ],
       "verification_status": "primary_confirmed",
       "ssrn_url": "",
-      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained."
+      "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained.",
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://sites.google.com/view/gianlucabenigno/research",
+          "source_accessed_at": "2026-12-21T10:13:29.509477+00:00",
+          "status": "R&R",
+          "journal": "RESTUD"
+        }
+      ],
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:13:29.509477+00:00"
     },
     {
       "id": "econrr-3b8a24625959d14e",
@@ -25289,21 +25365,22 @@
       "author_given_names_complete": true,
       "author_order_asserted": false,
       "journal": "RESTUD",
-      "status": "R&R",
-      "evidence_url": "https://nielsjohannesen.net/papers",
-      "evidence_excerpt": "Homes Incorporated: Offshore Ownership of Real Estate in the U.K. ” (December 2022) (with Jakob Miethe and Daniel Weishaar) Revise and Resubmit at Review of Economic Studies “",
+      "status": "Forthcoming",
+      "evidence_url": "https://nielsjohannesen.net/",
+      "evidence_excerpt": "Paper: Homes Incorporated: Offshore Ownership of Real Estate in the U.K.. Public author disclosure: Forthcoming. Journal: RESTUD.",
       "paper_url": "https://nielsjohannesen.net/wp-content/uploads/JMW2022-HomesIncorporated-FinalWP.pdf",
       "source_urls": [
+        "https://nielsjohannesen.net/",
         "https://nielsjohannesen.net/papers"
       ],
       "reference_ids": [
         "paper_url:nielsjohannesen.net/wp-content/uploads/JMW2022-HomesIncorporated-FinalWP.pdf"
       ],
-      "source_original_attempted_at": "2026-11-21T23:19:58.567153+00:00",
+      "source_original_attempted_at": "2026-12-21T10:13:15.591855+00:00",
       "evidence_body_snapshot": "H:\\__MACOSX\\2026-10-12\\https-chatgpt-com-share-e-6acd0538\\work\\cross_discipline_rr_20261121\\fresh-review\\4b80813930e186d72e5a1fe0da31a5523487b4730c48c8bdeb0842f17166ba74.txt.gz",
       "fresh_visit_this_run": true,
       "first_seen": "2026-11-22",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-21",
       "status_decision_date": null,
       "verification_status": "primary_confirmed",
       "verification": "Manually reviewed known title; the target journal and explicit decision were re-bound inside its own primary-page or CV record. Publication identities screened separately. This date is the observation date, not the journal decision date.",
@@ -25324,7 +25401,30 @@
       ],
       "keywords": [],
       "field": "Other Economics",
-      "ssrn_url": ""
+      "ssrn_url": "",
+      "decision_history": [
+        {
+          "journal": "RESTUD",
+          "status": "R&R",
+          "title_at_disclosure": "Homes Incorporated: Offshore Ownership of Real Estate in the U.K.",
+          "source_url": "https://nielsjohannesen.net/papers",
+          "last_verified_on": "2026-11-22",
+          "source_accessed_at": "2026-11-21T23:19:58.567153+00:00",
+          "evidence_excerpt": "Homes Incorporated: Offshore Ownership of Real Estate in the U.K. ” (December 2022) (with Jakob Miethe and Daniel Weishaar) Revise and Resubmit at Review of Economic Studies “",
+          "decision_date": null
+        }
+      ],
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://nielsjohannesen.net/",
+          "source_accessed_at": "2026-12-21T10:13:15.591855+00:00",
+          "status": "Forthcoming",
+          "journal": "RESTUD"
+        }
+      ],
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:13:15.591855+00:00"
     },
     {
       "id": "cross-20261122-5e9f4e9ade2e048f",
@@ -29955,7 +30055,9 @@
       "id": "weekly-20261207-8da371f8e8adf615c3",
       "canonical_paper_id": "weekly-20261207-8da371f8e8adf615c3",
       "title": "The Economics of Purity Norms: Caste, Social Interaction, and Women's Work in India",
-      "title_aliases": [],
+      "title_aliases": [
+        "The Economics of Caste Norms: Purity, Status, and Women's Work in India"
+      ],
       "authors": [
         "Patrick Agte",
         "Arielle Bernhardt"
@@ -29970,6 +30072,7 @@
       "evidence_url": "https://www.patrickagte.com/",
       "evidence_excerpt": "Paper: The Economics of Purity Norms: Caste, Social Interaction, and Women's Work in India. Public author disclosure: R&R. Journal: Journal of Political Economy.",
       "source_urls": [
+        "https://www.ariellebernhardt.com/research",
         "https://www.patrickagte.com/"
       ],
       "source_owner_names": [
@@ -30000,11 +30103,18 @@
           "source_accessed_at": "2026-12-07T14:06:21.963441+00:00",
           "status": "R&R",
           "journal": "JPE"
+        },
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://www.ariellebernhardt.com/research",
+          "source_accessed_at": "2026-12-21T10:42:01.125562+00:00",
+          "status": "R&R",
+          "journal": "JPE"
         }
       ],
-      "last_verified": "2026-12-07",
-      "last_attempted": "2026-12-07",
-      "last_checked_at": "2026-12-07T14:06:21.963441+00:00",
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:42:01.125562+00:00",
       "field": "Development Economics",
       "keywords": []
     },
@@ -30978,6 +31088,1541 @@
       "last_checked_at": "2026-12-14T10:04:06.588301+00:00",
       "field": "Microeconomic Theory & Behavior",
       "keywords": []
+    },
+    {
+      "id": "weekly-20261221-f2fde17301b7fbe10e",
+      "canonical_paper_id": "weekly-20261221-f2fde17301b7fbe10e",
+      "title": "Extracting Models From Data Sets: An Experiment",
+      "title_aliases": [],
+      "authors": [
+        "Guillaume R. Fréchette",
+        "Emanuel Vespa",
+        "Sevgi Yuksel"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "ECTA",
+      "journal_name": "Econometrica",
+      "status": "R&R",
+      "paper_url": "https://drive.google.com/file/d/1xmzcouJF5j79YJZZvBw5T0nGUsbfBjUy/view?usp=drive_link",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/site/emanuelvespa",
+      "evidence_excerpt": "Paper: Extracting Models From Data Sets: An Experiment. Public author disclosure: R&R. Journal: Econometrica.",
+      "source_urls": [
+        "https://sites.google.com/site/emanuelvespa",
+        "https://sites.google.com/site/emanuelvespa/"
+      ],
+      "source_owner_names": [
+        "Emanuel Vespa"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T09:35:42.800564+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "gdrive:1xmzcouJF5j79YJZZvBw5T0nGUsbfBjUy"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://sites.google.com/site/emanuelvespa",
+          "source_accessed_at": "2026-12-21T09:35:42.800564+00:00",
+          "status": "R&R",
+          "journal": "ECTA"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T09:35:42.800564+00:00",
+      "field": "Other Economics",
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261221-273bcd99e0cf08ab78",
+      "canonical_paper_id": "weekly-20261221-273bcd99e0cf08ab78",
+      "title": "Bayesian Learning When Players Are Misspecified about Others",
+      "title_aliases": [],
+      "authors": [
+        "Takeshi Murooka",
+        "Yuichi Yamamoto"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JPE",
+      "journal_name": "Journal of Political Economy",
+      "status": "R&R",
+      "paper_url": "https://drive.google.com/file/d/13jRy9Wa9Hr_aEAPPWVDYJP8Bf5tu9x9v/view?usp=drive_link",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/site/takeshimurookaweb",
+      "evidence_excerpt": "Paper: Bayesian Learning When Players Are Misspecified about Others. Public author disclosure: R&R. Journal: Journal of Political Economy.",
+      "source_urls": [
+        "https://sites.google.com/site/takeshimurookaweb",
+        "https://sites.google.com/site/takeshimurookaweb/"
+      ],
+      "source_owner_names": [
+        "Takeshi Murooka"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T09:47:51.319796+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "gdrive:13jRy9Wa9Hr_aEAPPWVDYJP8Bf5tu9x9v"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://sites.google.com/site/takeshimurookaweb",
+          "source_accessed_at": "2026-12-21T09:47:51.319796+00:00",
+          "status": "R&R",
+          "journal": "JPE"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T09:47:51.319796+00:00",
+      "field": "Microeconomic Theory & Behavior",
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261221-be2630d87be89beb29",
+      "canonical_paper_id": "weekly-20261221-be2630d87be89beb29",
+      "title": "Refinancing and the Transmission of Monetary Policy to Consumption",
+      "title_aliases": [],
+      "authors": [
+        "Arlene Wong"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "AER",
+      "journal_name": "American Economic Review",
+      "status": "R&R",
+      "paper_url": "https://www.arlene-wong.com/s/Paper_AERrevision_0519-fjx8.pdf",
+      "ssrn_url": "",
+      "evidence_url": "https://www.arlene-wong.com/research",
+      "evidence_excerpt": "Paper: Refinancing and the Transmission of Monetary Policy to Consumption. Public author disclosure: R&R. Journal: American Economic Review.",
+      "source_urls": [
+        "http://www.arlene-wong.com/research",
+        "http://www.arlene-wong.com/research/",
+        "https://www.arlene-wong.com/research",
+        "https://www.arlene-wong.com/research/"
+      ],
+      "source_owner_names": [
+        "Arlene Wong"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T10:42:00.848912+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "paper-url:https://www.arlene-wong.com/s/Paper_AERrevision_0519-fjx8.pdf"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://www.arlene-wong.com/research",
+          "source_accessed_at": "2026-12-21T10:42:00.848912+00:00",
+          "status": "R&R",
+          "journal": "AER"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:42:00.848912+00:00",
+      "field": "Financial Economics",
+      "keywords": [
+        "Monetary Policy"
+      ]
+    },
+    {
+      "id": "weekly-20261221-027218125846afad8a",
+      "canonical_paper_id": "weekly-20261221-027218125846afad8a",
+      "title": "The Lasting Legacy of Seasonal Influenza: In-utero Exposure and Labor Market Outcomes",
+      "title_aliases": [
+        "The Lasting Legacy of Seasonal Influenza: In -utero Exposure and Labor Market Outcomes"
+      ],
+      "authors": [
+        "Hannes Schwandt"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JPE",
+      "journal_name": "Journal of Political Economy",
+      "status": "Reject & Resubmit",
+      "paper_url": "https://bpb-us-e1.wpmucdn.com/sites.northwestern.edu/dist/1/3630/files/2023/05/Influenza.pdf",
+      "ssrn_url": "",
+      "evidence_url": "https://hschwandt.com/research/",
+      "evidence_excerpt": "Paper: The Lasting Legacy of Seasonal Influenza: In-utero Exposure and Labor Market Outcomes. Public author disclosure: Reject & Resubmit. Journal: Journal of Political Economy.",
+      "source_urls": [
+        "https://hschwandt.com/research/",
+        "https://sesp.northwestern.edu/docs/cv-schwandt.pdf"
+      ],
+      "source_owner_names": [
+        "Hannes Schwandt"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T10:42:53.890418+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "cepr:DP12563",
+        "paper-url:https://bpb-us-e1.wpmucdn.com/sites.northwestern.edu/dist/1/3630/files/2023/05/Influenza.pdf"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://hschwandt.com/research/",
+          "source_accessed_at": "2026-12-21T10:42:53.890418+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "JPE"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:42:53.890418+00:00",
+      "field": "Labor Economics",
+      "keywords": [
+        "Labor Markets"
+      ]
+    },
+    {
+      "id": "weekly-20261221-972b0074fd7dc43131",
+      "canonical_paper_id": "weekly-20261221-972b0074fd7dc43131",
+      "title": "Identifying Relationship-level Effects Using Covariance Restrictions",
+      "title_aliases": [],
+      "authors": [
+        "Olivier De Jonghe",
+        "Daniel Lewis"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "AER",
+      "journal_name": "American Economic Review",
+      "status": "R&R",
+      "paper_url": "https://drive.google.com/file/d/1UK-x6thW-rivlpTo1y5qAYS9STXITTmt/view?usp=drive_link",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/site/olivierdejonghe/Research/work-in-progress",
+      "evidence_excerpt": "Paper: Identifying Relationship-level Effects Using Covariance Restrictions. Public author disclosure: R&R. Journal: American Economic Review.",
+      "source_urls": [
+        "https://sites.google.com/site/olivierdejonghe/Research/work-in-progress"
+      ],
+      "source_owner_names": [
+        "Olivier De Jonghe"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T10:41:45.474408+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "cepr:DP21400",
+        "gdrive:1UK-x6thW-rivlpTo1y5qAYS9STXITTmt"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://sites.google.com/site/olivierdejonghe/Research/work-in-progress",
+          "source_accessed_at": "2026-12-21T10:41:45.474408+00:00",
+          "status": "R&R",
+          "journal": "AER"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:41:45.474408+00:00",
+      "field": "Other Economics",
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261221-a34dd16f9b98643c68",
+      "canonical_paper_id": "weekly-20261221-a34dd16f9b98643c68",
+      "title": "Smaller than We Thought? The Effect of Automatic Savings Policies",
+      "title_aliases": [],
+      "authors": [
+        "James J. Choi",
+        "David Laibson",
+        "Jordan Cammarota",
+        "Richard Lombardo",
+        "John Beshears"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "AER",
+      "journal_name": "American Economic Review",
+      "status": "Reject & Resubmit",
+      "paper_url": "https://spinup-000d1a-wp-offload-media.s3.amazonaws.com/faculty/wp-content/uploads/sites/27/2024/07/Automatic-policies-2024.07.21.pdf",
+      "ssrn_url": "",
+      "evidence_url": "https://faculty.som.yale.edu/jameschoi/research/",
+      "evidence_excerpt": "Paper: Smaller than We Thought? The Effect of Automatic Savings Policies. Public author disclosure: Reject & Resubmit. Journal: American Economic Review.",
+      "source_urls": [
+        "https://faculty.som.yale.edu/jameschoi/research/"
+      ],
+      "source_owner_names": [
+        "James J. Choi"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T10:46:39.846062+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "nber:32828",
+        "paper-url:https://spinup-000d1a-wp-offload-media.s3.amazonaws.com/faculty/wp-content/uploads/sites/27/2024/07/Automatic-policies-2024.07.21.pdf"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://faculty.som.yale.edu/jameschoi/research/",
+          "source_accessed_at": "2026-12-21T10:46:39.846062+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "AER"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:46:39.846062+00:00",
+      "field": "Other Economics",
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261221-ab81cf577a2adabf2f",
+      "canonical_paper_id": "weekly-20261221-ab81cf577a2adabf2f",
+      "title": "Household Labor Supply, Child Development and Childcare Policies in the United States",
+      "title_aliases": [],
+      "authors": [
+        "Ewout Verriest"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JPE",
+      "journal_name": "Journal of Political Economy",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3330051",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3330051",
+      "evidence_url": "https://sites.google.com/site/ewoutverriest/current-research",
+      "evidence_excerpt": "Paper: Household Labor Supply, Child Development and Childcare Policies in the United States. Public author disclosure: R&R. Journal: Journal of Political Economy.",
+      "source_urls": [
+        "https://sites.google.com/site/ewoutverriest/current-research"
+      ],
+      "source_owner_names": [
+        "Ewout Verriest"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T10:45:01.349128+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:3330051"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://sites.google.com/site/ewoutverriest/current-research",
+          "source_accessed_at": "2026-12-21T10:45:01.349128+00:00",
+          "status": "R&R",
+          "journal": "JPE"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:45:01.349128+00:00",
+      "field": "Labor Economics",
+      "keywords": [
+        "Labor Supply",
+        "Child Development"
+      ]
+    },
+    {
+      "id": "weekly-20261221-801c36a3276b1a8d9c",
+      "canonical_paper_id": "weekly-20261221-801c36a3276b1a8d9c",
+      "title": "Life After Divorce: Effects of Joint Custody on Parents and Children",
+      "title_aliases": [],
+      "authors": [
+        "Stella Canessa",
+        "Gordon B. Dahl",
+        "Anna Hasselqvist",
+        "Costas Meghir",
+        "Susan Niknami",
+        "Mårten Palme",
+        "Helmut Rainer",
+        "Olof Rosenqvist",
+        "Pengpeng Xiao"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "QJE",
+      "journal_name": "The Quarterly Journal of Economics",
+      "status": "R&R",
+      "paper_url": "https://www.nber.org/papers/w35482",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/ifo.de/hrainer/research",
+      "evidence_excerpt": "Paper: Life After Divorce: Effects of Joint Custody on Parents and Children. Public author disclosure: R&R. Journal: The Quarterly Journal of Economics.",
+      "source_urls": [
+        "https://sites.google.com/ifo.de/hrainer/research"
+      ],
+      "source_owner_names": [
+        "Helmut Rainer"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T10:45:22.599196+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "nber:35482"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://sites.google.com/ifo.de/hrainer/research",
+          "source_accessed_at": "2026-12-21T10:45:22.599196+00:00",
+          "status": "R&R",
+          "journal": "QJE"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:45:22.599196+00:00",
+      "field": "Other Economics",
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261221-6bb3408306b47bfea2",
+      "canonical_paper_id": "weekly-20261221-6bb3408306b47bfea2",
+      "title": "A Behavioral Heterogeneous Agent New Keynesian Model",
+      "title_aliases": [],
+      "authors": [
+        "Oliver Pfäuti",
+        "Fabian Seyrich"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "AER",
+      "journal_name": "American Economic Review",
+      "status": "R&R",
+      "paper_url": "https://opfaeuti.github.io/website/BHANK_PfaeutiSeyrich.pdf",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/view/pfaeuti/home/research",
+      "evidence_excerpt": "Paper: A Behavioral Heterogeneous Agent New Keynesian Model. Public author disclosure: R&R. Journal: American Economic Review.",
+      "source_urls": [
+        "https://sites.google.com/view/pfaeuti/home/research"
+      ],
+      "source_owner_names": [
+        "Oliver Pfäuti"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T10:46:19.563867+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "paper-url:https://opfaeuti.github.io/website/BHANK_PfaeutiSeyrich.pdf"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://sites.google.com/view/pfaeuti/home/research",
+          "source_accessed_at": "2026-12-21T10:46:19.563867+00:00",
+          "status": "R&R",
+          "journal": "AER"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:46:19.563867+00:00",
+      "field": "Other Economics",
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261221-20d13cdf2b228e05c8",
+      "canonical_paper_id": "weekly-20261221-20d13cdf2b228e05c8",
+      "title": "Continuous Time Asymptotic Representations for Adaptive Experiments",
+      "title_aliases": [],
+      "authors": [
+        "Karun Adusumilli"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "ECTA",
+      "journal_name": "Econometrica",
+      "status": "R&R",
+      "paper_url": "https://arxiv.org/abs/2601.00739",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/site/adusumik/research",
+      "evidence_excerpt": "Paper: Continuous Time Asymptotic Representations for Adaptive Experiments. Public author disclosure: R&R. Journal: Econometrica.",
+      "source_urls": [
+        "https://sites.google.com/site/adusumik/research"
+      ],
+      "source_owner_names": [
+        "Karun Adusumilli"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T10:50:58.982433+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "arxiv:2601.00739"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://sites.google.com/site/adusumik/research",
+          "source_accessed_at": "2026-12-21T10:50:58.982433+00:00",
+          "status": "R&R",
+          "journal": "ECTA"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:50:58.982433+00:00",
+      "field": "Other Economics",
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261221-e6fa36f327c125083d",
+      "canonical_paper_id": "weekly-20261221-e6fa36f327c125083d",
+      "title": "Power Bounds and Efficiency Loss for Asymptotically Optimal Tests in IV Regression",
+      "title_aliases": [],
+      "authors": [
+        "Marcelo J. Moreira",
+        "Geert Ridder",
+        "Mahrad Sharifvaghefi"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "ECTA",
+      "journal_name": "Econometrica",
+      "status": "R&R",
+      "paper_url": "https://arxiv.org/abs/2603.21004",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/site/moreiramarceloj/working-papers",
+      "evidence_excerpt": "Paper: Power Bounds and Efficiency Loss for Asymptotically Optimal Tests in IV Regression. Public author disclosure: R&R. Journal: Econometrica.",
+      "source_urls": [
+        "https://sites.google.com/site/moreiramarceloj/working-papers"
+      ],
+      "source_owner_names": [
+        "Marcelo J. Moreira"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T10:51:14.232574+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "arxiv:2603.21004"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://sites.google.com/site/moreiramarceloj/working-papers",
+          "source_accessed_at": "2026-12-21T10:51:14.232574+00:00",
+          "status": "R&R",
+          "journal": "ECTA"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:51:14.232574+00:00",
+      "field": "Other Economics",
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261221-b1f5229bc5a618f4a8",
+      "canonical_paper_id": "weekly-20261221-b1f5229bc5a618f4a8",
+      "title": "Where Do the Data Come From? Endogenous Classification in Administrative Data",
+      "title_aliases": [],
+      "authors": [
+        "Matthew Grant"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "QJE",
+      "journal_name": "The Quarterly Journal of Economics",
+      "status": "Reject & Resubmit",
+      "paper_url": "https://www.parisschoolofeconomics.eu/app/uploads/2024/10/Where_do_the_data_come_from.pdf",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/site/matthewwgrant/research",
+      "evidence_excerpt": "Paper: Where Do the Data Come From? Endogenous Classification in Administrative Data. Public author disclosure: Reject & Resubmit. Journal: The Quarterly Journal of Economics.",
+      "source_urls": [
+        "https://sites.google.com/site/matthewwgrant/research"
+      ],
+      "source_owner_names": [
+        "Matthew Grant"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T10:51:22.483407+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "paper-url:https://www.parisschoolofeconomics.eu/app/uploads/2024/10/Where_do_the_data_come_from.pdf"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://sites.google.com/site/matthewwgrant/research",
+          "source_accessed_at": "2026-12-21T10:51:22.483407+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "QJE"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:51:22.483407+00:00",
+      "field": "Other Economics",
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261221-28f415796be6d14abb",
+      "canonical_paper_id": "weekly-20261221-28f415796be6d14abb",
+      "title": "Sophisticated Consumers with Inertia: Long-term Implications from a Large-scale Field Experiment",
+      "title_aliases": [],
+      "authors": [
+        "Klaus M. Miller",
+        "Navdeep S. Sahni",
+        "Avner Strulov-Shlain"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "AER",
+      "journal_name": "American Economic Review",
+      "status": "R&R",
+      "paper_url": "https://www.gsb.stanford.edu/faculty-research/working-papers/sophisticated-consumers-inertia-long-term-implications-large-scale",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4065098",
+      "evidence_url": "https://sites.google.com/stanford.edu/navdeep-sahni/research",
+      "evidence_excerpt": "Paper: Sophisticated Consumers with Inertia: Long-term Implications from a Large-scale Field Experiment. Public author disclosure: R&R. Journal: American Economic Review.",
+      "source_urls": [
+        "https://sites.google.com/stanford.edu/navdeep-sahni/research"
+      ],
+      "source_owner_names": [
+        "Navdeep S Sahni"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T10:51:31.482394+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:4065098"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://sites.google.com/stanford.edu/navdeep-sahni/research",
+          "source_accessed_at": "2026-12-21T10:51:31.482394+00:00",
+          "status": "R&R",
+          "journal": "AER"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:51:31.482394+00:00",
+      "field": "Other Economics",
+      "keywords": [
+        "Field Experiment"
+      ]
+    },
+    {
+      "id": "weekly-20261221-60c1280985eb60441a",
+      "canonical_paper_id": "weekly-20261221-60c1280985eb60441a",
+      "title": "Unbundling Labor",
+      "title_aliases": [
+        "Unbundling labor"
+      ],
+      "authors": [
+        "Chris Edmond",
+        "Simon Mongey"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JPE",
+      "journal_name": "Journal of Political Economy",
+      "status": "R&R",
+      "paper_url": "https://www.nber.org/papers/w35783",
+      "ssrn_url": "",
+      "evidence_url": "https://www.chrisedmond.net/",
+      "evidence_excerpt": "Paper: Unbundling Labor. Public author disclosure: R&R. Journal: Journal of Political Economy.",
+      "source_urls": [
+        "http://www.chrisedmond.net/",
+        "http://www.chrisedmond.net/research.html",
+        "https://www.chrisedmond.net/"
+      ],
+      "source_owner_names": [
+        "Chris Edmond"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T09:34:00.507715+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "nber:35783",
+        "paper-url:https://www.chrisedmond.net/papers/Edmond_Mongey_Unbundling_Labor_2026.pdf"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://www.chrisedmond.net/",
+          "source_accessed_at": "2026-12-21T09:34:00.507715+00:00",
+          "status": "R&R",
+          "journal": "JPE"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T09:34:00.507715+00:00",
+      "field": "Labor Economics",
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261221-0e60589c2ad9f5547c",
+      "canonical_paper_id": "weekly-20261221-0e60589c2ad9f5547c",
+      "title": "If You’re NOT So Smart, Why Are You Rich? Robust Market Selection with General Recursive Preferences",
+      "title_aliases": [
+        "If you are NOT so smart, why are you rich? Robust market selection under general recursive preferences"
+      ],
+      "authors": [
+        "Pablo F. Beker",
+        "Jaden Yang Chen"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "RESTUD",
+      "journal_name": "The Review of Economic Studies",
+      "status": "Reject & Resubmit",
+      "paper_url": "https://www.jadenchen95.com/uploads/1/3/5/0/135054087/market_selection_under_recursive_preference_aug26.pdf",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4794294",
+      "evidence_url": "https://www.jadenchen95.com/",
+      "evidence_excerpt": "Paper: If You’re NOT So Smart, Why Are You Rich? Robust Market Selection with General Recursive Preferences. Public author disclosure: Reject & Resubmit. Journal: The Review of Economic Studies.",
+      "source_urls": [
+        "https://www.jadenchen95.com/"
+      ],
+      "source_owner_names": [
+        "Jaden Yang Chen"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T09:38:44.171554+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "paper-url:https://www.jadenchen95.com/uploads/1/3/5/0/135054087/market_selection_under_recursive_preference_aug26.pdf",
+        "ssrn:4794294"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://www.jadenchen95.com/",
+          "source_accessed_at": "2026-12-21T09:38:44.171554+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "RESTUD"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T09:38:44.171554+00:00",
+      "field": "Political Economy",
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261221-7295b4b3d6fcb9c89c",
+      "canonical_paper_id": "weekly-20261221-7295b4b3d6fcb9c89c",
+      "title": "How can AI improve search and matching? Evidence from 59 million personalized job recommendations",
+      "title_aliases": [],
+      "authors": [
+        "Thomas Le Barbanchon",
+        "Lena Hensvik",
+        "Roland Rathelot"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "AER",
+      "journal_name": "American Economic Review",
+      "status": "R&R",
+      "paper_url": "https://www.dropbox.com/scl/fi/jskxsa43e8xab3dg7cro6/LeBarbanchon_Hensvik_Rathelot_Jobbtips_2026.pdf?rlkey=te4t9h9t7nl9pwlvmzh4mz80c&dl=0",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4604814",
+      "evidence_url": "https://sites.google.com/site/lenahensvik",
+      "evidence_excerpt": "Paper: How can AI improve search and matching? Evidence from 59 million personalized job recommendations. Public author disclosure: R&R. Journal: American Economic Review.",
+      "source_urls": [
+        "https://sites.google.com/site/lenahensvik",
+        "https://sites.google.com/site/tlebarbanchon/home"
+      ],
+      "source_owner_names": [
+        "Thomas Le Barbanchon",
+        "Lena Hensvik"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T09:41:18.049185+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "dropbox:jskxsa43e8xab3dg7cro6",
+        "paper-url:https://www.dropbox.com/scl/fi/jskxsa43e8xab3dg7cro6/LeBarbanchon_Hensvik_Rathelot_Jobbtips_2026.pdf?rlkey=te4t9h9t7nl9pwlvmzh4mz80c&dl=0",
+        "ssrn:4604814"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://sites.google.com/site/lenahensvik",
+          "source_accessed_at": "2026-12-21T09:41:18.049185+00:00",
+          "status": "R&R",
+          "journal": "AER"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T09:41:18.049185+00:00",
+      "field": "Labor Economics",
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261221-d8a315ed7486c25c8a",
+      "canonical_paper_id": "weekly-20261221-d8a315ed7486c25c8a",
+      "title": "Explaining the Historical Rise and Recent Decline in SSDI Enrollment",
+      "title_aliases": [
+        "Explaining the Historical Rise and Recent Decline in Social Security Disability Insurance Enrollment"
+      ],
+      "authors": [
+        "Manasi Deshpande",
+        "Maxwell Kellogg",
+        "Magne Mogstad",
+        "Kuan-Ju Tseng"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JPE",
+      "journal_name": "Journal of Political Economy",
+      "status": "R&R",
+      "paper_url": "https://www.dropbox.com/scl/fi/ejlzg4buj2siwa5hq8yve/DKMT_SSDIDecline_Aug2026_main.pdf?rlkey=1xk1nyjqdem5b4vrkryhkmspe&dl=0",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6885620",
+      "evidence_url": "https://sites.google.com/view/mdeshpande",
+      "evidence_excerpt": "Paper: Explaining the Historical Rise and Recent Decline in SSDI Enrollment. Public author disclosure: R&R. Journal: Journal of Political Economy.",
+      "source_urls": [
+        "https://sites.google.com/view/mdeshpande"
+      ],
+      "source_owner_names": [
+        "Manasi Deshpande"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T09:41:59.651477+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "dropbox:ejlzg4buj2siwa5hq8yve",
+        "nber:35300",
+        "paper-url:https://www.dropbox.com/scl/fi/ejlzg4buj2siwa5hq8yve/DKMT_SSDIDecline_Aug2026_main.pdf?rlkey=1xk1nyjqdem5b4vrkryhkmspe&dl=0",
+        "ssrn:6885620"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://sites.google.com/view/mdeshpande",
+          "source_accessed_at": "2026-12-21T09:41:59.651477+00:00",
+          "status": "R&R",
+          "journal": "JPE"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T09:41:59.651477+00:00",
+      "field": "Other Economics",
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261221-331b10f39e4d67114e",
+      "canonical_paper_id": "weekly-20261221-331b10f39e4d67114e",
+      "title": "Formal and Real Organ Allocation",
+      "title_aliases": [],
+      "authors": [
+        "Yingni Guo",
+        "Xuyang Xia"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "AER",
+      "journal_name": "American Economic Review",
+      "status": "Reject & Resubmit",
+      "paper_url": "http://yingniguo.com/wp-content/uploads/2026/06/Transplant_Theory-2.pdf",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6270080",
+      "evidence_url": "https://yingniguo.com/",
+      "evidence_excerpt": "Paper: Formal and Real Organ Allocation. Public author disclosure: Reject & Resubmit. Journal: American Economic Review.",
+      "source_urls": [
+        "https://yingniguo.com/"
+      ],
+      "source_owner_names": [
+        "Yingni Guo"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T09:50:22.799752+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "paper-url:https://yingniguo.com/wp-content/uploads/2026/06/Transplant_Theory-2.pdf",
+        "ssrn:6270080"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://yingniguo.com/",
+          "source_accessed_at": "2026-12-21T09:50:22.799752+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "AER"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T09:50:22.799752+00:00",
+      "field": "Other Economics",
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261221-dde2c73c1ee6f46201",
+      "canonical_paper_id": "weekly-20261221-dde2c73c1ee6f46201",
+      "title": "Pax-Americana: US Military Power and Global Financial Cycles",
+      "title_aliases": [],
+      "authors": [
+        "Sun Yong Kim"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JPE",
+      "journal_name": "Journal of Political Economy",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4027068",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4027068",
+      "evidence_url": "https://sunyongkim-research.github.io/",
+      "evidence_excerpt": "Paper: Pax-Americana: US Military Power and Global Financial Cycles. Public author disclosure: R&R. Journal: Journal of Political Economy.",
+      "source_urls": [
+        "https://sunyongkim-research.github.io/"
+      ],
+      "source_owner_names": [
+        "Sun Yong Kim"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T09:56:41.015288+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:4027068"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://sunyongkim-research.github.io/",
+          "source_accessed_at": "2026-12-21T09:56:41.015288+00:00",
+          "status": "R&R",
+          "journal": "JPE"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T09:56:41.015288+00:00",
+      "field": "Financial Economics",
+      "keywords": [
+        "Global Financial Cycle"
+      ]
+    },
+    {
+      "id": "weekly-20261221-82dca1da3e6fa0ee47",
+      "canonical_paper_id": "weekly-20261221-82dca1da3e6fa0ee47",
+      "title": "Pax Americana: Security, Stability, and the U.S. Exorbitant Privilege",
+      "title_aliases": [],
+      "authors": [
+        "Sun Yong Kim"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "RESTUD",
+      "journal_name": "The Review of Economic Studies",
+      "status": "Reject & Resubmit",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5633090",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5633090",
+      "evidence_url": "https://sunyongkim-research.github.io/",
+      "evidence_excerpt": "Paper: Pax Americana: Security, Stability, and the U.S. Exorbitant Privilege. Public author disclosure: Reject & Resubmit. Journal: The Review of Economic Studies.",
+      "source_urls": [
+        "https://sunyongkim-research.github.io/"
+      ],
+      "source_owner_names": [
+        "Sun Yong Kim"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T09:56:41.015288+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:5633090"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://sunyongkim-research.github.io/",
+          "source_accessed_at": "2026-12-21T09:56:41.015288+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "RESTUD"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T09:56:41.015288+00:00",
+      "field": "Other Economics",
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261221-17ec19a135c2ca45a8",
+      "canonical_paper_id": "weekly-20261221-17ec19a135c2ca45a8",
+      "title": "Army of Mortgagors: Credit, Expectations, and House-Price Amplification",
+      "title_aliases": [
+        "Army of Mortgagors: Long-Run Evidence on Credit Externalities and the Housing Market"
+      ],
+      "authors": [
+        "Tobias Herbst",
+        "Moritz Kuhn",
+        "Farzad Saidi"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "AER",
+      "journal_name": "American Economic Review",
+      "status": "R&R",
+      "paper_url": "http://www.farzadsaidi.com/papers/veterans.pdf",
+      "ssrn_url": "",
+      "evidence_url": "http://www.farzadsaidi.com/research.html",
+      "evidence_excerpt": "Paper: Army of Mortgagors: Credit, Expectations, and House-Price Amplification. Public author disclosure: R&R. Journal: American Economic Review.",
+      "source_urls": [
+        "http://www.farzadsaidi.com/research.html"
+      ],
+      "source_owner_names": [
+        "Farzad Saidi"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T10:12:06.421633+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "cepr:DP18942",
+        "paper-url:https://www.farzadsaidi.com/papers/veterans.pdf"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "http://www.farzadsaidi.com/research.html",
+          "source_accessed_at": "2026-12-21T10:12:06.421633+00:00",
+          "status": "R&R",
+          "journal": "AER"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:12:06.421633+00:00",
+      "field": "Financial Economics",
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261221-6512c177fc31363357",
+      "canonical_paper_id": "weekly-20261221-6512c177fc31363357",
+      "title": "Paired Movers",
+      "title_aliases": [],
+      "authors": [
+        "Isaac Sorkin",
+        "Lucas Warwar"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "QJE",
+      "journal_name": "The Quarterly Journal of Economics",
+      "status": "Reject & Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/site/isaacsorkin/papers",
+      "evidence_excerpt": "Paper: Paired Movers. Public author disclosure: Reject & Resubmit. Journal: The Quarterly Journal of Economics.",
+      "source_urls": [
+        "https://sites.google.com/site/isaacsorkin/papers"
+      ],
+      "source_owner_names": [
+        "Isaac Sorkin"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T10:50:38.040774+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "gdrive:1jdCye7lKpcv1V9iqBhsu1AHoaTF-v6hJ"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://sites.google.com/site/isaacsorkin/papers",
+          "source_accessed_at": "2026-12-21T10:50:38.040774+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "QJE"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:50:38.040774+00:00",
+      "field": "Other Economics",
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261221-bb2796487da797e274",
+      "canonical_paper_id": "weekly-20261221-bb2796487da797e274",
+      "title": "Housing First or Treatment First? Evidence from the VA’s homelessness programs",
+      "title_aliases": [],
+      "authors": [
+        "Sydney Costantini"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "QJE",
+      "journal_name": "The Quarterly Journal of Economics",
+      "status": "Reject & Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.sydneycostantini.com/research",
+      "evidence_excerpt": "Paper: Housing First or Treatment First? Evidence from the VA’s homelessness programs. Public author disclosure: Reject & Resubmit. Journal: The Quarterly Journal of Economics.",
+      "source_urls": [
+        "https://www.sydneycostantini.com/research"
+      ],
+      "source_owner_names": [
+        "Sydney Costantini"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T10:36:22.461563+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://www.sydneycostantini.com/research",
+          "source_accessed_at": "2026-12-21T10:36:22.461563+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "QJE"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:36:22.461563+00:00",
+      "field": "Other Economics",
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261221-c86edc16eb7e6f2bfb",
+      "canonical_paper_id": "weekly-20261221-c86edc16eb7e6f2bfb",
+      "title": "Global Production Networks with Global Uncertainty",
+      "title_aliases": [],
+      "authors": [
+        "Jingting Fan",
+        "Wenlan Luo"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "AER",
+      "journal_name": "American Economic Review",
+      "status": "R&R",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5282371",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5282371",
+      "evidence_url": "https://english.ckgsb.edu.cn/faculty/fan-jingting/",
+      "evidence_excerpt": "Paper: Global Production Networks with Global Uncertainty. Public author disclosure: R&R. Journal: American Economic Review.",
+      "source_urls": [
+        "https://english.ckgsb.edu.cn/faculty/fan-jingting/"
+      ],
+      "source_owner_names": [
+        "Jingting Fan"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T11:05:31.648539+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "ssrn:5282371"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://english.ckgsb.edu.cn/faculty/fan-jingting/",
+          "source_accessed_at": "2026-12-21T11:05:31.648539+00:00",
+          "status": "R&R",
+          "journal": "AER"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T11:05:31.648539+00:00",
+      "field": "Microeconomic Theory & Behavior",
+      "keywords": [
+        "Production Networks"
+      ]
+    },
+    {
+      "id": "weekly-20261221-7f43823e9c9314da76",
+      "canonical_paper_id": "weekly-20261221-7f43823e9c9314da76",
+      "title": "A New Method for Estimating Teacher Value-Added",
+      "title_aliases": [],
+      "authors": [
+        "Michael Gilraine",
+        "Jiaying Gu",
+        "Robert McMillan"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "RESTUD",
+      "journal_name": "The Review of Economic Studies",
+      "status": "R&R",
+      "paper_url": "https://www.nber.org/papers/w27094",
+      "ssrn_url": "",
+      "evidence_url": "http://jiayinggu.weebly.com/research.html",
+      "evidence_excerpt": "Paper: A New Method for Estimating Teacher Value-Added. Public author disclosure: R&R. Journal: The Review of Economic Studies.",
+      "source_urls": [
+        "http://jiayinggu.weebly.com/research.html"
+      ],
+      "source_owner_names": [
+        "Jiaying Gu"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T11:06:03.203429+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "nber:27094"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "http://jiayinggu.weebly.com/research.html",
+          "source_accessed_at": "2026-12-21T11:06:03.203429+00:00",
+          "status": "R&R",
+          "journal": "RESTUD"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T11:06:03.203429+00:00",
+      "field": "Econometrics",
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261221-700dd5b85776f7f020",
+      "canonical_paper_id": "weekly-20261221-700dd5b85776f7f020",
+      "title": "Measuring the Welfare Effects of Residential Energy Efficiency Programs",
+      "title_aliases": [],
+      "authors": [
+        "Hunt Allcott",
+        "Michael Greenstone"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JPE",
+      "journal_name": "Journal of Political Economy",
+      "status": "R&R",
+      "paper_url": "https://www.nber.org/papers/w23386",
+      "ssrn_url": "",
+      "evidence_url": "https://compass-lexecon.files.svdcdn.com/production/files/cvs/Hunt-Allcott-CV-December-2026.pdf?dm=1797538550",
+      "evidence_excerpt": "Paper: Measuring the Welfare Effects of Residential Energy Efficiency Programs. Public author disclosure: R&R. Journal: Journal of Political Economy.",
+      "source_urls": [
+        "https://compass-lexecon.files.svdcdn.com/production/files/cvs/Hunt-Allcott-CV-December-2026.pdf?dm=1797538550"
+      ],
+      "source_owner_names": [
+        "Hunt Allcott"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T11:28:09.176690+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "working_paper_identifiers": [
+        "nber:23386"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://compass-lexecon.files.svdcdn.com/production/files/cvs/Hunt-Allcott-CV-December-2026.pdf?dm=1797538550",
+          "source_accessed_at": "2026-12-21T11:28:09.176690+00:00",
+          "status": "R&R",
+          "journal": "JPE"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T11:28:09.176690+00:00",
+      "field": "Environment & Energy",
+      "keywords": []
     }
   ],
   "cross_discipline_refresh": {
@@ -31007,30 +32652,96 @@
     "interpretation": "Observed public author disclosures. Initials and incomplete bylines are flagged; fresh versus dated saved-body reads remain distinct."
   },
   "weekly_refresh": {
-    "reviewed_on": "2026-12-14",
+    "reviewed_on": "2026-12-21",
     "mode": "fixed_private_master_22_journal_paper_review",
     "new_ids": [
-      "weekly-20261214-488e9c5ae6c396a1dd",
-      "weekly-20261214-3454ddf3e375788de3",
-      "weekly-20261214-675954d6fbdc224539",
-      "weekly-20261214-3e5be410e37652a501",
-      "weekly-20261214-6056bfb8b545533f77",
-      "weekly-20261214-b01fae0dd85fd31f33"
+      "weekly-20261221-f2fde17301b7fbe10e",
+      "weekly-20261221-273bcd99e0cf08ab78",
+      "weekly-20261221-be2630d87be89beb29",
+      "weekly-20261221-027218125846afad8a",
+      "weekly-20261221-972b0074fd7dc43131",
+      "weekly-20261221-a34dd16f9b98643c68",
+      "weekly-20261221-ab81cf577a2adabf2f",
+      "weekly-20261221-801c36a3276b1a8d9c",
+      "weekly-20261221-6bb3408306b47bfea2",
+      "weekly-20261221-20d13cdf2b228e05c8",
+      "weekly-20261221-e6fa36f327c125083d",
+      "weekly-20261221-b1f5229bc5a618f4a8",
+      "weekly-20261221-28f415796be6d14abb",
+      "weekly-20261221-60c1280985eb60441a",
+      "weekly-20261221-0e60589c2ad9f5547c",
+      "weekly-20261221-7295b4b3d6fcb9c89c",
+      "weekly-20261221-d8a315ed7486c25c8a",
+      "weekly-20261221-331b10f39e4d67114e",
+      "weekly-20261221-dde2c73c1ee6f46201",
+      "weekly-20261221-82dca1da3e6fa0ee47",
+      "weekly-20261221-17ec19a135c2ca45a8",
+      "weekly-20261221-6512c177fc31363357",
+      "weekly-20261221-bb2796487da797e274",
+      "weekly-20261221-c86edc16eb7e6f2bfb",
+      "weekly-20261221-7f43823e9c9314da76",
+      "weekly-20261221-700dd5b85776f7f020"
     ],
     "changed_ids": [
-      "econrr-01f60b186b07a29d",
+      "cross-20261122-7986d83644708e66",
+      "econrr-0a75535c4ecf336b",
       "econrr-0cab9ca1a5cb4f6c",
-      "econrr-23c6e9ba8f0855d1",
-      "econrr-2a0787ac36cb1917",
-      "econrr-65135322216c7143",
-      "econrr-7e16e307ce9b0de0",
-      "econrr-aa1a7958f9aa2828",
-      "econrr-c123e65ad498125b",
-      "econrr-c7803790a4bc0883"
+      "econrr-2f73499b13d3ad9c",
+      "econrr-45bb3c6e81bc97e0",
+      "econrr-9f51e8fd9a830e19",
+      "econrr-e95f517ea827a4f7",
+      "econrr-ee883ae9713935bf",
+      "weekly-20261207-8da371f8e8adf615c3"
     ],
     "complete_scheduled_source_outcome_pass": true,
     "all_author_bodies_successfully_read": false,
     "source_visit_dates_preserved": true,
     "unresolved_candidates_excluded": true
-  }
+  },
+  "merged_records": [
+    {
+      "id": "econrr-9f51e8fd9a830e19",
+      "canonical_paper_id": "econrr-2f73499b13d3ad9c",
+      "verified_on": "2026-12-21",
+      "previous_record": {
+        "id": "econrr-9f51e8fd9a830e19",
+        "title": "The Effects of “Buy American",
+        "title_aliases": [],
+        "authors": [
+          "Joseph S. Shapiro",
+          "Felix Tintelnot",
+          "Max Maydanchik",
+          "Hunt Allcott",
+          "Reigner Kane"
+        ],
+        "authors_complete": true,
+        "author_order_asserted": false,
+        "source_urls": [
+          "https://joseph-s-shapiro.com/CV_Shapiro.pdf"
+        ],
+        "reference_ids": [],
+        "journal": "AER",
+        "evidence_url": "https://joseph-s-shapiro.com/CV_Shapiro.pdf",
+        "evidence_excerpt": "“The Effects of “Buy American”: Electric Vehicles and the Inflation Reduction Act” (with Hunt Allcott, Reigner Kane, Max Maydanchik, and Felix Tintelnot) American Economic Review, revise and resubmit",
+        "source_original_attempted_at": "2026-11-21T00:43:00.973722+00:00",
+        "field": "Other Economics",
+        "keywords": [],
+        "status": "R&R",
+        "paper_url": "",
+        "last_verified": "2026-11-21",
+        "topics": [
+          "Other Economics"
+        ],
+        "verification_status": "primary_confirmed",
+        "ssrn_url": "",
+        "verification": "Previously reviewed bounded author-page disclosure; source visit dates and incomplete author lists are retained."
+      },
+      "evidence_urls": [
+        "https://joseph-s-shapiro.com/",
+        "https://joseph-s-shapiro.com/CV_Shapiro.pdf",
+        "https://joseph-s-shapiro.com/research/EVTrade.pdf",
+        "https://www.nber.org/papers/w33032"
+      ]
+    }
+  ]
 }

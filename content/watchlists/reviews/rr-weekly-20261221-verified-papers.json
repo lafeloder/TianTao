@@ -1,0 +1,1455 @@
+{
+  "reviewed_on": "2026-12-21",
+  "base_main_commit": "1819382ce62c6134885206e22f8649efeba96f87",
+  "new_papers": [
+    {
+      "id": "weekly-20261221-f2fde17301b7fbe10e",
+      "title": "Extracting Models From Data Sets: An Experiment",
+      "authors": [
+        "Guillaume R. Fréchette",
+        "Emanuel Vespa",
+        "Sevgi Yuksel"
+      ],
+      "journal_name": "Econometrica",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/site/emanuelvespa",
+      "evidence_excerpt": "Paper: Extracting Models From Data Sets: An Experiment. Public author disclosure: R&R. Journal: Econometrica.",
+      "source_original_attempted_at": "2026-12-21T09:35:42.800564+00:00"
+    },
+    {
+      "id": "weekly-20261221-d0ee5ebb043f7a4fef",
+      "title": "Household Credit and Employment in the Great Recession",
+      "authors": [
+        "John Mondragon"
+      ],
+      "journal_name": "The Journal of Finance",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/site/johnnelsonmondragon/home",
+      "evidence_excerpt": "Paper: Household Credit and Employment in the Great Recession. Public author disclosure: R&R. Journal: The Journal of Finance.",
+      "source_original_attempted_at": "2026-12-21T09:39:42.140075+00:00"
+    },
+    {
+      "id": "weekly-20261221-5075ee2c4040b1f90f",
+      "title": "Funds of Funds' Portfolio Rebalancing and Cross-Market Transmission",
+      "authors": [
+        "Nathan Foley-Fisher",
+        "Jeongmin Lee"
+      ],
+      "journal_name": "The Review of Financial Studies",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/site/nfoleyfisher/research",
+      "evidence_excerpt": "Paper: Funds of Funds' Portfolio Rebalancing and Cross-Market Transmission. Public author disclosure: R&R. Journal: The Review of Financial Studies.",
+      "source_original_attempted_at": "2026-12-21T09:43:43.053658+00:00"
+    },
+    {
+      "id": "weekly-20261221-273bcd99e0cf08ab78",
+      "title": "Bayesian Learning When Players Are Misspecified about Others",
+      "authors": [
+        "Takeshi Murooka",
+        "Yuichi Yamamoto"
+      ],
+      "journal_name": "Journal of Political Economy",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/site/takeshimurookaweb",
+      "evidence_excerpt": "Paper: Bayesian Learning When Players Are Misspecified about Others. Public author disclosure: R&R. Journal: Journal of Political Economy.",
+      "source_original_attempted_at": "2026-12-21T09:47:51.319796+00:00"
+    },
+    {
+      "id": "weekly-20261221-e7e8d2d20c8840ab58",
+      "title": "Shareholder Preference Structure and Voting Rules",
+      "authors": [
+        "Ole-Andreas Elvik Næss"
+      ],
+      "journal_name": "The Review of Financial Studies",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/view/ole-andreas-elvik-naess/home",
+      "evidence_excerpt": "Paper: Shareholder Preference Structure and Voting Rules. Public author disclosure: R&R. Journal: The Review of Financial Studies.",
+      "source_original_attempted_at": "2026-12-21T10:10:26.593873+00:00"
+    },
+    {
+      "id": "weekly-20261221-b71e0d9648d833d103",
+      "title": "The Tension between Trust and Oversight in Long-term Relationships",
+      "authors": [
+        "Peter Achim",
+        "Jan Knoepfle"
+      ],
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/view/knoepfle",
+      "evidence_excerpt": "Paper: The Tension between Trust and Oversight in Long-term Relationships. Public author disclosure: R&R. Journal: Management Science.",
+      "source_original_attempted_at": "2026-12-21T10:11:58.492284+00:00"
+    },
+    {
+      "id": "weekly-20261221-e5d568c451c62e454c",
+      "title": "Belief Updating and AI Adoption: Experimental Evidence from Firms",
+      "authors": [
+        "Manuel Menkhoff"
+      ],
+      "journal_name": "Journal of Financial Economics",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/view/manuelmenkhoff",
+      "evidence_excerpt": "Paper: Belief Updating and AI Adoption: Experimental Evidence from Firms. Public author disclosure: R&R. Journal: Journal of Financial Economics.",
+      "source_original_attempted_at": "2026-12-21T10:12:04.941113+00:00"
+    },
+    {
+      "id": "weekly-20261221-40241d5f2549bcb483",
+      "title": "Is the bond market competitive? Evidence from the ECB’s asset purchase programme",
+      "authors": [
+        "Johannes Breckenfelder",
+        "Pierre Collin-Dufresne",
+        "Stefano Corradin"
+      ],
+      "journal_name": "Journal of Financial Economics",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/view/breckenfelder/research",
+      "evidence_excerpt": "Paper: Is the bond market competitive? Evidence from the ECB’s asset purchase programme. Public author disclosure: R&R. Journal: Journal of Financial Economics.",
+      "source_original_attempted_at": "2026-12-21T10:15:24.832406+00:00"
+    },
+    {
+      "id": "weekly-20261221-082e507feb9e885056",
+      "title": "Under Pressure? Central Bank Independence Meets Blockchain Prediction Markets",
+      "authors": [
+        "Barry Eichengreen",
+        "Ganesh Viswanath-Natraj",
+        "Junxuan Wang",
+        "Zijie Wang"
+      ],
+      "journal_name": "Journal of Financial and Quantitative Analysis",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/view/junxuanwang/research",
+      "evidence_excerpt": "Paper: Under Pressure? Central Bank Independence Meets Blockchain Prediction Markets. Public author disclosure: R&R. Journal: Journal of Financial and Quantitative Analysis.",
+      "source_original_attempted_at": "2026-12-21T10:15:25.769462+00:00"
+    },
+    {
+      "id": "weekly-20261221-f90462ed4dc9122fb2",
+      "title": "Common Lender Monitoring and Supply Chain Contract Design",
+      "authors": [
+        "Ting Dai"
+      ],
+      "journal_name": "The Accounting Review",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/view/tingdai/research",
+      "evidence_excerpt": "Paper: Common Lender Monitoring and Supply Chain Contract Design. Public author disclosure: R&R. Journal: The Accounting Review.",
+      "source_original_attempted_at": "2026-12-21T10:15:56.266651+00:00"
+    },
+    {
+      "id": "weekly-20261221-a49c3d2f29635e6ed2",
+      "title": "Attitudes to Debt: The Role of Moral Values",
+      "authors": [
+        "Fiona Paine",
+        "Antoinette Schoar",
+        "David Thesmar"
+      ],
+      "journal_name": "The Review of Financial Studies",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/site/dthesmar/working-papers",
+      "evidence_excerpt": "Paper: Attitudes to Debt: The Role of Moral Values. Public author disclosure: R&R. Journal: The Review of Financial Studies.",
+      "source_original_attempted_at": "2026-12-21T10:16:39.575684+00:00"
+    },
+    {
+      "id": "weekly-20261221-4a646ddf446cc2f980",
+      "title": "The Display of Information and Household Investment Behavior",
+      "authors": [
+        "Maya Shaton"
+      ],
+      "journal_name": "The Journal of Finance",
+      "status": "R&R",
+      "evidence_url": "https://www.mayashaton.com/research",
+      "evidence_excerpt": "Paper: The Display of Information and Household Investment Behavior. Public author disclosure: R&R. Journal: The Journal of Finance.",
+      "source_original_attempted_at": "2026-12-21T10:39:59.470010+00:00"
+    },
+    {
+      "id": "weekly-20261221-857e8ce4d16414a0f5",
+      "title": "How Inventory Costs affect Dealer Behavior in the US Corporate Bond Market",
+      "authors": [
+        "Oliver Randall"
+      ],
+      "journal_name": "Journal of Financial Economics",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/view/oliver-randall/research",
+      "evidence_excerpt": "Paper: How Inventory Costs affect Dealer Behavior in the US Corporate Bond Market. Public author disclosure: R&R. Journal: Journal of Financial Economics.",
+      "source_original_attempted_at": "2026-12-21T10:41:44.474090+00:00"
+    },
+    {
+      "id": "weekly-20261221-3d579b78925fefddba",
+      "title": "How Good is AI at Twisting Arms? Experiments in Debt Collection",
+      "authors": [
+        "James J. Choi",
+        "Dong Huang",
+        "Zhishu Yang",
+        "Qi Zhang"
+      ],
+      "journal_name": "The Journal of Finance",
+      "status": "Reject & Resubmit",
+      "evidence_url": "https://faculty.som.yale.edu/jameschoi/research/",
+      "evidence_excerpt": "Paper: How Good is AI at Twisting Arms? Experiments in Debt Collection. Public author disclosure: Reject & Resubmit. Journal: The Journal of Finance.",
+      "source_original_attempted_at": "2026-12-21T10:46:39.846062+00:00"
+    },
+    {
+      "id": "weekly-20261221-be2630d87be89beb29",
+      "title": "Refinancing and the Transmission of Monetary Policy to Consumption",
+      "authors": [
+        "Arlene Wong"
+      ],
+      "journal_name": "American Economic Review",
+      "status": "R&R",
+      "evidence_url": "https://www.arlene-wong.com/research",
+      "evidence_excerpt": "Paper: Refinancing and the Transmission of Monetary Policy to Consumption. Public author disclosure: R&R. Journal: American Economic Review.",
+      "source_original_attempted_at": "2026-12-21T10:42:00.848912+00:00"
+    },
+    {
+      "id": "weekly-20261221-027218125846afad8a",
+      "title": "The Lasting Legacy of Seasonal Influenza: In-utero Exposure and Labor Market Outcomes",
+      "authors": [
+        "Hannes Schwandt"
+      ],
+      "journal_name": "Journal of Political Economy",
+      "status": "Reject & Resubmit",
+      "evidence_url": "https://hschwandt.com/research/",
+      "evidence_excerpt": "Paper: The Lasting Legacy of Seasonal Influenza: In-utero Exposure and Labor Market Outcomes. Public author disclosure: Reject & Resubmit. Journal: Journal of Political Economy.",
+      "source_original_attempted_at": "2026-12-21T10:42:53.890418+00:00"
+    },
+    {
+      "id": "weekly-20261221-972b0074fd7dc43131",
+      "title": "Identifying Relationship-level Effects Using Covariance Restrictions",
+      "authors": [
+        "Olivier De Jonghe",
+        "Daniel Lewis"
+      ],
+      "journal_name": "American Economic Review",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/site/olivierdejonghe/Research/work-in-progress",
+      "evidence_excerpt": "Paper: Identifying Relationship-level Effects Using Covariance Restrictions. Public author disclosure: R&R. Journal: American Economic Review.",
+      "source_original_attempted_at": "2026-12-21T10:41:45.474408+00:00"
+    },
+    {
+      "id": "weekly-20261221-a34dd16f9b98643c68",
+      "title": "Smaller than We Thought? The Effect of Automatic Savings Policies",
+      "authors": [
+        "James J. Choi",
+        "David Laibson",
+        "Jordan Cammarota",
+        "Richard Lombardo",
+        "John Beshears"
+      ],
+      "journal_name": "American Economic Review",
+      "status": "Reject & Resubmit",
+      "evidence_url": "https://faculty.som.yale.edu/jameschoi/research/",
+      "evidence_excerpt": "Paper: Smaller than We Thought? The Effect of Automatic Savings Policies. Public author disclosure: Reject & Resubmit. Journal: American Economic Review.",
+      "source_original_attempted_at": "2026-12-21T10:46:39.846062+00:00"
+    },
+    {
+      "id": "weekly-20261221-ab81cf577a2adabf2f",
+      "title": "Household Labor Supply, Child Development and Childcare Policies in the United States",
+      "authors": [
+        "Ewout Verriest"
+      ],
+      "journal_name": "Journal of Political Economy",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/site/ewoutverriest/current-research",
+      "evidence_excerpt": "Paper: Household Labor Supply, Child Development and Childcare Policies in the United States. Public author disclosure: R&R. Journal: Journal of Political Economy.",
+      "source_original_attempted_at": "2026-12-21T10:45:01.349128+00:00"
+    },
+    {
+      "id": "weekly-20261221-801c36a3276b1a8d9c",
+      "title": "Life After Divorce: Effects of Joint Custody on Parents and Children",
+      "authors": [
+        "Stella Canessa",
+        "Gordon B. Dahl",
+        "Anna Hasselqvist",
+        "Costas Meghir",
+        "Susan Niknami",
+        "Mårten Palme",
+        "Helmut Rainer",
+        "Olof Rosenqvist",
+        "Pengpeng Xiao"
+      ],
+      "journal_name": "The Quarterly Journal of Economics",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/ifo.de/hrainer/research",
+      "evidence_excerpt": "Paper: Life After Divorce: Effects of Joint Custody on Parents and Children. Public author disclosure: R&R. Journal: The Quarterly Journal of Economics.",
+      "source_original_attempted_at": "2026-12-21T10:45:22.599196+00:00"
+    },
+    {
+      "id": "weekly-20261221-6bb3408306b47bfea2",
+      "title": "A Behavioral Heterogeneous Agent New Keynesian Model",
+      "authors": [
+        "Oliver Pfäuti",
+        "Fabian Seyrich"
+      ],
+      "journal_name": "American Economic Review",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/view/pfaeuti/home/research",
+      "evidence_excerpt": "Paper: A Behavioral Heterogeneous Agent New Keynesian Model. Public author disclosure: R&R. Journal: American Economic Review.",
+      "source_original_attempted_at": "2026-12-21T10:46:19.563867+00:00"
+    },
+    {
+      "id": "weekly-20261221-20d13cdf2b228e05c8",
+      "title": "Continuous Time Asymptotic Representations for Adaptive Experiments",
+      "authors": [
+        "Karun Adusumilli"
+      ],
+      "journal_name": "Econometrica",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/site/adusumik/research",
+      "evidence_excerpt": "Paper: Continuous Time Asymptotic Representations for Adaptive Experiments. Public author disclosure: R&R. Journal: Econometrica.",
+      "source_original_attempted_at": "2026-12-21T10:50:58.982433+00:00"
+    },
+    {
+      "id": "weekly-20261221-e6fa36f327c125083d",
+      "title": "Power Bounds and Efficiency Loss for Asymptotically Optimal Tests in IV Regression",
+      "authors": [
+        "Marcelo J. Moreira",
+        "Geert Ridder",
+        "Mahrad Sharifvaghefi"
+      ],
+      "journal_name": "Econometrica",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/site/moreiramarceloj/working-papers",
+      "evidence_excerpt": "Paper: Power Bounds and Efficiency Loss for Asymptotically Optimal Tests in IV Regression. Public author disclosure: R&R. Journal: Econometrica.",
+      "source_original_attempted_at": "2026-12-21T10:51:14.232574+00:00"
+    },
+    {
+      "id": "weekly-20261221-b1f5229bc5a618f4a8",
+      "title": "Where Do the Data Come From? Endogenous Classification in Administrative Data",
+      "authors": [
+        "Matthew Grant"
+      ],
+      "journal_name": "The Quarterly Journal of Economics",
+      "status": "Reject & Resubmit",
+      "evidence_url": "https://sites.google.com/site/matthewwgrant/research",
+      "evidence_excerpt": "Paper: Where Do the Data Come From? Endogenous Classification in Administrative Data. Public author disclosure: Reject & Resubmit. Journal: The Quarterly Journal of Economics.",
+      "source_original_attempted_at": "2026-12-21T10:51:22.483407+00:00"
+    },
+    {
+      "id": "weekly-20261221-28f415796be6d14abb",
+      "title": "Sophisticated Consumers with Inertia: Long-term Implications from a Large-scale Field Experiment",
+      "authors": [
+        "Klaus M. Miller",
+        "Navdeep S. Sahni",
+        "Avner Strulov-Shlain"
+      ],
+      "journal_name": "American Economic Review",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/stanford.edu/navdeep-sahni/research",
+      "evidence_excerpt": "Paper: Sophisticated Consumers with Inertia: Long-term Implications from a Large-scale Field Experiment. Public author disclosure: R&R. Journal: American Economic Review.",
+      "source_original_attempted_at": "2026-12-21T10:51:31.482394+00:00"
+    },
+    {
+      "id": "weekly-20261221-ed6de2c1bb8081b898",
+      "title": "Training for adverse selection",
+      "authors": [
+        "Heski Bar-Isaac",
+        "Raphaël Levy"
+      ],
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/view/raphlevy/research",
+      "evidence_excerpt": "Paper: Training for adverse selection. Public author disclosure: R&R. Journal: Management Science.",
+      "source_original_attempted_at": "2026-12-21T10:51:55.623022+00:00"
+    },
+    {
+      "id": "weekly-20261221-8dd958674b1652c000",
+      "title": "Elephants in Equity Markets",
+      "authors": [
+        "Hélène Rey",
+        "Adrien Rousset Planat",
+        "Vania Stavrakeva",
+        "Jenny Tang"
+      ],
+      "journal_name": "The Journal of Finance",
+      "status": "R&R",
+      "evidence_url": "https://helenerey.eu/AjaxRequestHandler.ashx?Function=GetSecuredDOC&DOCUrl=App_Data/helenerey_eu/About_en-GB/_Documents_2025-26/Rey_vita_2025.pdf",
+      "evidence_excerpt": "Paper: Elephants in Equity Markets. Public author disclosure: R&R. Journal: The Journal of Finance.",
+      "source_original_attempted_at": "2026-12-21T11:34:36.415356+00:00"
+    },
+    {
+      "id": "weekly-20261221-3ba464b3adb5c94ade",
+      "title": "Demand Elasticities, Nominal Rigidities and Asset Prices",
+      "authors": [
+        "Nuno Clara"
+      ],
+      "journal_name": "The Review of Financial Studies",
+      "status": "R&R",
+      "evidence_url": "https://www.nunoclara.com/home",
+      "evidence_excerpt": "Paper: Demand Elasticities, Nominal Rigidities and Asset Prices. Public author disclosure: R&R. Journal: The Review of Financial Studies.",
+      "source_original_attempted_at": "2026-12-21T09:19:45.439662+00:00"
+    },
+    {
+      "id": "weekly-20261221-cc8a6e44e918d4cc40",
+      "title": "Ahead of the Market: Banks’ Environmental Orientation and the Pricing of Biodiversity Risk",
+      "authors": [
+        "Siamak Javadi",
+        "Ahmed Elnahas",
+        "Amir Gholami",
+        "Fariba Gholami"
+      ],
+      "journal_name": "Journal of Financial and Quantitative Analysis",
+      "status": "R&R",
+      "evidence_url": "https://siamakjavadi.com/research/",
+      "evidence_excerpt": "Paper: Ahead of the Market: Banks’ Environmental Orientation and the Pricing of Biodiversity Risk. Public author disclosure: R&R. Journal: Journal of Financial and Quantitative Analysis.",
+      "source_original_attempted_at": "2026-12-21T09:30:25.372939+00:00"
+    },
+    {
+      "id": "weekly-20261221-60c1280985eb60441a",
+      "title": "Unbundling Labor",
+      "authors": [
+        "Chris Edmond",
+        "Simon Mongey"
+      ],
+      "journal_name": "Journal of Political Economy",
+      "status": "R&R",
+      "evidence_url": "https://www.chrisedmond.net/",
+      "evidence_excerpt": "Paper: Unbundling Labor. Public author disclosure: R&R. Journal: Journal of Political Economy.",
+      "source_original_attempted_at": "2026-12-21T09:34:00.507715+00:00"
+    },
+    {
+      "id": "weekly-20261221-0e60589c2ad9f5547c",
+      "title": "If You’re NOT So Smart, Why Are You Rich? Robust Market Selection with General Recursive Preferences",
+      "authors": [
+        "Pablo F. Beker",
+        "Jaden Yang Chen"
+      ],
+      "journal_name": "The Review of Economic Studies",
+      "status": "Reject & Resubmit",
+      "evidence_url": "https://www.jadenchen95.com/",
+      "evidence_excerpt": "Paper: If You’re NOT So Smart, Why Are You Rich? Robust Market Selection with General Recursive Preferences. Public author disclosure: Reject & Resubmit. Journal: The Review of Economic Studies.",
+      "source_original_attempted_at": "2026-12-21T09:38:44.171554+00:00"
+    },
+    {
+      "id": "weekly-20261221-7295b4b3d6fcb9c89c",
+      "title": "How can AI improve search and matching? Evidence from 59 million personalized job recommendations",
+      "authors": [
+        "Thomas Le Barbanchon",
+        "Lena Hensvik",
+        "Roland Rathelot"
+      ],
+      "journal_name": "American Economic Review",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/site/lenahensvik",
+      "evidence_excerpt": "Paper: How can AI improve search and matching? Evidence from 59 million personalized job recommendations. Public author disclosure: R&R. Journal: American Economic Review.",
+      "source_original_attempted_at": "2026-12-21T09:41:18.049185+00:00"
+    },
+    {
+      "id": "weekly-20261221-d8a315ed7486c25c8a",
+      "title": "Explaining the Historical Rise and Recent Decline in SSDI Enrollment",
+      "authors": [
+        "Manasi Deshpande",
+        "Maxwell Kellogg",
+        "Magne Mogstad",
+        "Kuan-Ju Tseng"
+      ],
+      "journal_name": "Journal of Political Economy",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/view/mdeshpande",
+      "evidence_excerpt": "Paper: Explaining the Historical Rise and Recent Decline in SSDI Enrollment. Public author disclosure: R&R. Journal: Journal of Political Economy.",
+      "source_original_attempted_at": "2026-12-21T09:41:59.651477+00:00"
+    },
+    {
+      "id": "weekly-20261221-331b10f39e4d67114e",
+      "title": "Formal and Real Organ Allocation",
+      "authors": [
+        "Yingni Guo",
+        "Xuyang Xia"
+      ],
+      "journal_name": "American Economic Review",
+      "status": "Reject & Resubmit",
+      "evidence_url": "https://yingniguo.com/",
+      "evidence_excerpt": "Paper: Formal and Real Organ Allocation. Public author disclosure: Reject & Resubmit. Journal: American Economic Review.",
+      "source_original_attempted_at": "2026-12-21T09:50:22.799752+00:00"
+    },
+    {
+      "id": "weekly-20261221-dde2c73c1ee6f46201",
+      "title": "Pax-Americana: US Military Power and Global Financial Cycles",
+      "authors": [
+        "Sun Yong Kim"
+      ],
+      "journal_name": "Journal of Political Economy",
+      "status": "R&R",
+      "evidence_url": "https://sunyongkim-research.github.io/",
+      "evidence_excerpt": "Paper: Pax-Americana: US Military Power and Global Financial Cycles. Public author disclosure: R&R. Journal: Journal of Political Economy.",
+      "source_original_attempted_at": "2026-12-21T09:56:41.015288+00:00"
+    },
+    {
+      "id": "weekly-20261221-82dca1da3e6fa0ee47",
+      "title": "Pax Americana: Security, Stability, and the U.S. Exorbitant Privilege",
+      "authors": [
+        "Sun Yong Kim"
+      ],
+      "journal_name": "The Review of Economic Studies",
+      "status": "Reject & Resubmit",
+      "evidence_url": "https://sunyongkim-research.github.io/",
+      "evidence_excerpt": "Paper: Pax Americana: Security, Stability, and the U.S. Exorbitant Privilege. Public author disclosure: Reject & Resubmit. Journal: The Review of Economic Studies.",
+      "source_original_attempted_at": "2026-12-21T09:56:41.015288+00:00"
+    },
+    {
+      "id": "weekly-20261221-95bed94ac470902d2b",
+      "title": "Political Drivers of CSR",
+      "authors": [
+        "Sukrit Singh Puri",
+        "Christiane Bode",
+        "Aline Gatignon"
+      ],
+      "journal_name": "Organization Science",
+      "status": "R&R",
+      "evidence_url": "https://sukritpuri.github.io/",
+      "evidence_excerpt": "Paper: Political Drivers of CSR. Public author disclosure: R&R. Journal: Organization Science.",
+      "source_original_attempted_at": "2026-12-21T10:10:50.626827+00:00"
+    },
+    {
+      "id": "weekly-20261221-17ec19a135c2ca45a8",
+      "title": "Army of Mortgagors: Credit, Expectations, and House-Price Amplification",
+      "authors": [
+        "Tobias Herbst",
+        "Moritz Kuhn",
+        "Farzad Saidi"
+      ],
+      "journal_name": "American Economic Review",
+      "status": "R&R",
+      "evidence_url": "http://www.farzadsaidi.com/research.html",
+      "evidence_excerpt": "Paper: Army of Mortgagors: Credit, Expectations, and House-Price Amplification. Public author disclosure: R&R. Journal: American Economic Review.",
+      "source_original_attempted_at": "2026-12-21T10:12:06.421633+00:00"
+    },
+    {
+      "id": "weekly-20261221-0fcb4ad6b9eb56213d",
+      "title": "The (Unexpected) Gender Minority Gap in Confidence",
+      "authors": [
+        "Billur Aksoy",
+        "Christine L. Exley",
+        "Judd B. Kessler"
+      ],
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/site/clexley/economics",
+      "evidence_excerpt": "Paper: The (Unexpected) Gender Minority Gap in Confidence. Public author disclosure: R&R. Journal: Management Science.",
+      "source_original_attempted_at": "2026-12-21T10:16:30.313086+00:00"
+    },
+    {
+      "id": "weekly-20261221-a5e03a3e76f7c835b8",
+      "title": "Appropriability and the Limits of AI Displacement: Evidence from a Creative Labor Market",
+      "authors": [
+        "Moshe A. Barach",
+        "Dongil Jang",
+        "Hyo Kang"
+      ],
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "evidence_url": "https://hyokang.com/assets/pdf/CV-Hyo-Kang.pdf",
+      "evidence_excerpt": "Paper: Appropriability and the Limits of AI Displacement: Evidence from a Creative Labor Market. Public author disclosure: R&R. Journal: Management Science.",
+      "source_original_attempted_at": "2026-12-21T10:16:59.709600+00:00"
+    },
+    {
+      "id": "weekly-20261221-6aa84b644814302429",
+      "title": "Up in Smoke: The Impact of Wildfire Pollution on Healthcare Municipal Finance",
+      "authors": [
+        "Luis A. Lopez",
+        "Dermot Murphy",
+        "Nitzan Tzur-Ilan",
+        "Sean Wilkoff"
+      ],
+      "journal_name": "Journal of Financial and Quantitative Analysis",
+      "status": "R&R",
+      "evidence_url": "https://sites.google.com/site/murphyderm/working-papers",
+      "evidence_excerpt": "Paper: Up in Smoke: The Impact of Wildfire Pollution on Healthcare Municipal Finance. Public author disclosure: R&R. Journal: Journal of Financial and Quantitative Analysis.",
+      "source_original_attempted_at": "2026-12-21T10:35:40.719253+00:00"
+    },
+    {
+      "id": "weekly-20261221-72cf5b1d45f1d3fe0b",
+      "title": "A Structural Approach to High-Frequency Event Studies: The Fed and Markets as Case History",
+      "authors": [
+        "Francesco Bianchi",
+        "Sydney C. Ludvigson",
+        "Sai Ma"
+      ],
+      "journal_name": "The Journal of Finance",
+      "status": "R&R",
+      "evidence_url": "https://saimaecon.com/research/",
+      "evidence_excerpt": "Paper: A Structural Approach to High-Frequency Event Studies: The Fed and Markets as Case History. Public author disclosure: R&R. Journal: The Journal of Finance.",
+      "source_original_attempted_at": "2026-12-21T10:44:07.894145+00:00"
+    },
+    {
+      "id": "weekly-20261221-f59fb9c7ec11666324",
+      "title": "Expectation Formation with Fat-Tailed Processes: Evidence and Theory",
+      "authors": [
+        "Tim de Silva",
+        "Eugene Larsen-Hallock",
+        "Adam Rej",
+        "David Thesmar"
+      ],
+      "journal_name": "The Journal of Finance",
+      "status": "R&R",
+      "evidence_url": "https://www.timdesilva.me/research/",
+      "evidence_excerpt": "Paper: Expectation Formation with Fat-Tailed Processes: Evidence and Theory. Public author disclosure: R&R. Journal: The Journal of Finance.",
+      "source_original_attempted_at": "2026-12-21T10:35:14.080051+00:00"
+    },
+    {
+      "id": "weekly-20261221-6512c177fc31363357",
+      "title": "Paired Movers",
+      "authors": [
+        "Isaac Sorkin",
+        "Lucas Warwar"
+      ],
+      "journal_name": "The Quarterly Journal of Economics",
+      "status": "Reject & Resubmit",
+      "evidence_url": "https://sites.google.com/site/isaacsorkin/papers",
+      "evidence_excerpt": "Paper: Paired Movers. Public author disclosure: Reject & Resubmit. Journal: The Quarterly Journal of Economics.",
+      "source_original_attempted_at": "2026-12-21T10:50:38.040774+00:00"
+    },
+    {
+      "id": "weekly-20261221-bb2796487da797e274",
+      "title": "Housing First or Treatment First? Evidence from the VA’s homelessness programs",
+      "authors": [
+        "Sydney Costantini"
+      ],
+      "journal_name": "The Quarterly Journal of Economics",
+      "status": "Reject & Resubmit",
+      "evidence_url": "https://www.sydneycostantini.com/research",
+      "evidence_excerpt": "Paper: Housing First or Treatment First? Evidence from the VA’s homelessness programs. Public author disclosure: Reject & Resubmit. Journal: The Quarterly Journal of Economics.",
+      "source_original_attempted_at": "2026-12-21T10:36:22.461563+00:00"
+    },
+    {
+      "id": "weekly-20261221-c86edc16eb7e6f2bfb",
+      "title": "Global Production Networks with Global Uncertainty",
+      "authors": [
+        "Jingting Fan",
+        "Wenlan Luo"
+      ],
+      "journal_name": "American Economic Review",
+      "status": "R&R",
+      "evidence_url": "https://english.ckgsb.edu.cn/faculty/fan-jingting/",
+      "evidence_excerpt": "Paper: Global Production Networks with Global Uncertainty. Public author disclosure: R&R. Journal: American Economic Review.",
+      "source_original_attempted_at": "2026-12-21T11:05:31.648539+00:00"
+    },
+    {
+      "id": "weekly-20261221-7f43823e9c9314da76",
+      "title": "A New Method for Estimating Teacher Value-Added",
+      "authors": [
+        "Michael Gilraine",
+        "Jiaying Gu",
+        "Robert McMillan"
+      ],
+      "journal_name": "The Review of Economic Studies",
+      "status": "R&R",
+      "evidence_url": "http://jiayinggu.weebly.com/research.html",
+      "evidence_excerpt": "Paper: A New Method for Estimating Teacher Value-Added. Public author disclosure: R&R. Journal: The Review of Economic Studies.",
+      "source_original_attempted_at": "2026-12-21T11:06:03.203429+00:00"
+    },
+    {
+      "id": "weekly-20261221-706015fe4205c236e9",
+      "title": "Contracted Private Disclosures in M&A Agreements",
+      "authors": [
+        "Carol Marquardt",
+        "Monica Neamtiu",
+        "Tommy Zhiyuan Tu"
+      ],
+      "journal_name": "The Accounting Review",
+      "status": "R&R",
+      "evidence_url": "https://www.baruch.cuny.edu/profiles/faculty/Carol-Marquardt",
+      "evidence_excerpt": "Paper: Contracted Private Disclosures in M&A Agreements. Public author disclosure: R&R. Journal: The Accounting Review.",
+      "source_original_attempted_at": "2026-12-21T11:09:24.353465+00:00"
+    },
+    {
+      "id": "weekly-20261221-700dd5b85776f7f020",
+      "title": "Measuring the Welfare Effects of Residential Energy Efficiency Programs",
+      "authors": [
+        "Hunt Allcott",
+        "Michael Greenstone"
+      ],
+      "journal_name": "Journal of Political Economy",
+      "status": "R&R",
+      "evidence_url": "https://compass-lexecon.files.svdcdn.com/production/files/cvs/Hunt-Allcott-CV-December-2026.pdf?dm=1797538550",
+      "evidence_excerpt": "Paper: Measuring the Welfare Effects of Residential Energy Efficiency Programs. Public author disclosure: R&R. Journal: Journal of Political Economy.",
+      "source_original_attempted_at": "2026-12-21T11:28:09.176690+00:00"
+    },
+    {
+      "id": "weekly-20261221-fd18d859869664c85e",
+      "title": "Venture Capital Start-up Selection",
+      "authors": [
+        "Young Soo Jang",
+        "Steven N. Kaplan"
+      ],
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "evidence_url": "https://faculty.chicagobooth.edu/-/media/faculty/steven-kaplan/vita/snkcv.pdf",
+      "evidence_excerpt": "Paper: Venture Capital Start-up Selection. Public author disclosure: R&R. Journal: Management Science.",
+      "source_original_attempted_at": "2026-12-21T11:29:12.773765+00:00"
+    },
+    {
+      "id": "weekly-20261221-43e400857856f1714f",
+      "title": "Marginal Ideas",
+      "authors": [
+        "John Horton",
+        "Amir Sariri"
+      ],
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "evidence_url": "https://amirsariri.com/assets/documents/CV - Amir Sariri.pdf",
+      "evidence_excerpt": "Paper: Marginal Ideas. Public author disclosure: R&R. Journal: Management Science.",
+      "source_original_attempted_at": "2026-12-21T11:29:46.777661+00:00"
+    },
+    {
+      "id": "weekly-20261221-2a9dc2332f1c6c9b50",
+      "title": "When growth outpaces grid: AI data center expansion and facility carbon exposure",
+      "authors": [
+        "Angela Ryu",
+        "Shon R. Hiatt"
+      ],
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "evidence_url": "https://uscmarshallweb.s3-us-west-2.amazonaws.com/assets/uploads/s1/cv/shon_r. hiattcv_shon_hiatt_2026_12_20_ik7wd1i1tr.pdf",
+      "evidence_excerpt": "Paper: When growth outpaces grid: AI data center expansion and facility carbon exposure. Public author disclosure: R&R. Journal: Management Science.",
+      "source_original_attempted_at": "2026-12-21T11:33:18.726046+00:00"
+    },
+    {
+      "id": "weekly-20261221-56bc8f01f9565f0f86",
+      "title": "Broker-Dealers as Gatekeepers: Evidence from Insider Stock Gifts",
+      "authors": [
+        "Ben Charoenwong",
+        "Hansol Jang",
+        "Yibin Liu"
+      ],
+      "journal_name": "Journal of Financial Economics",
+      "status": "R&R",
+      "evidence_url": "https://www.bencharoenwong.info/assets/Ben_Charoenwong_CV.pdf",
+      "evidence_excerpt": "Paper: Broker-Dealers as Gatekeepers: Evidence from Insider Stock Gifts. Public author disclosure: R&R. Journal: Journal of Financial Economics.",
+      "source_original_attempted_at": "2026-12-21T11:34:24.219373+00:00"
+    }
+  ],
+  "reviewed_actions": [
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-f2fde17301b7fbe10e",
+      "views": [
+        "economics"
+      ],
+      "title": "Extracting Models From Data Sets: An Experiment",
+      "journal": "ECTA",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-d0ee5ebb043f7a4fef",
+      "views": [
+        "finance"
+      ],
+      "title": "Household Credit and Employment in the Great Recession",
+      "journal": "JF",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-5075ee2c4040b1f90f",
+      "views": [
+        "finance"
+      ],
+      "title": "Funds of Funds' Portfolio Rebalancing and Cross-Market Transmission",
+      "journal": "RFS",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-273bcd99e0cf08ab78",
+      "views": [
+        "economics"
+      ],
+      "title": "Bayesian Learning When Players Are Misspecified about Others",
+      "journal": "JPE",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-e7e8d2d20c8840ab58",
+      "views": [
+        "finance"
+      ],
+      "title": "Shareholder Preference Structure and Voting Rules",
+      "journal": "RFS",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-b71e0d9648d833d103",
+      "views": [
+        "finance",
+        "management"
+      ],
+      "title": "The Tension between Trust and Oversight in Long-term Relationships",
+      "journal": "MS",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-e5d568c451c62e454c",
+      "views": [
+        "finance"
+      ],
+      "title": "Belief Updating and AI Adoption: Experimental Evidence from Firms",
+      "journal": "JFE",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-40241d5f2549bcb483",
+      "views": [
+        "finance"
+      ],
+      "title": "Is the bond market competitive? Evidence from the ECB’s asset purchase programme",
+      "journal": "JFE",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-082e507feb9e885056",
+      "views": [
+        "finance"
+      ],
+      "title": "Under Pressure? Central Bank Independence Meets Blockchain Prediction Markets",
+      "journal": "JFQA",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-f90462ed4dc9122fb2",
+      "views": [
+        "accounting"
+      ],
+      "title": "Common Lender Monitoring and Supply Chain Contract Design",
+      "journal": "TAR",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-a49c3d2f29635e6ed2",
+      "views": [
+        "finance"
+      ],
+      "title": "Attitudes to Debt: The Role of Moral Values",
+      "journal": "RFS",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-4a646ddf446cc2f980",
+      "views": [
+        "finance"
+      ],
+      "title": "The Display of Information and Household Investment Behavior",
+      "journal": "JF",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-857e8ce4d16414a0f5",
+      "views": [
+        "finance"
+      ],
+      "title": "How Inventory Costs affect Dealer Behavior in the US Corporate Bond Market",
+      "journal": "JFE",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-3d579b78925fefddba",
+      "views": [
+        "finance"
+      ],
+      "title": "How Good is AI at Twisting Arms? Experiments in Debt Collection",
+      "journal": "JF",
+      "status": "Reject & Resubmit"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-be2630d87be89beb29",
+      "views": [
+        "economics"
+      ],
+      "title": "Refinancing and the Transmission of Monetary Policy to Consumption",
+      "journal": "AER",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-027218125846afad8a",
+      "views": [
+        "economics"
+      ],
+      "title": "The Lasting Legacy of Seasonal Influenza: In-utero Exposure and Labor Market Outcomes",
+      "journal": "JPE",
+      "status": "Reject & Resubmit"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-972b0074fd7dc43131",
+      "views": [
+        "economics"
+      ],
+      "title": "Identifying Relationship-level Effects Using Covariance Restrictions",
+      "journal": "AER",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-a34dd16f9b98643c68",
+      "views": [
+        "economics"
+      ],
+      "title": "Smaller than We Thought? The Effect of Automatic Savings Policies",
+      "journal": "AER",
+      "status": "Reject & Resubmit"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-ab81cf577a2adabf2f",
+      "views": [
+        "economics"
+      ],
+      "title": "Household Labor Supply, Child Development and Childcare Policies in the United States",
+      "journal": "JPE",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-801c36a3276b1a8d9c",
+      "views": [
+        "economics"
+      ],
+      "title": "Life After Divorce: Effects of Joint Custody on Parents and Children",
+      "journal": "QJE",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-6bb3408306b47bfea2",
+      "views": [
+        "economics"
+      ],
+      "title": "A Behavioral Heterogeneous Agent New Keynesian Model",
+      "journal": "AER",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-20d13cdf2b228e05c8",
+      "views": [
+        "economics"
+      ],
+      "title": "Continuous Time Asymptotic Representations for Adaptive Experiments",
+      "journal": "ECTA",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-e6fa36f327c125083d",
+      "views": [
+        "economics"
+      ],
+      "title": "Power Bounds and Efficiency Loss for Asymptotically Optimal Tests in IV Regression",
+      "journal": "ECTA",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-b1f5229bc5a618f4a8",
+      "views": [
+        "economics"
+      ],
+      "title": "Where Do the Data Come From? Endogenous Classification in Administrative Data",
+      "journal": "QJE",
+      "status": "Reject & Resubmit"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-28f415796be6d14abb",
+      "views": [
+        "economics"
+      ],
+      "title": "Sophisticated Consumers with Inertia: Long-term Implications from a Large-scale Field Experiment",
+      "journal": "AER",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-ed6de2c1bb8081b898",
+      "views": [
+        "finance",
+        "management"
+      ],
+      "title": "Training for adverse selection",
+      "journal": "MS",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-8dd958674b1652c000",
+      "views": [
+        "finance"
+      ],
+      "title": "Elephants in Equity Markets",
+      "journal": "JF",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-3ba464b3adb5c94ade",
+      "views": [
+        "finance"
+      ],
+      "title": "Demand Elasticities, Nominal Rigidities and Asset Prices",
+      "journal": "RFS",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-cc8a6e44e918d4cc40",
+      "views": [
+        "finance"
+      ],
+      "title": "Ahead of the Market: Banks’ Environmental Orientation and the Pricing of Biodiversity Risk",
+      "journal": "JFQA",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-60c1280985eb60441a",
+      "views": [
+        "economics"
+      ],
+      "title": "Unbundling Labor",
+      "journal": "JPE",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-0e60589c2ad9f5547c",
+      "views": [
+        "economics"
+      ],
+      "title": "If You’re NOT So Smart, Why Are You Rich? Robust Market Selection with General Recursive Preferences",
+      "journal": "RESTUD",
+      "status": "Reject & Resubmit"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-7295b4b3d6fcb9c89c",
+      "views": [
+        "economics"
+      ],
+      "title": "How can AI improve search and matching? Evidence from 59 million personalized job recommendations",
+      "journal": "AER",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-d8a315ed7486c25c8a",
+      "views": [
+        "economics"
+      ],
+      "title": "Explaining the Historical Rise and Recent Decline in SSDI Enrollment",
+      "journal": "JPE",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-331b10f39e4d67114e",
+      "views": [
+        "economics"
+      ],
+      "title": "Formal and Real Organ Allocation",
+      "journal": "AER",
+      "status": "Reject & Resubmit"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-dde2c73c1ee6f46201",
+      "views": [
+        "economics"
+      ],
+      "title": "Pax-Americana: US Military Power and Global Financial Cycles",
+      "journal": "JPE",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-82dca1da3e6fa0ee47",
+      "views": [
+        "economics"
+      ],
+      "title": "Pax Americana: Security, Stability, and the U.S. Exorbitant Privilege",
+      "journal": "RESTUD",
+      "status": "Reject & Resubmit"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-95bed94ac470902d2b",
+      "views": [
+        "management"
+      ],
+      "title": "Political Drivers of CSR",
+      "journal": "OS",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-17ec19a135c2ca45a8",
+      "views": [
+        "economics"
+      ],
+      "title": "Army of Mortgagors: Credit, Expectations, and House-Price Amplification",
+      "journal": "AER",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-0fcb4ad6b9eb56213d",
+      "views": [
+        "finance",
+        "management"
+      ],
+      "title": "The (Unexpected) Gender Minority Gap in Confidence",
+      "journal": "MS",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-a5e03a3e76f7c835b8",
+      "views": [
+        "finance",
+        "management"
+      ],
+      "title": "Appropriability and the Limits of AI Displacement: Evidence from a Creative Labor Market",
+      "journal": "MS",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-6aa84b644814302429",
+      "views": [
+        "finance"
+      ],
+      "title": "Up in Smoke: The Impact of Wildfire Pollution on Healthcare Municipal Finance",
+      "journal": "JFQA",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-72cf5b1d45f1d3fe0b",
+      "views": [
+        "finance"
+      ],
+      "title": "A Structural Approach to High-Frequency Event Studies: The Fed and Markets as Case History",
+      "journal": "JF",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-f59fb9c7ec11666324",
+      "views": [
+        "finance"
+      ],
+      "title": "Expectation Formation with Fat-Tailed Processes: Evidence and Theory",
+      "journal": "JF",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-6512c177fc31363357",
+      "views": [
+        "economics"
+      ],
+      "title": "Paired Movers",
+      "journal": "QJE",
+      "status": "Reject & Resubmit"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-bb2796487da797e274",
+      "views": [
+        "economics"
+      ],
+      "title": "Housing First or Treatment First? Evidence from the VA’s homelessness programs",
+      "journal": "QJE",
+      "status": "Reject & Resubmit"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-c86edc16eb7e6f2bfb",
+      "views": [
+        "economics"
+      ],
+      "title": "Global Production Networks with Global Uncertainty",
+      "journal": "AER",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-7f43823e9c9314da76",
+      "views": [
+        "economics"
+      ],
+      "title": "A New Method for Estimating Teacher Value-Added",
+      "journal": "RESTUD",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-706015fe4205c236e9",
+      "views": [
+        "accounting"
+      ],
+      "title": "Contracted Private Disclosures in M&A Agreements",
+      "journal": "TAR",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-700dd5b85776f7f020",
+      "views": [
+        "economics"
+      ],
+      "title": "Measuring the Welfare Effects of Residential Energy Efficiency Programs",
+      "journal": "JPE",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-fd18d859869664c85e",
+      "views": [
+        "finance",
+        "management"
+      ],
+      "title": "Venture Capital Start-up Selection",
+      "journal": "MS",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-43e400857856f1714f",
+      "views": [
+        "finance",
+        "management"
+      ],
+      "title": "Marginal Ideas",
+      "journal": "MS",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-2a9dc2332f1c6c9b50",
+      "views": [
+        "finance",
+        "management"
+      ],
+      "title": "When growth outpaces grid: AI data center expansion and facility carbon exposure",
+      "journal": "MS",
+      "status": "R&R"
+    },
+    {
+      "type": "new_paper",
+      "id": "weekly-20261221-56bc8f01f9565f0f86",
+      "views": [
+        "finance"
+      ],
+      "title": "Broker-Dealers as Gatekeepers: Evidence from Insider Stock Gifts",
+      "journal": "JFE",
+      "status": "R&R"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "author-site-expanded-20261012-125",
+      "view": "finance",
+      "title": "Trading Volume Alpha",
+      "source_url": "https://sites.google.com/view/chaozhang94/research",
+      "source_accessed_at": "2026-12-21T10:14:54.791028+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "author-site-expanded-20261012-055",
+      "view": "finance",
+      "title": "How do retail investors use order flow data?",
+      "source_url": "https://mariuszoican.com/uploads/CV_Zoican.pdf",
+      "source_accessed_at": "2026-12-21T11:28:56.110603+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "author-site-expanded-20261012-051",
+      "view": "finance",
+      "title": "Fragmentation and Optimal Liquidity Supply on Decentralized Exchanges",
+      "source_url": "https://mariuszoican.com/uploads/CV_Zoican.pdf",
+      "source_accessed_at": "2026-12-21T11:28:56.110603+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "author-site-20261012-006",
+      "view": "finance",
+      "title": "Public Debt and Investment Under Political Competition: Evidence from Toxic Loans",
+      "source_url": "https://sites.google.com/view/juliensauvagnat/research",
+      "source_accessed_at": "2026-12-21T10:50:57.732407+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "author-site-expanded-20261012-083",
+      "view": "finance",
+      "title": "Noisy FOMC Returns? Information, Price Pressure, and Post-Announcement Reversals",
+      "source_url": "https://www.vincentgregoire.com/",
+      "source_accessed_at": "2026-12-21T09:56:59.524092+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "management-rr-30ac7fed577bd3b6bf",
+      "view": "management",
+      "title": "LLMs as belief reinforcers: How human mental representations shape AI-augmented strategy",
+      "source_url": "https://manaheshmati.com/",
+      "source_accessed_at": "2026-12-21T10:04:42.438936+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "econrr-ee883ae9713935bf",
+      "view": "economics",
+      "title": "Wasserstein-Robust Counterfactuals",
+      "source_url": "http://jiayinggu.weebly.com/research.html",
+      "source_accessed_at": "2026-12-21T11:06:03.203429+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "management-rr-b1b83921066e3092b2",
+      "view": "management",
+      "title": "Certification work on the fringe: Theorizing certification emergence and measurement scheme design",
+      "source_url": "https://uscmarshallweb.s3-us-west-2.amazonaws.com/assets/uploads/s1/cv/shon_r. hiattcv_shon_hiatt_2026_12_20_ik7wd1i1tr.pdf",
+      "source_accessed_at": "2026-12-21T11:33:18.726046+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "weekly-20261207-8da371f8e8adf615c3",
+      "view": "economics",
+      "title": "The Economics of Purity Norms: Caste, Social Interaction, and Women's Work in India",
+      "source_url": "https://www.ariellebernhardt.com/research",
+      "source_accessed_at": "2026-12-21T10:42:01.125562+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "author-roster-20261014-37399de8a4bd",
+      "view": "finance",
+      "title": "From Distressed Firms to Zombies: The Role of Banks and Nonbanks",
+      "source_url": "https://sites.google.com/site/minoiucamelia/home/working-papers",
+      "source_accessed_at": "2026-12-21T10:14:54.031937+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "author-roster-20261014-37399de8a4bd",
+      "view": "management",
+      "title": "From Distressed Firms to Zombies: The Role of Banks and Nonbanks",
+      "source_url": "https://sites.google.com/site/minoiucamelia/home/working-papers",
+      "source_accessed_at": "2026-12-21T10:14:54.031937+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "econrr-e95f517ea827a4f7",
+      "view": "economics",
+      "title": "The Financial (In)Stability Real Interest Rate, R**",
+      "source_url": "https://sites.google.com/view/gianlucabenigno/research",
+      "source_accessed_at": "2026-12-21T10:13:29.509477+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "econrr-45bb3c6e81bc97e0",
+      "view": "economics",
+      "title": "Unobserved Heterogeneity, State Dependence, and Health Plan Choices",
+      "source_url": "https://www.sophiecalderwang.com/research-1",
+      "source_accessed_at": "2026-12-21T10:15:34.428574+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "econrr-2f73499b13d3ad9c",
+      "view": "economics",
+      "title": "The Effects of “Buy American”: Electric Vehicles and the Inflation Reduction Act",
+      "source_url": "https://joseph-s-shapiro.com/",
+      "source_accessed_at": "2026-12-21T10:12:09.744062+00:00"
+    },
+    {
+      "type": "paper_identity_correction",
+      "id": "author-site-20261012-022",
+      "view": "finance",
+      "title": "Deposit Insurance and Bailouts for Households and Firms: A Quantitative Analysis",
+      "source_url": "https://sites.google.com/site/aaronpancost/research",
+      "source_accessed_at": "2026-12-21T10:10:00.355904+00:00"
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "id": "conference-4a85804cd92779c6",
+      "view": "finance",
+      "title": "Stock Volatility and the War Puzzle: The Military Demand Channel",
+      "old_status": "R&R",
+      "new_status": "Accepted",
+      "source_url": "https://sites.google.com/site/cortesgustavos",
+      "source_accessed_at": "2026-12-21T10:10:37.317489+00:00"
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "id": "cross-20261122-7986d83644708e66",
+      "view": "economics",
+      "title": "Homes Incorporated: Offshore Ownership of Real Estate in the U.K.",
+      "old_status": "R&R",
+      "new_status": "Forthcoming",
+      "source_url": "https://nielsjohannesen.net/",
+      "source_accessed_at": "2026-12-21T10:13:15.591855+00:00"
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "id": "econrr-0a75535c4ecf336b",
+      "view": "economics",
+      "title": "Breaking the Spiral of Silence",
+      "old_status": "R&R",
+      "new_status": "Forthcoming",
+      "source_url": "https://yihonghuang.com/research",
+      "source_accessed_at": "2026-12-21T10:15:33.973449+00:00"
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "id": "ten-year-20261114-fb189b4f59e1",
+      "view": "finance",
+      "title": "Robust Asset-Liability Management",
+      "old_status": "R&R",
+      "new_status": "Conditionally Accepted",
+      "source_url": "https://alexisakira.github.io/publications/",
+      "source_accessed_at": "2026-12-21T10:15:35.649627+00:00"
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "id": "econrr-0cab9ca1a5cb4f6c",
+      "view": "economics",
+      "title": "Creating High-Opportunity Neighborhoods: Evidence from the HOPE VI Program",
+      "old_status": "R&R",
+      "new_status": "Forthcoming",
+      "source_url": "https://rajchetty.com/CV.pdf",
+      "source_accessed_at": "2026-12-21T10:16:43.300662+00:00"
+    },
+    {
+      "type": "confirmed_stronger_or_retired_status",
+      "id": "author-site-expanded-20261012-072",
+      "view": "finance",
+      "title": "Lending Competition and Funding Collaboration",
+      "old_status": "R&R",
+      "new_status": "Conditionally Accepted",
+      "source_url": "https://pzryumov.github.io/files/pavelzryumov_cv.pdf",
+      "source_accessed_at": "2026-12-21T11:29:10.739690+00:00"
+    },
+    {
+      "type": "merged_same_paper",
+      "id": "econrr-9f51e8fd9a830e19",
+      "canonical_paper_id": "econrr-2f73499b13d3ad9c",
+      "view": "economics",
+      "title": "The Effects of “Buy American”: Electric Vehicles and the Inflation Reduction Act",
+      "source_url": "https://joseph-s-shapiro.com/",
+      "source_accessed_at": "2026-12-21T10:12:09.744062+00:00"
+    },
+    {
+      "type": "merged_same_paper",
+      "id": "author-site-expanded-20261012-096",
+      "canonical_paper_id": "conference-2a5f66df7edb98a4",
+      "view": "finance",
+      "title": "Social Media and Stock Market Participation",
+      "source_url": "https://www.karstenmueller.com/research.html",
+      "source_accessed_at": "2026-12-21T10:13:30.348097+00:00"
+    }
+  ]
+}

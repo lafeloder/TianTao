@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-14",
+  "updated_on": "2026-12-21",
   "scope": "management",
   "journal_names": {
     "AMJ": "Academy of Management Journal",
@@ -1777,7 +1777,8 @@
       ],
       "keywords": [
         "Market Entry",
-        "Shape Startups"
+        "Shape Startups",
+        "Venture Capital"
       ],
       "evidence_excerpt": "rket Entry ” - Revise and Resubmit at Organization Science",
       "reference_ids": [],
@@ -2238,19 +2239,19 @@
       "title": "Certification work on the fringe: Theorizing certification emergence and measurement scheme design",
       "title_aliases": [],
       "authors": [
-        "D Sirmon",
-        "Taylor S",
-        "S Hiatt"
+        "Scott Taylor",
+        "David G. Sirmon",
+        "Shon R. Hiatt"
       ],
       "authors_complete": true,
       "author_order_asserted": false,
       "journal": "AMR",
       "journal_name": "Academy of Management Review",
       "status": "R&R",
-      "evidence_url": "https://uscmarshallweb.s3-us-west-2.amazonaws.com/assets/uploads/s1/cv/shon_r. hiattcv_shon_hiatt_2026_10_5_ihrnyl4tzw.pdf",
+      "evidence_url": "https://uscmarshallweb.s3-us-west-2.amazonaws.com/assets/uploads/s1/cv/shon_r.%20hiattcv_shon_hiatt_2026_12_20_ik7wd1i1tr.pdf",
       "paper_url": "",
       "ssrn_url": "",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-21",
       "reviewed_on": "2026-11-23",
       "source_original_attempted_at": "2026-11-23T15:38:15.968425+00:00",
       "fields": [
@@ -2260,11 +2261,24 @@
       "evidence_excerpt": "me design. 2nd R&R Academy of Management Review",
       "reference_ids": [],
       "source_urls": [
-        "https://uscmarshallweb.s3-us-west-2.amazonaws.com/assets/uploads/s1/cv/shon_r. hiattcv_shon_hiatt_2026_10_5_ihrnyl4tzw.pdf"
+        "https://uscmarshallweb.s3-us-west-2.amazonaws.com/assets/uploads/s1/cv/shon_r. hiattcv_shon_hiatt_2026_10_5_ihrnyl4tzw.pdf",
+        "https://uscmarshallweb.s3-us-west-2.amazonaws.com/assets/uploads/s1/cv/shon_r. hiattcv_shon_hiatt_2026_12_20_ik7wd1i1tr.pdf",
+        "https://uscmarshallweb.s3-us-west-2.amazonaws.com/assets/uploads/s1/cv/shon_r.%20hiattcv_shon_hiatt_2026_12_20_ik7wd1i1tr.pdf"
       ],
       "applicable_views": [
         "management"
-      ]
+      ],
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://uscmarshallweb.s3-us-west-2.amazonaws.com/assets/uploads/s1/cv/shon_r. hiattcv_shon_hiatt_2026_12_20_ik7wd1i1tr.pdf",
+          "source_accessed_at": "2026-12-21T11:33:18.726046+00:00",
+          "status": "R&R",
+          "journal": "AMR"
+        }
+      ],
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T11:33:18.726046+00:00"
     },
     {
       "id": "conference-15008e8c2dcf6604",
@@ -6992,7 +7006,8 @@
         "Human Resources"
       ],
       "keywords": [
-        "Career Consequences"
+        "Career Consequences",
+        "Long Term"
       ],
       "evidence_excerpt": "mployment” 2nd revise and resubmit at Administrative Science Quarterly",
       "reference_ids": [],
@@ -7607,9 +7622,7 @@
         "International Business"
       ],
       "keywords": [
-        "S Firms",
-        "U S",
-        "U S Firms"
+        "U S"
       ],
       "evidence_excerpt": " and Wei Jiang Revise and Resubmit, Management Science",
       "reference_ids": [],
@@ -9343,12 +9356,13 @@
       "title": "LLMs as belief reinforcers: How human mental representations shape AI-augmented strategy",
       "title_aliases": [],
       "authors": [
+        "Ryan T. Allen",
         "Mana Heshmati",
-        "R. McDonald",
-        "R. Allen",
-        "M. Lenox"
+        "Michael Lenox",
+        "Rory McDonald",
+        "Maelle A. Perez"
       ],
-      "authors_complete": false,
+      "authors_complete": true,
       "author_order_asserted": false,
       "journal": "SMJ",
       "journal_name": "Strategic Management Journal",
@@ -9356,7 +9370,7 @@
       "evidence_url": "https://www.manaheshmati.com/uploads/1/1/0/5/110541139/mana_heshmati_cv_jun26_final.pdf",
       "paper_url": "",
       "ssrn_url": "",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-21",
       "reviewed_on": "2026-11-23",
       "source_original_attempted_at": "2026-11-23T15:38:03.264594+00:00",
       "fields": [
@@ -9366,11 +9380,23 @@
       "evidence_excerpt": "nted strategy” Revise & Resubmit at Strategic Management Journal.",
       "reference_ids": [],
       "source_urls": [
+        "https://manaheshmati.com/",
         "https://www.manaheshmati.com/uploads/1/1/0/5/110541139/mana_heshmati_cv_jun26_final.pdf"
       ],
       "applicable_views": [
         "management"
-      ]
+      ],
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://manaheshmati.com/",
+          "source_accessed_at": "2026-12-21T10:04:42.438936+00:00",
+          "status": "R&R",
+          "journal": "SMJ"
+        }
+      ],
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:04:42.438936+00:00"
     },
     {
       "id": "management-rr-f46768ec778dead54b",
@@ -14162,7 +14188,9 @@
       "fields": [
         "Other Management"
       ],
-      "keywords": [],
+      "keywords": [
+        "Long Term"
+      ],
       "evidence_excerpt": "d Nathan Yang. Reject and resubmit at Management Science , November 2018.",
       "reference_ids": [],
       "source_urls": [
@@ -18124,8 +18152,10 @@
     {
       "id": "author-roster-20261014-37399de8a4bd",
       "canonical_paper_id": "author-roster-20261014-37399de8a4bd",
-      "title": "Zombie Lending to U.S. Firms",
-      "title_aliases": [],
+      "title": "From Distressed Firms to Zombies: The Role of Banks and Nonbanks",
+      "title_aliases": [
+        "Zombie Lending to U.S. Firms"
+      ],
       "authors": [
         "Camelia Minoiu",
         "Giovanni Favara",
@@ -18139,17 +18169,13 @@
       "evidence_url": "https://sites.google.com/site/minoiucamelia/home/working-papers",
       "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4065886",
       "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4065886",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-21",
       "reviewed_on": "2026-11-23",
       "source_original_attempted_at": "2026-11-23T12:39:44.845942+00:00",
       "fields": [
         "Other Management"
       ],
-      "keywords": [
-        "S Firms",
-        "U S",
-        "U S Firms"
-      ],
+      "keywords": [],
       "evidence_excerpt": "mbie lending.\" R&R, Management Science .",
       "reference_ids": [
         "ssrn:4065886"
@@ -18160,7 +18186,18 @@
       "applicable_views": [
         "finance",
         "management"
-      ]
+      ],
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://sites.google.com/site/minoiucamelia/home/working-papers",
+          "source_accessed_at": "2026-12-21T10:14:54.031937+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:14:54.031937+00:00"
     },
     {
       "id": "excel-20261127-e8617d4021b17f64",
@@ -20415,19 +20452,510 @@
       "keywords": [
         "Decision Making"
       ]
+    },
+    {
+      "id": "weekly-20261221-b71e0d9648d833d103",
+      "canonical_paper_id": "weekly-20261221-b71e0d9648d833d103",
+      "title": "The Tension between Trust and Oversight in Long-term Relationships",
+      "title_aliases": [],
+      "authors": [
+        "Peter Achim",
+        "Jan Knoepfle"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "https://arxiv.org/pdf/2504.02696",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5213640",
+      "evidence_url": "https://sites.google.com/view/knoepfle",
+      "evidence_excerpt": "Paper: The Tension between Trust and Oversight in Long-term Relationships. Public author disclosure: R&R. Journal: Management Science.",
+      "source_urls": [
+        "https://sites.google.com/view/knoepfle"
+      ],
+      "source_owner_names": [
+        "Jan Knoepfle"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T10:11:58.492284+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [
+        "arxiv:2504.02696",
+        "gdrive:1PdCr2njeriXYZgPS-NlHrlQIxrJncXTG",
+        "ssrn:5213640"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://sites.google.com/view/knoepfle",
+          "source_accessed_at": "2026-12-21T10:11:58.492284+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:11:58.492284+00:00",
+      "fields": [
+        "Organizational Behavior"
+      ],
+      "keywords": [
+        "Long Term"
+      ]
+    },
+    {
+      "id": "weekly-20261221-ed6de2c1bb8081b898",
+      "canonical_paper_id": "weekly-20261221-ed6de2c1bb8081b898",
+      "title": "Training for adverse selection",
+      "title_aliases": [],
+      "authors": [
+        "Heski Bar-Isaac",
+        "Raphaël Levy"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "https://cepr.org/index.php/publications/dp20530",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/view/raphlevy/research",
+      "evidence_excerpt": "Paper: Training for adverse selection. Public author disclosure: R&R. Journal: Management Science.",
+      "source_urls": [
+        "https://sites.google.com/view/raphlevy/research"
+      ],
+      "source_owner_names": [
+        "Raphaël Levy"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T10:51:55.623022+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [
+        "cepr:DP20530",
+        "gdrive:1L9vMbK7tElYTC1FwEkjAFX6hXaWzbDaD"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://sites.google.com/view/raphlevy/research",
+          "source_accessed_at": "2026-12-21T10:51:55.623022+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:51:55.623022+00:00",
+      "fields": [
+        "Other Management"
+      ],
+      "keywords": [
+        "Adverse Selection"
+      ]
+    },
+    {
+      "id": "weekly-20261221-95bed94ac470902d2b",
+      "canonical_paper_id": "weekly-20261221-95bed94ac470902d2b",
+      "title": "Political Drivers of CSR",
+      "title_aliases": [],
+      "authors": [
+        "Sukrit Singh Puri",
+        "Christiane Bode",
+        "Aline Gatignon"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "OS",
+      "journal_name": "Organization Science",
+      "status": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sukritpuri.github.io/",
+      "evidence_excerpt": "Paper: Political Drivers of CSR. Public author disclosure: R&R. Journal: Organization Science.",
+      "source_urls": [
+        "https://sukritpuri.github.io/"
+      ],
+      "source_owner_names": [
+        "Sukrit Puri"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "combined_author_watchlist",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T10:10:50.626827+00:00",
+      "applicable_views": [
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://sukritpuri.github.io/",
+          "source_accessed_at": "2026-12-21T10:10:50.626827+00:00",
+          "status": "R&R",
+          "journal": "OS"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:10:50.626827+00:00",
+      "fields": [
+        "Other Management"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261221-0fcb4ad6b9eb56213d",
+      "canonical_paper_id": "weekly-20261221-0fcb4ad6b9eb56213d",
+      "title": "The (Unexpected) Gender Minority Gap in Confidence",
+      "title_aliases": [],
+      "authors": [
+        "Billur Aksoy",
+        "Christine L. Exley",
+        "Judd B. Kessler"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "https://www.nber.org/papers/w32061",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/site/clexley/economics",
+      "evidence_excerpt": "Paper: The (Unexpected) Gender Minority Gap in Confidence. Public author disclosure: R&R. Journal: Management Science.",
+      "source_urls": [
+        "https://sites.google.com/site/billuraksoy/research",
+        "https://sites.google.com/site/clexley/economics"
+      ],
+      "source_owner_names": [
+        "Christine L. Exley",
+        "Billur Aksoy"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T10:16:30.313086+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [
+        "nber:32061"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://sites.google.com/site/clexley/economics",
+          "source_accessed_at": "2026-12-21T10:16:30.313086+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:16:30.313086+00:00",
+      "fields": [
+        "Human Resources"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261221-a5e03a3e76f7c835b8",
+      "canonical_paper_id": "weekly-20261221-a5e03a3e76f7c835b8",
+      "title": "Appropriability and the Limits of AI Displacement: Evidence from a Creative Labor Market",
+      "title_aliases": [],
+      "authors": [
+        "Moshe A. Barach",
+        "Dongil Jang",
+        "Hyo Kang"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://hyokang.com/assets/pdf/CV-Hyo-Kang.pdf",
+      "evidence_excerpt": "Paper: Appropriability and the Limits of AI Displacement: Evidence from a Creative Labor Market. Public author disclosure: R&R. Journal: Management Science.",
+      "source_urls": [
+        "https://hyokang.com/assets/pdf/CV-Hyo-Kang.pdf"
+      ],
+      "source_owner_names": [
+        "Hyo Kang"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T10:16:59.709600+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://hyokang.com/assets/pdf/CV-Hyo-Kang.pdf",
+          "source_accessed_at": "2026-12-21T10:16:59.709600+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T10:16:59.709600+00:00",
+      "fields": [
+        "Human Resources"
+      ],
+      "keywords": [
+        "Labor Market"
+      ]
+    },
+    {
+      "id": "weekly-20261221-fd18d859869664c85e",
+      "canonical_paper_id": "weekly-20261221-fd18d859869664c85e",
+      "title": "Venture Capital Start-up Selection",
+      "title_aliases": [],
+      "authors": [
+        "Young Soo Jang",
+        "Steven N. Kaplan"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "https://www.nber.org/papers/w33483",
+      "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4569932",
+      "evidence_url": "https://faculty.chicagobooth.edu/-/media/faculty/steven-kaplan/vita/snkcv.pdf",
+      "evidence_excerpt": "Paper: Venture Capital Start-up Selection. Public author disclosure: R&R. Journal: Management Science.",
+      "source_urls": [
+        "https://faculty.chicagobooth.edu/-/media/faculty/steven-kaplan/vita/snkcv.pdf",
+        "https://www.chicagobooth.edu/-/media/faculty/steven-kaplan/vita/snkcv.pdf"
+      ],
+      "source_owner_names": [
+        "Steven N. Kaplan"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T11:29:12.773765+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [
+        "nber:33483",
+        "ssrn:4569932"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://faculty.chicagobooth.edu/-/media/faculty/steven-kaplan/vita/snkcv.pdf",
+          "source_accessed_at": "2026-12-21T11:29:12.773765+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T11:29:12.773765+00:00",
+      "fields": [
+        "Innovation & Entrepreneurship"
+      ],
+      "keywords": [
+        "Venture Capital"
+      ]
+    },
+    {
+      "id": "weekly-20261221-43e400857856f1714f",
+      "canonical_paper_id": "weekly-20261221-43e400857856f1714f",
+      "title": "Marginal Ideas",
+      "title_aliases": [],
+      "authors": [
+        "John Horton",
+        "Amir Sariri"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "https://amirsariri.com/assets/documents/sv/marginalideas.pdf",
+      "ssrn_url": "",
+      "evidence_url": "https://amirsariri.com/assets/documents/CV - Amir Sariri.pdf",
+      "evidence_excerpt": "Paper: Marginal Ideas. Public author disclosure: R&R. Journal: Management Science.",
+      "source_urls": [
+        "https://amirsariri.com/assets/documents/CV - Amir Sariri.pdf"
+      ],
+      "source_owner_names": [
+        "Amir Sariri"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T11:29:46.777661+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [
+        "paper-url:https://amirsariri.com/assets/documents/sv/marginalideas.pdf"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://amirsariri.com/assets/documents/CV - Amir Sariri.pdf",
+          "source_accessed_at": "2026-12-21T11:29:46.777661+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T11:29:46.777661+00:00",
+      "fields": [
+        "Other Management"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "weekly-20261221-2a9dc2332f1c6c9b50",
+      "canonical_paper_id": "weekly-20261221-2a9dc2332f1c6c9b50",
+      "title": "When growth outpaces grid: AI data center expansion and facility carbon exposure",
+      "title_aliases": [],
+      "authors": [
+        "Angela Ryu",
+        "Shon R. Hiatt"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://uscmarshallweb.s3-us-west-2.amazonaws.com/assets/uploads/s1/cv/shon_r. hiattcv_shon_hiatt_2026_12_20_ik7wd1i1tr.pdf",
+      "evidence_excerpt": "Paper: When growth outpaces grid: AI data center expansion and facility carbon exposure. Public author disclosure: R&R. Journal: Management Science.",
+      "source_urls": [
+        "https://uscmarshallweb.s3-us-west-2.amazonaws.com/assets/uploads/s1/cv/shon_r. hiattcv_shon_hiatt_2026_12_20_ik7wd1i1tr.pdf"
+      ],
+      "source_owner_names": [
+        "Shon R. Hiatt"
+      ],
+      "first_seen": "2026-12-21",
+      "source_updated": "",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "verification": "Individually reviewed complete title/byline and explicit public author journal decision in one bounded paper record. Screened stronger statuses, known publications and paper identities. Public author disclosure does not independently confirm confidential current editorial handling.",
+      "source_original_attempted_at": "2026-12-21T11:33:18.726046+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "working_paper_identifiers": [],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-21",
+          "source_url": "https://uscmarshallweb.s3-us-west-2.amazonaws.com/assets/uploads/s1/cv/shon_r. hiattcv_shon_hiatt_2026_12_20_ik7wd1i1tr.pdf",
+          "source_accessed_at": "2026-12-21T11:33:18.726046+00:00",
+          "status": "R&R",
+          "journal": "MS"
+        }
+      ],
+      "last_verified": "2026-12-21",
+      "last_attempted": "2026-12-21",
+      "last_checked_at": "2026-12-21T11:33:18.726046+00:00",
+      "fields": [
+        "Sustainability"
+      ],
+      "keywords": []
     }
   ],
   "counts": {
-    "strict_rr": 458,
+    "strict_rr": 466,
     "reject_and_resubmit": 65,
-    "displayed_total": 523,
+    "displayed_total": 531,
     "strict_by_journal": {
       "AMJ": 24,
       "AMR": 10,
       "ASQ": 18,
-      "OS": 65,
+      "OS": 66,
       "SMJ": 87,
-      "MS": 254
+      "MS": 261
     },
     "reject_by_journal": {
       "AMJ": 0,
@@ -20442,29 +20970,22 @@
   "source_pass_completed": true,
   "not_an_exhaustive_editorial_total": true,
   "weekly_refresh": {
-    "reviewed_on": "2026-12-14",
+    "reviewed_on": "2026-12-21",
     "mode": "fixed_private_master_22_journal_paper_review",
     "new_ids": [
-      "weekly-20261214-cfc4c797305c231ef5",
-      "weekly-20261214-97b887a04764fc358c",
-      "weekly-20261214-61b83fbe5e1941d0e4",
-      "weekly-20261214-c0e80f1a6c01ae070e",
-      "weekly-20261214-88c605c69d06977504",
-      "weekly-20261214-f36f14aa1d24399787",
-      "weekly-20261214-b7c39dc84eabe9270a"
+      "weekly-20261221-b71e0d9648d833d103",
+      "weekly-20261221-ed6de2c1bb8081b898",
+      "weekly-20261221-95bed94ac470902d2b",
+      "weekly-20261221-0fcb4ad6b9eb56213d",
+      "weekly-20261221-a5e03a3e76f7c835b8",
+      "weekly-20261221-fd18d859869664c85e",
+      "weekly-20261221-43e400857856f1714f",
+      "weekly-20261221-2a9dc2332f1c6c9b50"
     ],
     "changed_ids": [
-      "author-roster-20261014-4276b0931797",
-      "author-roster-20261014-62db50abba15",
-      "cross-20261122-398823b7258b60c9",
-      "cross-20261122-7bcd6bce796a1317",
-      "management-rr-5423a885883531ad11",
-      "management-rr-a8b6378150b451f723",
-      "management-rr-b1eac1f74de341bb4d",
-      "management-rr-b69b5480b0e6f65ae5",
-      "management-rr-bb4ebac66152bae6e0",
-      "management-rr-ee5cf7af1107e52a2c",
-      "weekly-20261207-65a5e0fde6098f8c8b"
+      "author-roster-20261014-37399de8a4bd",
+      "management-rr-30ac7fed577bd3b6bf",
+      "management-rr-b1b83921066e3092b2"
     ],
     "complete_scheduled_source_outcome_pass": true,
     "all_author_bodies_successfully_read": false,
