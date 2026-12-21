@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-15",
+  "updated_on": "2026-12-21",
   "items": [
     {
       "title": "Working papers",
@@ -23,7 +23,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Daniel Neuhann",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "rr-1",
@@ -53,7 +53,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Daniel Neuhann",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "rr-3",
@@ -68,7 +68,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Daniel Neuhann",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "rr-4",
@@ -162,7 +162,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Winston Wei Dou",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -190,7 +190,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Hongjun Yan",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -204,7 +204,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Stephan Luck",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -218,7 +218,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Yao Zeng",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "SEC statement/media link, not the underlying paper title; ETF Arbitrage under Liquidity Mismatch is already public.",
       "review_decision": "excluded_not_paper_title",
       "reviewed_on": "2026-11-16"
@@ -232,7 +232,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Yao Zeng",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "SEC rule document title, not the underlying paper. Its adjacent forthcoming label cannot establish a new R&R.",
       "review_decision": "excluded_not_paper_title",
       "reviewed_on": "2026-11-16"
@@ -246,7 +246,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Alejandro Bernales",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Journal of Money, Credit and Banking (2026); neighboring JFQA decision cannot be borrowed.",
       "review_decision": "excluded_status_or_scope",
       "reviewed_on": "2026-10-19"
@@ -260,7 +260,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Alejandro Bernales",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Individually read current primary paragraph; numbering, year, coauthor suffix or minor title wording differs from the same existing record.",
       "review_decision": "accounted_public_record",
       "public_id": "author-roster-20261014-aaf7d82c3f6d",
@@ -275,7 +275,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "AMIT KUMAR",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Individually read current primary paragraph; numbering, year, coauthor suffix or minor title wording differs from the same existing record.",
       "review_decision": "accounted_public_record",
       "public_id": "author-site-expanded-20261012-068",
@@ -305,7 +305,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Antoinette Schoar",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Exact title matches a formal journal article in the saved publication corpus.",
       "review_decision": "excluded_published",
       "publication_doi": "10.1016/j.jfineco.2026.104359",
@@ -350,7 +350,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Corbin Fox",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Exact title matches a formal journal article in the saved publication corpus.",
       "review_decision": "excluded_published",
       "publication_doi": "10.1016/j.jfineco.2025.104218",
@@ -379,7 +379,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Daniel Streitz",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -572,7 +572,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "JULIAN DI GIOVANNI",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Individually linked this heading, status-only label or stable identifier to its full bounded public paper record; it is not an additional paper.",
       "review_decision": "accounted_public_record",
       "reviewed_on": "2026-11-16",
@@ -587,7 +587,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Karamfil Todorov",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Existing or newly verified paper identity; no duplicate public addition.",
       "review_decision": "accounted_public_record",
       "public_id": "author-site-20261012-009",
@@ -689,7 +689,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Nadya Malenko",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -717,7 +717,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Niklas Hüther",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -746,7 +746,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "PAUL S. WILLEN",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Section, navigation, author or link label is not a complete verified paper title. No public addition.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-19"
@@ -760,7 +760,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "PAUL S. WILLEN",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Exact title matches a formal journal article in the saved publication corpus.",
       "review_decision": "excluded_published",
       "publication_doi": "10.1016/j.jfineco.2022.12.001",
@@ -775,7 +775,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "PAUL S. WILLEN",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Exact title matches a formal journal article in the saved publication corpus.",
       "review_decision": "excluded_published",
       "publication_doi": "10.1016/j.jfineco.2022.12.001",
@@ -835,7 +835,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Tetyana Balyuk",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Existing or newly verified paper identity; no duplicate public addition.",
       "review_decision": "accounted_public_record",
       "public_id": "chenyang-062",
@@ -850,7 +850,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Tianyue Ruan",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -908,7 +908,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Aazam Virani",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -922,7 +922,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Adam Farago",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Heading, coauthor or navigation label is not a paper title. This excludes the extracted label only; underlying records and unresolved decisions remain separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-11-02"
@@ -966,7 +966,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Adrian Buss",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -980,7 +980,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Adrian Buss",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Existing or newly verified paper identity; no duplicate public addition.",
       "review_decision": "accounted_public_record",
       "public_id": "author-site-expanded-20261012-132",
@@ -1040,7 +1040,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Alejandro Lopez-Lira",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Individually read own page: this is a section heading, biographical sentence, or coauthor label rather than a paper title. Underlying real paper is already public.",
       "reviewed_on": "2026-11-09",
       "review_decision": "rejected_extraction"
@@ -1054,7 +1054,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Aleksandra Rzeźnik",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -1203,7 +1203,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Amani Moin",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Exact title matches a formal journal article in the saved publication corpus.",
       "review_decision": "excluded_published",
       "publication_doi": "10.1016/j.jfineco.2021.06.029",
@@ -1218,7 +1218,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "AMIYATOSH PURNANANDAM",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -1232,7 +1232,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Anastassia Fedyk",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Exact title matches a formal journal article in the saved publication corpus.",
       "review_decision": "excluded_published",
       "publication_doi": "10.1287/mnsc.2021.01780",
@@ -1291,7 +1291,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Andrew Ellul",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Exact title matches a formal journal article in the saved publication corpus.",
       "review_decision": "excluded_published",
       "publication_doi": "10.1287/mnsc.2023.4714",
@@ -1306,7 +1306,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Anisha Ghosh",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Section, navigation, author or link label is not a complete verified paper title. No public addition.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-19"
@@ -1320,7 +1320,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "ANKIT KALDA",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Exact title matches a formal journal article in the saved publication corpus.",
       "review_decision": "excluded_published",
       "publication_doi": "10.1287/mnsc.2023.04047",
@@ -1335,7 +1335,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "ANKIT KALDA",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Exact title matches a formal journal article in the saved publication corpus.",
       "review_decision": "excluded_published",
       "publication_doi": "10.1287/mnsc.2024.07233",
@@ -1379,7 +1379,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "BOONE BOWLES",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Individually linked this heading, status-only label or stable identifier to its full bounded public paper record; it is not an additional paper.",
       "review_decision": "accounted_public_record",
       "reviewed_on": "2026-11-16",
@@ -1394,7 +1394,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Carter Davis",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -1423,7 +1423,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Chotibhak Jotikasthira",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "author-site-20261012-004",
@@ -1497,7 +1497,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Cédric Huylebroek",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Individually linked this heading, status-only label or stable identifier to its full bounded public paper record; it is not an additional paper.",
       "review_decision": "accounted_public_record",
       "reviewed_on": "2026-11-16",
@@ -1557,7 +1557,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Dhruv Singal",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Exact title matches a formal journal article in the saved publication corpus.",
       "review_decision": "excluded_published",
       "publication_doi": "10.1093/rfs/hhae034",
@@ -1572,7 +1572,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Ding Luo",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "chenyang-035",
@@ -1587,7 +1587,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Ding Luo",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "weekly-20261102-6852aaabbfd956f1",
@@ -1602,7 +1602,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Ding Luo",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "weekly-20261102-7a13ecb74e045492",
@@ -1646,7 +1646,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Elin Molin",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Conference name, not paper title; the author links When Loss Strikes Twice to the Review of Finance publisher DOI10.1093/rof/rfag031. Do not admit a stale news R&R.",
       "review_decision": "excluded_not_paper_title",
       "reviewed_on": "2026-11-16"
@@ -1660,7 +1660,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Ella D.S. Patelli",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Individually linked this heading, status-only label or stable identifier to its full bounded public paper record; it is not an additional paper.",
       "review_decision": "accounted_public_record",
       "reviewed_on": "2026-11-16",
@@ -1675,7 +1675,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Emmanuel Yimfor",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -1689,7 +1689,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Emmanuel Yimfor",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "conference-492a5eceb066cef3",
@@ -1719,7 +1719,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Erik Lie",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Individually linked this heading, status-only label or stable identifier to its full bounded public paper record; it is not an additional paper.",
       "review_decision": "accounted_public_record",
       "reviewed_on": "2026-11-16",
@@ -1749,7 +1749,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "GREG BUCHAK",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Individually matched the complete title, authors and identity to the existing public record; citation year or truncated heading is not another paper.",
       "review_decision": "accounted_public_record",
       "reviewed_on": "2026-11-09",
@@ -1764,7 +1764,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Gregory Weitzner",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -1793,7 +1793,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Han Xia",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -1807,7 +1807,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Hong Zhang",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Existing or newly verified paper identity; no duplicate public addition.",
       "review_decision": "accounted_public_record",
       "public_id": "author-site-expanded-20261012-032",
@@ -1879,7 +1879,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Jason Zein",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "author-roster-20261014-314fb6ba3a6c",
@@ -1983,7 +1983,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Jing Lu",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Individually matched the complete primary record and paper identity to this existing public record. An old R&R report does not supersede its verified journal publication.",
       "review_decision": "excluded_published",
       "reviewed_on": "2026-11-09",
@@ -1998,7 +1998,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Jing Lu",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -2012,7 +2012,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Jing Lu",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Individually matched the complete primary record and paper identity to this existing public record. An old R&R report does not supersede its verified journal publication.",
       "review_decision": "excluded_published",
       "reviewed_on": "2026-11-09",
@@ -2057,7 +2057,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "JINYUAN ZHANG",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Existing or newly verified paper identity; no duplicate public addition.",
       "review_decision": "accounted_public_record",
       "public_id": "author-site-expanded-20261012-015",
@@ -2102,7 +2102,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "João Granja",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -2216,7 +2216,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Kristy A E Jansen",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Individually matched the complete title, authors and identity to the existing public record; citation year or truncated heading is not another paper.",
       "review_decision": "accounted_public_record",
       "reviewed_on": "2026-11-09",
@@ -2231,7 +2231,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Kristy A E Jansen",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Individually matched the complete title, authors and identity to the existing public record; citation year or truncated heading is not another paper.",
       "review_decision": "accounted_public_record",
       "reviewed_on": "2026-11-09",
@@ -2246,7 +2246,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Lezgin Ay",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Individually read current primary paragraph; numbering, year, coauthor suffix or minor title wording differs from the same existing record.",
       "review_decision": "accounted_public_record",
       "public_id": "author-site-expanded-20261012-073",
@@ -2261,7 +2261,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Louis Yang",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -2319,7 +2319,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Matthew Baron",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -2348,7 +2348,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Matthew Baron",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -2392,7 +2392,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Mehmet Ihsan Canayaz",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Section, navigation, author or link label is not a complete verified paper title. No public addition.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-19"
@@ -2421,7 +2421,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Xiongshi Li",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Exact title matches a formal journal article in the saved publication corpus.",
       "review_decision": "excluded_published",
       "publication_doi": "10.1016/j.jfineco.2024.103818",
@@ -2481,7 +2481,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "PETER KOUDIJS",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Individually linked this heading, status-only label or stable identifier to its full bounded public paper record; it is not an additional paper.",
       "review_decision": "accounted_public_record",
       "reviewed_on": "2026-11-16",
@@ -2525,7 +2525,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Ruizhe Jia",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -2569,7 +2569,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Siddharth Vij",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "author-site-expanded-20261012-002",
@@ -2614,7 +2614,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Steven C. Xiao",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "author-site-expanded-20261012-036",
@@ -2629,7 +2629,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "SÉBASTIEN PLANTE",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -2643,7 +2643,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Theis Ingerslev Jensen",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "author-site-expanded-20261012-085",
@@ -2673,7 +2673,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Thomas Ernst",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Existing or newly verified paper identity; no duplicate public addition.",
       "review_decision": "accounted_public_record",
       "public_id": "author-site-expanded-20261012-133",
@@ -2703,7 +2703,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Tim Liu",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Current source lists this paper under publications in Review of Corporate Finance Studies (2026); the JFE revision belongs to a different paper.",
       "review_decision": "excluded_status_or_scope",
       "reviewed_on": "2026-10-26"
@@ -2717,7 +2717,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Tobias Berg",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -2789,7 +2789,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Xiang Zheng",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -2848,7 +2848,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Alex Zhou",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -2862,7 +2862,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Xing Liu",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "This title has no own R&R; the RFS decision belongs to the preceding AI/insurance paper.",
       "review_decision": "excluded_status_or_scope",
       "public_id": "author-site-expanded-20261012-008",
@@ -2877,7 +2877,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Xing Liu",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "This title has no own R&R; the RFS decision belongs to the preceding AI/insurance paper.",
       "review_decision": "excluded_status_or_scope",
       "public_id": "author-site-expanded-20261012-008",
@@ -2907,7 +2907,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Xu Lu",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Decision label, not a title; neighbouring deposit/portfolio papers remain separate bounded records.",
       "review_decision": "excluded_not_paper_title",
       "reviewed_on": "2026-11-16"
@@ -2921,7 +2921,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Yajun Wang",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Individually linked this heading, status-only label or stable identifier to its full bounded public paper record; it is not an additional paper.",
       "review_decision": "accounted_public_record",
       "reviewed_on": "2026-11-16",
@@ -2936,7 +2936,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Yan Lu",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Heading, coauthor or navigation label is not a paper title. This excludes the extracted label only; underlying records and unresolved decisions remain separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-11-02"
@@ -2950,7 +2950,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Yan Lu",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Published in Journal of Financial Economics 122(3),607–624 (2016), DOI 10.1016/j.jfineco.2016.09.004.",
       "review_decision": "excluded_status_or_scope",
       "reviewed_on": "2026-10-19"
@@ -2964,7 +2964,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Yehuda Izhakian",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Heading, coauthor or navigation label is not a paper title. This excludes the extracted label only; underlying records and unresolved decisions remain separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-11-02"
@@ -2993,7 +2993,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Yuheng Wang",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Section, navigation, author or link label is not a complete verified paper title. No public addition.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-19"
@@ -3050,7 +3050,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Ziang Li",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Heading, coauthor or navigation label is not a paper title. This excludes the extracted label only; underlying records and unresolved decisions remain separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-11-02"
@@ -3064,7 +3064,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Zorka Simon",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Exact title matches a formal journal article in the saved publication corpus.",
       "review_decision": "excluded_published",
       "publication_doi": "10.1016/j.jfineco.2023.103777",
@@ -3108,7 +3108,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Alexia Gaudeul",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "The linked Fast then slow working paper is now Fast Then Slow: Choice Revisions Drive a Decline in the Attraction Effect, Management Science, DOI10.1287/mnsc.2023.4874, published online16 August2023. Publisher title and both authors verified; old narrative R&R is superseded.",
       "review_decision": "excluded_published",
       "reviewed_on": "2026-11-09"
@@ -3136,7 +3136,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Ambar La Forgia",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Section, navigation, author or link label is not a complete verified paper title. No public addition.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-19"
@@ -3150,7 +3150,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Andras Fulop",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -3178,7 +3178,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Caleb Kwon",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Heading, coauthor or navigation label is not a paper title. This excludes the extracted label only; underlying records and unresolved decisions remain separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-11-02"
@@ -3192,7 +3192,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Caleb Kwon",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -3206,7 +3206,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Caleb Kwon",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same exact SSRN4990089 as the existing paper; year suffix is not a new paper. Current own record says resubmitted after Reject and Resubmit, retained separately.",
       "reviewed_on": "2026-11-09",
       "review_decision": "accounted_public_record",
@@ -3221,7 +3221,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Chao Zhang",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Individually matched the complete title, authors and identity to the existing public record; citation year or truncated heading is not another paper.",
       "review_decision": "accounted_public_record",
       "reviewed_on": "2026-11-09",
@@ -3251,7 +3251,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Daniel Schaefer",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -3280,7 +3280,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "David Holtz",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -3309,7 +3309,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Federica Zeni",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "conference-129aa7c501e80601",
@@ -3339,7 +3339,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Hoa Briscoe-Tran",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "The bounded DEI flexibility item links directly to SSRN4536237. Exact SSRN/Crossref metadata and the author-deposited ECGI PDF confirm the complete title and sole author; no borrowed title/status. The distinct ESG inside-view item is accepted at MS and is not added as R&R.",
       "review_decision": "accounted_public_record",
       "public_id": "weekly-20261109-eeca8f1a0ffe2e4f",
@@ -3354,7 +3354,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Hoa Briscoe-Tran",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Current own linked ESG inside-view item says Accepted at Management Science. The later news item is an older R&R announcement for SSRN3987291, An Inside View of Corporate ESG Practices. Keep separate from the JFE DEI-flexibility paper.",
       "review_decision": "excluded_status_or_scope",
       "reviewed_on": "2026-11-09"
@@ -3368,7 +3368,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Jason Sandvik",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -3382,7 +3382,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Jason Sandvik",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Existing or newly verified paper identity; no duplicate public addition.",
       "review_decision": "accounted_public_record",
       "public_id": "conference-e32f6182958b66a1",
@@ -3397,7 +3397,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Jihwon Park",
-      "discovered_on": "2026-10-19",
+      "discovered_on": "2026-12-21",
       "review": "Heading, coauthor or navigation label is not a paper title. This excludes the extracted label only; underlying records and unresolved decisions remain separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-11-02"
@@ -3426,7 +3426,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Jiwoong Shin",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Exact title matches a formal journal article in the saved publication corpus.",
       "review_decision": "excluded_published",
       "publication_doi": "10.1287/mnsc.2024.05203",
@@ -3441,7 +3441,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Johnathan A. Loudis",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "weekly-20261026-30f2409e7fa84a83",
@@ -3456,7 +3456,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Joon Woo Bae",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Individually read current primary paragraph; numbering, year, coauthor suffix or minor title wording differs from the same existing record.",
       "review_decision": "accounted_public_record",
       "public_id": "author-roster-20261014-d6e2f46101de",
@@ -3514,7 +3514,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Lorenzo Pandolfi",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Panetti is in the fixed roster. His own working-paper record explicitly labels MS R&R and identifies both coauthors, old title and same updated APS.pdf. Current Acabbi page and PDF first page give current title; PDF explicitly names the earlier Financial Channels title. New title is preserved rather than old Crossref search text.",
       "review_decision": "accounted_public_record",
       "public_id": "weekly-20261109-430512c7472f74ed",
@@ -3529,7 +3529,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Manasvini Singh",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "author-roster-20261014-18cca65f1144",
@@ -3558,7 +3558,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Ming Yang",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -3572,7 +3572,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Morten Grindaker",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Individually read current primary paragraph; numbering, year, coauthor suffix or minor title wording differs from the same existing record.",
       "review_decision": "accounted_public_record",
       "public_id": "ms-97a200c8875e2ea5",
@@ -3602,7 +3602,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Övünç Yılmaz",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "weekly-20261102-bcd0201addde4b8b",
@@ -3617,7 +3617,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Pantelis Loupos",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -3691,7 +3691,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Philippe Blaettchen",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Individually linked this heading, status-only label or stable identifier to its full bounded public paper record; it is not an additional paper.",
       "review_decision": "accounted_public_record",
       "reviewed_on": "2026-11-16",
@@ -3735,7 +3735,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Ruichang Lu",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Exact title matches a formal journal article in the saved publication corpus.",
       "review_decision": "excluded_published",
       "publication_doi": "10.1287/mnsc.2020.3947",
@@ -3750,7 +3750,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Ruichang Lu",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Exact title matches a formal journal article in the saved publication corpus.",
       "review_decision": "excluded_published",
       "publication_doi": "10.1287/mnsc.2021.4098",
@@ -3779,7 +3779,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Shilin Yuan",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -3793,7 +3793,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Shreyas Sekar",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Section, navigation, author or link label is not a complete verified paper title. No public addition.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-19"
@@ -3837,7 +3837,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Trang Nguyen",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -3879,7 +3879,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Yichu Wang",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "weekly-20261019-c8993a68b7d01ede",
@@ -3894,7 +3894,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Zhuoqiong Chen",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -3920,7 +3920,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Aleksi Pitkäjärvi",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -4037,7 +4037,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Sharon Belenzon",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Exact title matches a formal journal article in the saved publication corpus.",
       "review_decision": "excluded_published",
       "publication_doi": "10.1287/mnsc.2021.4268",
@@ -4052,7 +4052,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Simone Marinesi",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -4080,7 +4080,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Zachary Owen",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -4092,7 +4092,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Jing Wang",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Existing or newly verified paper identity; no duplicate public addition.",
       "review_decision": "accounted_public_record",
       "public_id": "conference-c0d08c899af79950",
@@ -4107,7 +4107,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Jing Wang",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Existing or newly verified paper identity; no duplicate public addition.",
       "review_decision": "accounted_public_record",
       "public_id": "conference-c0d08c899af79950",
@@ -4136,7 +4136,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Christopher J. Chen",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "weekly-20261026-8056c10b2f2b3ddc",
@@ -4195,7 +4195,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Russell Golman",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Exact title matches a formal journal article in the saved publication corpus.",
       "review_decision": "excluded_published",
       "publication_doi": "10.1287/mnsc.2021.4244",
@@ -4224,7 +4224,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Sida Li",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "author-site-expanded-20261012-123",
@@ -4268,7 +4268,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Alberto Martin",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Exact title matches a formal journal article in the saved publication corpus.",
       "review_decision": "excluded_published",
       "publication_doi": "10.1287/mnsc.2020.01714",
@@ -4283,7 +4283,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Alberto Martin",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Official ECB author publication list and Crossref identify the newer Journal of Finance publication, Supranational Banking Supervision, Credit Supply, and Risk-Taking: European Evidence from Multi-Country Credit Registers, DOI10.1111/jofi.70091. Earlier four-author working title has since added Martina Jasova; old CREI R&R is superseded.",
       "review_decision": "excluded_published",
       "reviewed_on": "2026-11-09"
@@ -4297,7 +4297,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Alberto Martin",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Exact title matches a formal journal article in the saved publication corpus.",
       "review_decision": "excluded_published",
       "publication_doi": "10.1093/rfs/hhad013",
@@ -4327,7 +4327,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Benjamin Born",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Section, navigation, author or link label is not a complete verified paper title. No public addition.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-19"
@@ -4401,7 +4401,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Chuck Fang",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Existing or newly verified paper identity; no duplicate public addition.",
       "review_decision": "accounted_public_record",
       "public_id": "conference-ac202835f304e00a",
@@ -4416,7 +4416,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Clara Martinez-Toledano",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "The JF R&R belongs to the next title, House Price Cycles, Wealth Inequality and Portfolio Reshuffling, not Golden Visas and Real Estate Markets.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-11-09"
@@ -4430,7 +4430,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Claudio Rizzi",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "weekly-20261026-4f08a090d591276f",
@@ -4445,7 +4445,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Daniel Barth",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Complete own research record explicitly gives the full title, all authors and its own RFS R&R. Parser had mistaken the parenthetical former-title note for the title. SSRN3544181 matches identity and current complete title.",
       "review_decision": "accounted_public_record",
       "public_id": "weekly-20261109-b437e608fb1ae7c5",
@@ -4460,7 +4460,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Dexin Zhou",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -4474,7 +4474,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Dimitris Papanikolaou",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Heading, coauthor or navigation label is not a paper title. This excludes the extracted label only; underlying records and unresolved decisions remain separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-11-02"
@@ -4548,7 +4548,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Jamie Coen",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Current own bounded record explicitly says Accepted, Journal of Financial Economics. RFS R&R was borrowed from a neighboring paper; do not add this record as RFS R&R.",
       "review_decision": "excluded_status_or_scope",
       "reviewed_on": "2026-11-09"
@@ -4667,7 +4667,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Kyoung Jin Choi",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "conference-c6b579977a1508ed",
@@ -4712,7 +4712,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Mehmet I. Canayaz",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Section, navigation, author or link label is not a complete verified paper title. No public addition.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-19"
@@ -4726,7 +4726,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Minsuk Kwak",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Section, navigation, author or link label is not a complete verified paper title. No public addition.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-19"
@@ -4906,7 +4906,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Shashwat Alok",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -4935,7 +4935,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Sotirios Kokas",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Heading, coauthor or navigation label is not a paper title. This excludes the extracted label only; underlying records and unresolved decisions remain separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-11-02"
@@ -4949,7 +4949,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Sotirios Kokas",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "public_id": "author-roster-20261014-1e441ff05999",
@@ -4979,7 +4979,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Steve Irlbeck",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Individually read current primary paragraph; numbering, year, coauthor suffix or minor title wording differs from the same existing record.",
       "review_decision": "accounted_public_record",
       "public_id": "weekly-20261026-484a1184e12ed82c",
@@ -5054,7 +5054,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Wenchuan Zhao",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Individually read current primary paragraph; numbering, year, coauthor suffix or minor title wording differs from the same existing record.",
       "review_decision": "accounted_public_record",
       "public_id": "weekly-20261019-c1c4d52ec1176c87",
@@ -5185,7 +5185,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Haozhou Gong",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "author-roster-20261014-5de269cf1f6b",
@@ -5200,7 +5200,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Haozhou Gong",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "author-roster-20261014-5de269cf1f6b",
@@ -5260,7 +5260,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Ranmit Pantle",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Exact title matches a formal journal article in the saved publication corpus.",
       "review_decision": "excluded_published",
       "publication_doi": "10.1287/mnsc.2025.00761",
@@ -5275,7 +5275,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Serge Darolles",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -5527,7 +5527,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Kenneth R. Ahern",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Exact title matches a formal journal article in the saved publication corpus.",
       "review_decision": "excluded_published",
       "publication_doi": "10.1093/rof/rfag024",
@@ -5542,7 +5542,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Jeffrey Yang",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "The own revision is at Strategic Management Journal, outside the six tracked journals.",
       "review_decision": "excluded_status_or_scope",
       "reviewed_on": "2026-10-26"
@@ -5704,7 +5704,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Michael Boutros",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -5748,7 +5748,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Adam Blandin",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Heading, coauthor or navigation label is not a paper title. This excludes the extracted label only; underlying records and unresolved decisions remain separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-11-02"
@@ -5792,7 +5792,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Jiakai Chen",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -5806,7 +5806,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Miguel Angel Carpio",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Heading, coauthor or navigation label is not a paper title. This excludes the extracted label only; underlying records and unresolved decisions remain separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-11-02"
@@ -5820,7 +5820,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Melissa A. Martin",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Navigation, section, date or author label is not a complete paper title. The surrounding real record remains separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-10-26"
@@ -6527,7 +6527,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Daniel Neuhann",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "rr-2",
@@ -6542,7 +6542,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Sascha Steffen",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Heading, coauthor or navigation label is not a paper title. This excludes the extracted label only; underlying records and unresolved decisions remain separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-11-02"
@@ -6571,7 +6571,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "CIRIL BOSCH‐ROSA",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Same individually verified title, alias or stable paper identifier. Keep one record and preserve any newer acceptance/publication.",
       "review_decision": "accounted_public_record",
       "public_id": "ms-cdc3957d62b582bd",
@@ -6706,7 +6706,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Dexin Zhou",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Heading, coauthor or navigation label is not a paper title. This excludes the extracted label only; underlying records and unresolved decisions remain separately reviewable.",
       "review_decision": "rejected_extraction",
       "reviewed_on": "2026-11-02"
@@ -6720,7 +6720,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Dimitris Papanikolaou",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Individually read own page: this is a section heading, biographical sentence, or coauthor label rather than a paper title. Underlying real paper is already public.",
       "reviewed_on": "2026-11-09",
       "review_decision": "rejected_extraction"
@@ -6773,7 +6773,7 @@
       "public_id": "conference-ff61e2d9a9a6ff16",
       "proposed_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3639693",
       "retained_url": "https://ssrn.com/abstract_id=3639693",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
     },
     {
@@ -6798,7 +6798,7 @@
       "public_id": "weekly-20261102-db8788d7775c2944",
       "proposed_url": "https://drive.google.com/open?id=0Bz9vO1qp2OywYk45aVJpWVF6SUE",
       "retained_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2593492",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
     },
     {
@@ -6818,7 +6818,7 @@
       "public_id": "weekly-20261102-99a6b3dc6f3b5655",
       "proposed_url": "https://dx.doi.org/10.2139/ssrn.4629415",
       "retained_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4629415",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
     },
     {
@@ -7406,7 +7406,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Jan Keil",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Section heading. The underlying BNPL paper is already public at Review of Finance; not an additional paper.",
       "review_decision": "accounted_public_record",
       "public_id": "weekly-20261102-99a6b3dc6f3b5655",
@@ -7481,7 +7481,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Renping Li",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Award label is not a title; independently read the complete solo-authored municipal-finance paper and its explicit JF R&R.",
       "review_decision": "accounted_public_record",
       "public_id": "weekly-20261116-51317d542fee2acb",
@@ -7541,7 +7541,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Kosuke Uetake",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "A section heading for inactive projects, not a title.",
       "review_decision": "excluded_not_paper_title",
       "reviewed_on": "2026-11-16"
@@ -7657,7 +7657,7 @@
       "public_id": "weekly-20261026-097eab249de0abf5",
       "proposed_url": "https://drive.google.com/file/d/1Kx1zk6evOKxqyE1Whic51a0A9FPvzD8-/view?usp=sharing",
       "retained_url": "https://drive.google.com/file/d/1FN0U5Uc1nhf6LUDWIOW645Hd-zpzhP0m/view?usp=sharing",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
     },
     {
@@ -8683,7 +8683,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Christophe Pérignon",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -8693,7 +8693,7 @@
       "public_id": "conference-d68462aca0f06f86",
       "proposed_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4265161",
       "retained_url": "https://cooperhowes.github.io/Research/BHW_2025.pdf",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
     },
     {
@@ -8705,7 +8705,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Dmitriy Muravyev",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -8717,7 +8717,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Giuseppe Pratobevera",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -8729,7 +8729,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Janet Gao",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -8753,7 +8753,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Paul Beaumont",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -8763,7 +8763,7 @@
       "public_id": "ms-94e8e7d3b586f1a6",
       "proposed_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4389890",
       "retained_url": "https://quentinvandeweyer.com/papers/defi_lending_sep2026.pdf",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
     },
     {
@@ -8775,7 +8775,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Alessandro Scopelliti",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -8785,7 +8785,7 @@
       "public_id": "weekly-20261019-481134fa6b90ffd0",
       "proposed_url": "https://ssrn.com/abstract=5276596",
       "retained_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5276596",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
     },
     {
@@ -8797,7 +8797,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Alexandre Garel",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -8809,7 +8809,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "BEN MATTHIES",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -8821,7 +8821,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "BOONE BOWLES",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -8831,7 +8831,7 @@
       "public_id": "author-roster-20261014-ecebb12e1d0a",
       "proposed_url": "https://dx.doi.org/10.2139/ssrn.4522039",
       "retained_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4522039",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
     },
     {
@@ -8843,7 +8843,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Christopher Polk",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -8853,7 +8853,7 @@
       "public_id": "ms-cdc3957d62b582bd",
       "proposed_url": "https://papers.boschrosa.com/ExpectedError.pdf",
       "retained_url": "http://papers.boschrosa.com/ExpectedError.pdf",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
     },
     {
@@ -8865,7 +8865,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Constantine Yannelis",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -8887,7 +8887,7 @@
       "public_id": "weekly-20261026-f12e022410336059",
       "proposed_url": "https://bowen.finance/research/patent-disclosure/",
       "retained_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5761306",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
     },
     {
@@ -8909,7 +8909,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Julian Terstegge",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -8921,7 +8921,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Peter N. Dixon",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -8933,7 +8933,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Arzu Isik",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -8945,7 +8945,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Arzu Isik",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -8957,7 +8957,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Matthijs Korevaar",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -8969,7 +8969,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Mo Pourmohammadi",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -8979,7 +8979,7 @@
       "public_id": "excel-20261127-c2d6490d3280eedc",
       "proposed_url": "https://papers.ssrn.com/abstract_id=6552838",
       "retained_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6552838",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
     },
     {
@@ -8991,7 +8991,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Xian Gu",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9003,7 +9003,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Xiang Zheng",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9015,7 +9015,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Yuanzhen Lyu",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9027,7 +9027,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Kornelia Fabisik",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9037,7 +9037,7 @@
       "public_id": "author-roster-20261014-dd31c866fb80",
       "proposed_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3722087",
       "retained_url": "https://doi.org/10.67929/ecgi-fin-708-2020",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
     },
     {
@@ -9059,7 +9059,7 @@
       "public_id": "management-rr-e1f0e3ab40ee40ca41",
       "proposed_url": "https://ssrn.com/abstract=4453463",
       "retained_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4453463",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
     },
     {
@@ -9069,7 +9069,7 @@
       "public_id": "ms-d2e8dd1d5d7179fd",
       "proposed_url": "https://shohinikundu.github.io/files/papers/Jiang_Kundu_Xu_Monitoring_with_Small_Stakes.pdf",
       "retained_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4271851",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
     },
     {
@@ -9079,7 +9079,7 @@
       "public_id": "excel-20261127-7ea29419995d6846",
       "proposed_url": "https://shohinikundu.github.io/files/papers/Cetorelli_Kundu_Regulatory_Arbitrage_within_the_Firm.pdf",
       "retained_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6814642",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
     },
     {
@@ -9089,7 +9089,7 @@
       "public_id": "ms-97a200c8875e2ea5",
       "proposed_url": "https://www.dropbox.com/scl/fi/rctv4p4d32i8ic44ahu4y/GKR2022.pdf?rlkey=04o72k67zf5w9k8rquznpmgz3&e=1&dl=0",
       "retained_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3987495",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
     },
     {
@@ -9101,7 +9101,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Musa Subasi",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9111,7 +9111,7 @@
       "public_id": "weekly-20261102-56fea6b84bbeefa6",
       "proposed_url": "https://www.peixuanyuan.com/project/indmom/",
       "retained_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6371558",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
     },
     {
@@ -9123,7 +9123,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Yichu Wang",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9135,7 +9135,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Zhuoqiong Chen",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9145,7 +9145,7 @@
       "public_id": "weekly-20261019-cdd62c5b59adc8f0",
       "proposed_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5208163",
       "retained_url": "https://drive.google.com/file/d/1pKJ5p-z87hzIFoNtLGOReteor4UuO6nC/view?usp=sharing",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
     },
     {
@@ -9157,7 +9157,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Claudio Rizzi",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9167,7 +9167,7 @@
       "public_id": "weekly-20261116-64d59e80c148b0c2",
       "proposed_url": "https://papers.ssrn.com/abstract=5174254",
       "retained_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5174254",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
     },
     {
@@ -9179,7 +9179,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Cristina Tello-Trillo",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9191,7 +9191,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "David Xiaoyu Xu",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9213,7 +9213,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Petra Sinagl",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9225,7 +9225,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Petra Sinagl",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9237,7 +9237,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Sean Higgins",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9249,7 +9249,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Songrun He",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9261,7 +9261,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Will Cong",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9273,7 +9273,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "John J. Horton",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9283,7 +9283,7 @@
       "public_id": "personal-b0d1fcc9d2379a60",
       "proposed_url": "https://john-joseph-horton.com/papers/generative-ai-and-labor-market-matching-efficiency/index.html",
       "retained_url": "https://emmawiles.github.io/storage/jobot.pdf",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
     },
     {
@@ -9295,7 +9295,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Melissa A. Martin",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9305,7 +9305,7 @@
       "public_id": "author-roster-20261014-b727404c3c33",
       "proposed_url": "https://www.dropbox.com/scl/fi/jq65ii570nfsnklt380nj/Navigating-Moral-Trade-Offs.pdf?rlkey=6lf1m924c6ae24aqpxcf6v452&st=cibkgo0e&dl=0",
       "retained_url": "https://drive.google.com/file/d/1GgPBXJjtHuYeV9aH3tZnLiDhkm4WECAu/view?usp=sharing",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
     },
     {
@@ -9317,7 +9317,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Sebastian Hillenbrand",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9329,7 +9329,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Jason Sandvik",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9341,7 +9341,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Jason Sandvik",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9353,7 +9353,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Jesse Davis",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9365,7 +9365,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Jesse Davis",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9377,7 +9377,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "John J. Horton",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9389,7 +9389,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Joshua T White",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9401,7 +9401,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Kenneth R. Ahern",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9413,7 +9413,7 @@
       "status": "Reject & Resubmit",
       "kind": "paper",
       "source_author": "Kosuke Uetake",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9425,7 +9425,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Kristy A E Jansen",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9437,7 +9437,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Sharique Hasan",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9449,7 +9449,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Tetyana Balyuk",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9461,7 +9461,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Thomas Ernst",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9473,7 +9473,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Sanket Korgaonkar",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9485,7 +9485,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Sanket Korgaonkar",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9497,7 +9497,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Aizhan Anarkulova",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9509,7 +9509,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Alessandro Scopelliti",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9521,7 +9521,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Jacopo Ponticelli",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9531,7 +9531,7 @@
       "public_id": "author-roster-20261014-e5356a12d25d",
       "proposed_url": "https://jacopoponticelli.com/papers/Ponticelli_21_Biodiversity.pdf",
       "retained_url": "https://doi.org/10.3386/w32743",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
     },
     {
@@ -9553,7 +9553,7 @@
       "public_id": "weekly-20261214-29ab11480beca2d6fa",
       "proposed_url": "https://drive.google.com/file/d/172cSakP0-vnWn6om7-1vQBFVFSTx5M9F/view?usp=sharing",
       "retained_url": "https://www.qmul.ac.uk/sef/research/workingpapers/2023/items-/969.html",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
     },
     {
@@ -9589,7 +9589,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Alexandre de Cornière",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9601,7 +9601,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Ai Jun Hou",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9613,7 +9613,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Ai Jun Hou",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9625,7 +9625,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Ai Jun Hou",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9637,7 +9637,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Brian Zhu",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9649,7 +9649,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Brian Zhu",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9661,7 +9661,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Kyoung Jin Choi",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9673,7 +9673,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Zhiguo He",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9685,7 +9685,7 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Zijie Wang",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     },
     {
@@ -9695,7 +9695,7 @@
       "public_id": "weekly-20261214-c0e80f1a6c01ae070e",
       "proposed_url": "https://www.chenminhao.com/working-paper/Fish-ban",
       "retained_url": "https://www.nber.org/papers/w35535",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
       "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
     },
     {
@@ -9707,7 +9707,77 @@
       "status": "R&R",
       "kind": "paper",
       "source_author": "Kyoung Jin Choi",
-      "discovered_on": "2026-12-15",
+      "discovered_on": "2026-12-21",
+      "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
+    },
+    {
+      "title": "Public Forecasts, Internal Projections, and Corporate Financial Policy",
+      "journal": "RF",
+      "paper_url": "https://ssrn.com/abstract=3592103",
+      "evidence_url": "https://www.bencharoenwong.info/research/",
+      "evidence_excerpt": "R&R, Review of Finance",
+      "status": "R&R",
+      "kind": "paper",
+      "source_author": "Ben Charoenwong",
+      "discovered_on": "2026-12-21",
+      "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
+    },
+    {
+      "title": "From From Distressed Firms to Zombies: The Role of Banks and Nonbank",
+      "journal": "MS",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4065886",
+      "evidence_url": "https://sites.google.com/site/minoiucamelia/home/working-papers",
+      "evidence_excerpt": "R&R, Management Science",
+      "status": "R&R",
+      "kind": "paper",
+      "source_author": "Camelia Minoiu",
+      "discovered_on": "2026-12-21",
+      "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
+    },
+    {
+      "title": "Social Media and Stock Market Investments",
+      "journal": "JFQA",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4557783",
+      "evidence_url": "https://yuanyuanpan-nus.github.io/",
+      "evidence_excerpt": "Revise and Resubmit, Journal of Financial and Quantitative Analysis",
+      "status": "R&R",
+      "kind": "paper",
+      "source_author": "Yuanyuan Pan",
+      "discovered_on": "2026-12-21",
+      "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
+    },
+    {
+      "title": "Current Working Papers",
+      "journal": "MS",
+      "paper_url": "",
+      "evidence_url": "https://egemeneren.net/",
+      "evidence_excerpt": "Revise & Resubmit, Management Science",
+      "status": "R&R",
+      "kind": "paper",
+      "source_author": "Egemen Eren",
+      "discovered_on": "2026-12-21",
+      "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
+    },
+    {
+      "kind": "paper_link",
+      "title": "Money Market Funds and the Pricing of Near-Money Assets",
+      "url": "https://egemeneren.net/",
+      "public_id": "ms-3868b9a68913d39e",
+      "proposed_url": "https://egemeneren.net/files/mmf_doerreren_202510.pdf",
+      "retained_url": "https://egemeneren.net/wp-content/uploads/2025/10/mmf_doerreren_202510.pdf",
+      "discovered_on": "2026-12-21",
+      "review": "Verify paper identity before replacing an existing paper URL; a neighbouring or coauthor anchor is insufficient."
+    },
+    {
+      "title": "Rematching with Contracts under Labor Mobility Restrictions",
+      "journal": "MS",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4781912",
+      "evidence_url": "https://sites.bc.edu/utku-unver/",
+      "evidence_excerpt": "R&R, Management Science",
+      "status": "R&R",
+      "kind": "paper",
+      "source_author": "M. Utku Ünver",
+      "discovered_on": "2026-12-21",
       "review": "Confirm title, authors, strict revise-and-resubmit wording and no newer publication/acceptance."
     }
   ]
