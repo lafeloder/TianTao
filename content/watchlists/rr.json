@@ -54309,6 +54309,2511 @@
       "last_verified": "2026-12-21",
       "last_attempted": "2026-12-21",
       "last_checked_at": "2026-12-21T11:34:24.219373+00:00"
+    },
+    {
+      "id": "dual-b09f28be940cf4b9c2b2",
+      "canonical_paper_id": "dual-b09f28be940cf4b9c2b2",
+      "title": "Demand Propagation Through Traded Risk Factors",
+      "authors": [
+        "Yu An",
+        "Amy Wang Huber"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JFE",
+      "journal_name": "Journal of Financial Economics",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "R&R"
+      ],
+      "decision_text": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.amywanghuber.com/",
+      "evidence_excerpt": "Demand Propagation Through Traded Risk Factors with Yu An R&R at The Journal of Financial Economics",
+      "source_urls": [
+        "https://www.amywanghuber.com/",
+        "https://sites.google.com/view/yu-an"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T09:06:18.839998+00:00",
+      "applicable_views": [
+        "finance"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.amywanghuber.com/",
+          "source_accessed_at": "2026-12-21T09:06:18.839998+00:00",
+          "status": "R&R",
+          "journal": "JFE",
+          "decision_text": "R&R"
+        },
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://sites.google.com/view/yu-an",
+          "source_accessed_at": "2026-12-21T09:27:05.798604+00:00",
+          "status": "R&R",
+          "journal": "JFE",
+          "decision_text": "R&R"
+        }
+      ]
+    },
+    {
+      "id": "dual-4aef4a2948534a824530",
+      "canonical_paper_id": "dual-4aef4a2948534a824530",
+      "title": "Bank Ownership as a Political Instrument: Evidence from Chinese Local Governments",
+      "authors": [
+        "Naide Ye",
+        "Yichen Wang"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "RF",
+      "journal_name": "Review of Finance",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "R&R"
+      ],
+      "decision_text": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/view/naideye/home",
+      "evidence_excerpt": "Bank Ownership as a Political Instrument: Evidence from Chinese Local Governments , Joint with Yichen Wang R&R at Review of Finance",
+      "source_urls": [
+        "https://sites.google.com/view/naideye/home"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T09:19:14.531737+00:00",
+      "applicable_views": [
+        "finance"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://sites.google.com/view/naideye/home",
+          "source_accessed_at": "2026-12-21T09:19:14.531737+00:00",
+          "status": "R&R",
+          "journal": "RF",
+          "decision_text": "R&R"
+        }
+      ]
+    },
+    {
+      "id": "dual-bb222ba42439f2db32e2",
+      "canonical_paper_id": "dual-bb222ba42439f2db32e2",
+      "title": "The SOFR Premium in Nonbank Loans",
+      "authors": [
+        "Yun-Soo Kim"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JFQA",
+      "journal_name": "Journal of Financial and Quantitative Analysis",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise & Resubmit"
+      ],
+      "decision_text": "Revise & Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/view/yunsookim/%ED%99%88",
+      "evidence_excerpt": "The SOFR Premium in Nonbank Loans (Job Market Paper) Revise & Resubmit, Journal of Financial and Quantitative Analysis",
+      "source_urls": [
+        "https://sites.google.com/view/yunsookim/%ED%99%88"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T09:27:14.684962+00:00",
+      "applicable_views": [
+        "finance"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://sites.google.com/view/yunsookim/%ED%99%88",
+          "source_accessed_at": "2026-12-21T09:27:14.684962+00:00",
+          "status": "R&R",
+          "journal": "JFQA",
+          "decision_text": "Revise & Resubmit"
+        }
+      ]
+    },
+    {
+      "id": "dual-24a7547458d30b05a759",
+      "canonical_paper_id": "dual-24a7547458d30b05a759",
+      "title": "Are Women More Exposed to Firm Shocks?",
+      "authors": [
+        "Ramin Baghai",
+        "Rui Silva",
+        "Margarida Soares"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JFE",
+      "journal_name": "Journal of Financial Economics",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise and Resubmit",
+        "revise & resubmit"
+      ],
+      "decision_text": "Revise and Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/view/margaridasoares",
+      "evidence_excerpt": "Are Women More Exposed To Firm Shocks? with Ramin Baghai and Rui Silva Revise and Resubmit, Journal of Financial Economics",
+      "source_urls": [
+        "https://sites.google.com/view/margaridasoares",
+        "https://sites.google.com/site/raminbaghai/research"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T09:29:30.724802+00:00",
+      "applicable_views": [
+        "finance"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://sites.google.com/view/margaridasoares",
+          "source_accessed_at": "2026-12-21T09:29:30.724802+00:00",
+          "status": "R&R",
+          "journal": "JFE",
+          "decision_text": "Revise and Resubmit"
+        },
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://sites.google.com/site/raminbaghai/research",
+          "source_accessed_at": "2026-12-21T10:42:06.474848+00:00",
+          "status": "R&R",
+          "journal": "JFE",
+          "decision_text": "revise & resubmit"
+        }
+      ]
+    },
+    {
+      "id": "dual-cbd4808b4ab2137f49cf",
+      "canonical_paper_id": "dual-cbd4808b4ab2137f49cf",
+      "title": "Wars, Threats, and the Sovereign Bond Market",
+      "authors": [
+        "Jonathan Federle",
+        "Robin Greenwood",
+        "Josefin Meyer",
+        "Carmen Reinhart",
+        "Christoph Trebesch"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "RFS",
+      "journal_name": "The Review of Financial Studies",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise & Resubmit"
+      ],
+      "decision_text": "Revise & Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/view/jonathanfederle/start",
+      "evidence_excerpt": "Wars, Threats, and the Sovereign Bond Market (with Robin Greenwood, Josefin Meyer, Carmen Reinhart, and Christoph Trebesch ) Revise & Resubmit at the Review of Financial Studies",
+      "source_urls": [
+        "https://sites.google.com/view/jonathanfederle/start"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T09:39:47.383580+00:00",
+      "applicable_views": [
+        "finance"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://sites.google.com/view/jonathanfederle/start",
+          "source_accessed_at": "2026-12-21T09:39:47.383580+00:00",
+          "status": "R&R",
+          "journal": "RFS",
+          "decision_text": "Revise & Resubmit"
+        }
+      ]
+    },
+    {
+      "id": "dual-c0baa763f54689d135e8",
+      "canonical_paper_id": "dual-c0baa763f54689d135e8",
+      "title": "Better Together: Quantifying the Benefits of AI-Assisted Recruitment",
+      "authors": [
+        "Ada Aka",
+        "Emil Palikot",
+        "Ali Ansari",
+        "Nima Yazdani"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise & Resubmit"
+      ],
+      "decision_text": "Revise & Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.emilpalikot.com/resume_academic.pdf",
+      "evidence_excerpt": "Better Together: Quantifying the Benefits of AI-Assisted Recruitment with Ada Aka, Ali Ansari, Nima Yazdani · 2025 · Revise & Resubmit, Management Science",
+      "source_urls": [
+        "https://www.emilpalikot.com/resume_academic.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T01:28:34.271070+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.emilpalikot.com/resume_academic.pdf",
+          "source_accessed_at": "2026-12-24T01:28:34.271070+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Revise & Resubmit"
+        }
+      ]
+    },
+    {
+      "id": "dual-afc8ff314f5e5cb67972",
+      "canonical_paper_id": "dual-afc8ff314f5e5cb67972",
+      "title": "Mass of Bids at Reserve",
+      "authors": [
+        "Miguel Alcobendas",
+        "Robert Zeithammer"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "R&R"
+      ],
+      "decision_text": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://maalcobendas.weebly.com/uploads/2/2/5/7/22573890/cv_alcobendas_2026_09_11.pdf",
+      "evidence_excerpt": "Mass of Bids at Reserve” with Robert Zeithammer (2024). R&R at Management Science",
+      "source_urls": [
+        "https://maalcobendas.weebly.com/uploads/2/2/5/7/22573890/cv_alcobendas_2026_09_11.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T01:28:36.539644+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://maalcobendas.weebly.com/uploads/2/2/5/7/22573890/cv_alcobendas_2026_09_11.pdf",
+          "source_accessed_at": "2026-12-24T01:28:36.539644+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "R&R"
+        }
+      ]
+    },
+    {
+      "id": "dual-d8cafd15d871f2fe3c94",
+      "canonical_paper_id": "dual-d8cafd15d871f2fe3c94",
+      "title": "Can Explanations Improve Recommendations? Evidence from Prediction-Informed Explanations",
+      "authors": [
+        "Yuyan Wang",
+        "Pan Li",
+        "Minmin Chen"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "R&R"
+      ],
+      "decision_text": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://docs.google.com/document/d/1oAIDHoeJVn92wb1Fll7_nKCHfUsmwndlmM3TrUsyrwg/export?format=pdf",
+      "evidence_excerpt": "Can Explanations Improve Recommendations? Evidence from Prediction-Informed Explanations. ○ R&R at Management Science",
+      "source_urls": [
+        "https://docs.google.com/document/d/1oAIDHoeJVn92wb1Fll7_nKCHfUsmwndlmM3TrUsyrwg/export?format=pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T01:30:00.698558+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://docs.google.com/document/d/1oAIDHoeJVn92wb1Fll7_nKCHfUsmwndlmM3TrUsyrwg/export?format=pdf",
+          "source_accessed_at": "2026-12-24T01:30:00.698558+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "R&R"
+        }
+      ]
+    },
+    {
+      "id": "dual-e8f491d1b5f7bd79e20c",
+      "canonical_paper_id": "dual-e8f491d1b5f7bd79e20c",
+      "title": "Beyond Black-Box: Structuring Landing Page Recommender Systems Using Predicted Intents",
+      "authors": [
+        "Yuyan Wang",
+        "Cheenar Banerjee",
+        "Samer Chucri",
+        "Minmin Chen"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "R&R"
+      ],
+      "decision_text": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://docs.google.com/document/d/1oAIDHoeJVn92wb1Fll7_nKCHfUsmwndlmM3TrUsyrwg/export?format=pdf",
+      "evidence_excerpt": "Beyond black-box: Structuring Landing Page Recommender Systems Using Predicted Intents. ○ R&R at Management Science",
+      "source_urls": [
+        "https://docs.google.com/document/d/1oAIDHoeJVn92wb1Fll7_nKCHfUsmwndlmM3TrUsyrwg/export?format=pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T01:30:00.698558+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://docs.google.com/document/d/1oAIDHoeJVn92wb1Fll7_nKCHfUsmwndlmM3TrUsyrwg/export?format=pdf",
+          "source_accessed_at": "2026-12-24T01:30:00.698558+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "R&R"
+        }
+      ]
+    },
+    {
+      "id": "dual-a0d85dc1aa08ddb25b14",
+      "canonical_paper_id": "dual-a0d85dc1aa08ddb25b14",
+      "title": "How does online shopping affect offline price sensitivity?",
+      "authors": [
+        "Shirsho Biswas",
+        "Hema Yoganarasimhan",
+        "Haonan Zhang"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise and Resubmit",
+        "Major Revision"
+      ],
+      "decision_text": "Revise and Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://faculty.washington.edu/shirsho/wordpress/wp-content/uploads/2026/11/Biswas_CV.pdf",
+      "evidence_excerpt": "How does online shopping affect offline price sensitivity?” (SSRN Link). Revise and Resubmit at Management Science",
+      "source_urls": [
+        "https://faculty.washington.edu/shirsho/wordpress/wp-content/uploads/2026/11/Biswas_CV.pdf",
+        "http://faculty.washington.edu/shirsho/wordpress/wp-content/uploads/2026/11/Biswas_CV.pdf",
+        "https://haonanzhang-vv.github.io/PubList/"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T01:32:22.332085+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "http://faculty.washington.edu/shirsho/wordpress/wp-content/uploads/2026/11/Biswas_CV.pdf",
+          "source_accessed_at": "2026-12-24T01:32:22.332085+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Revise and Resubmit"
+        },
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://haonanzhang-vv.github.io/PubList/",
+          "source_accessed_at": "2026-12-24T01:35:30.251379+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Major Revision"
+        }
+      ]
+    },
+    {
+      "id": "dual-d3b900a64e08a026278e",
+      "canonical_paper_id": "dual-d3b900a64e08a026278e",
+      "title": "The Dynamics of Retail Oligopoly",
+      "authors": [
+        "James C. Reeder III",
+        "Guang Zeng",
+        "Arie Beresteanu",
+        "Paul B. Ellickson",
+        "Sanjog Misra"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "R&R",
+        "Major Revision"
+      ],
+      "decision_text": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://img1.wsimg.com/blobby/go/c5606d45-da80-41a3-abbf-73e32845a319/downloads/2ec9c952-fa6e-4372-8802-ec4f176238ca/JCR_CV.pdf?ver=1786281822136",
+      "evidence_excerpt": "The Dynamics of Retail Oligopoly” with Arie Beresteanu, Paul Ellickson, Sanjog Misra, and Guang Zeng (Major Revision at Management Science",
+      "source_urls": [
+        "https://img1.wsimg.com/blobby/go/c5606d45-da80-41a3-abbf-73e32845a319/downloads/2ec9c952-fa6e-4372-8802-ec4f176238ca/JCR_CV.pdf?ver=1786281822136",
+        "http://paulellickson.com/vita.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T01:32:42.699030+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "http://paulellickson.com/vita.pdf",
+          "source_accessed_at": "2026-12-24T01:32:42.699030+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "R&R"
+        },
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://img1.wsimg.com/blobby/go/c5606d45-da80-41a3-abbf-73e32845a319/downloads/2ec9c952-fa6e-4372-8802-ec4f176238ca/JCR_CV.pdf?ver=1786281822136",
+          "source_accessed_at": "2026-12-24T01:44:49.098053+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Major Revision"
+        }
+      ]
+    },
+    {
+      "id": "dual-f132618d9c5f6881d1f3",
+      "canonical_paper_id": "dual-f132618d9c5f6881d1f3",
+      "title": "Belief decomposition: A mechanism for collective inference",
+      "authors": [
+        "John P. McCoy",
+        "Drazen Prelec"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise and resubmit"
+      ],
+      "decision_text": "Revise and resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://jpmccoy.com/cv_mccoy_Dec26.pdf",
+      "evidence_excerpt": "Belief decomposition: A mechanism for collective inference. Revise and resubmit at Management Science",
+      "source_urls": [
+        "https://jpmccoy.com/cv_mccoy_Dec26.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T01:33:09.762315+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://jpmccoy.com/cv_mccoy_Dec26.pdf",
+          "source_accessed_at": "2026-12-24T01:33:09.762315+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Revise and resubmit"
+        }
+      ]
+    },
+    {
+      "id": "dual-4d4128aca747f466b8fe",
+      "canonical_paper_id": "dual-4d4128aca747f466b8fe",
+      "title": "The Effect of Portability Regulation on Piracy: Evidence from a Natural Experiment",
+      "authors": [
+        "Koushyar Rajavi",
+        "Shijie Lu",
+        "Sina Golara",
+        "D. J. Wu"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "R&R"
+      ],
+      "decision_text": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.scheller.gatech.edu/directory/faculty/rajavi/rajavi_vita.pdf",
+      "evidence_excerpt": "The Effect of Portability Regulation on Piracy: Evidence from a Natural Experiment,” R&R at Management Science",
+      "source_urls": [
+        "https://www.scheller.gatech.edu/directory/faculty/rajavi/rajavi_vita.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T01:35:00.954566+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.scheller.gatech.edu/directory/faculty/rajavi/rajavi_vita.pdf",
+          "source_accessed_at": "2026-12-24T01:35:00.954566+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "R&R"
+        }
+      ]
+    },
+    {
+      "id": "dual-7578a04f05da1c7f45dd",
+      "canonical_paper_id": "dual-7578a04f05da1c7f45dd",
+      "title": "Social Distancing, Internet Access and Inequality",
+      "authors": [
+        "Lesley Chiou",
+        "Catherine Tucker"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise and Resubmit"
+      ],
+      "decision_text": "Revise and Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://mitsloan.mit.edu/shared/ods/documents/?doc=1&DocumentID=14581",
+      "evidence_excerpt": "Social Distancing, Internet Access and Inequality’ with Lesley Chiou. Revise and Resubmit at Management Science",
+      "source_urls": [
+        "https://mitsloan.mit.edu/shared/ods/documents/?doc=1&DocumentID=14581"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T01:39:47.916744+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://mitsloan.mit.edu/shared/ods/documents/?doc=1&DocumentID=14581",
+          "source_accessed_at": "2026-12-24T01:39:47.916744+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Revise and Resubmit"
+        }
+      ]
+    },
+    {
+      "id": "dual-db4f4016f33d888ac349",
+      "canonical_paper_id": "dual-db4f4016f33d888ac349",
+      "title": "Privacy Regulation and Ad-Tech Consolidation",
+      "authors": [
+        "Rozhina Ghanavi",
+        "Sepideh Hosseini",
+        "Catherine Tucker"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise and Resubmit"
+      ],
+      "decision_text": "Revise and Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://mitsloan.mit.edu/shared/ods/documents/?doc=1&DocumentID=14581",
+      "evidence_excerpt": "Privacy Regulation and Ad-Tech Consolidation’ with Rozhina Ghanavi and Sepideh Hosseini. Revise and Resubmit at Management Science",
+      "source_urls": [
+        "https://mitsloan.mit.edu/shared/ods/documents/?doc=1&DocumentID=14581"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T01:39:47.916744+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://mitsloan.mit.edu/shared/ods/documents/?doc=1&DocumentID=14581",
+          "source_accessed_at": "2026-12-24T01:39:47.916744+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Revise and Resubmit"
+        }
+      ]
+    },
+    {
+      "id": "dual-3e1fb9396255df1db79c",
+      "canonical_paper_id": "dual-3e1fb9396255df1db79c",
+      "title": "Pension and Entrepreneurship: Evidence from Sweden’s Transition from Defined Benefit to Defined Contribution",
+      "authors": [
+        "Di Cui",
+        "Mingfa Ding",
+        "Yikai Han",
+        "Ai Jun Hou",
+        "Xiaoyang Li"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JFQA",
+      "journal_name": "Journal of Financial and Quantitative Analysis",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise & Resubmit"
+      ],
+      "decision_text": "Revise & Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://daisyaijun.com/",
+      "evidence_excerpt": "Pension and Entrepreneurship: Evidence from Sweden’s Transition from Defined Benefit to Defined Contribution (with Di Cui , Mingfa Ding , Yikai Han and Xiaoyang Li ). Revise & Resubmit, Journal of Financial and Quantitative Analysis",
+      "source_urls": [
+        "https://daisyaijun.com/"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T09:06:04.017259+00:00",
+      "applicable_views": [
+        "finance"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://daisyaijun.com/",
+          "source_accessed_at": "2026-12-21T09:06:04.017259+00:00",
+          "status": "R&R",
+          "journal": "JFQA",
+          "decision_text": "Revise & Resubmit"
+        }
+      ]
+    },
+    {
+      "id": "dual-885c2b96565d3c2fa6df",
+      "canonical_paper_id": "dual-885c2b96565d3c2fa6df",
+      "title": "Privacy, Risk and Fatalism",
+      "authors": [
+        "Cagla Ergul",
+        "Stephen Leider",
+        "Ruslan Momot"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "formal_revision",
+      "original_decision_labels": [
+        "Major Revision",
+        "major revision"
+      ],
+      "decision_text": "Major Revision",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://ruslanmomot.info/index.html",
+      "evidence_excerpt": "Privacy, Risk and Fatalism New with Stephen Leider (Michigan Ross) and Cagla Ergul (Michigan Ross) Management Science · Major Revision",
+      "source_urls": [
+        "https://ruslanmomot.info/index.html",
+        "https://ruslanmomot.info/docs/Ruslan_Momot_CV.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-14",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-14T09:11:31.247718+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://ruslanmomot.info/index.html",
+          "source_accessed_at": "2026-12-14T09:11:31.247718+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Major Revision"
+        },
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://ruslanmomot.info/docs/Ruslan_Momot_CV.pdf",
+          "source_accessed_at": "2026-12-14T09:47:50.741003+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "major revision"
+        }
+      ]
+    },
+    {
+      "id": "dual-445f5fbde1acdabaf57c",
+      "canonical_paper_id": "dual-445f5fbde1acdabaf57c",
+      "title": "Microfoundations of Link Formation in Supply Networks",
+      "authors": [
+        "Kashish Arora",
+        "Nikolay Osadchiy"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "formal_revision",
+      "original_decision_labels": [
+        "Minor Revision"
+      ],
+      "decision_text": "Minor Revision",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://kashisharora.info/index",
+      "evidence_excerpt": "Microfoundations of Link Formation In Supply Networks Kashish Arora and Nikolay Osadchiy Minor Revision invited at Management Science",
+      "source_urls": [
+        "https://kashisharora.info/index",
+        "https://kashisharora.info/documents/Kashish_CV.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T09:16:17.439831+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://kashisharora.info/index",
+          "source_accessed_at": "2026-12-21T09:16:17.439831+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Minor Revision"
+        },
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://kashisharora.info/documents/Kashish_CV.pdf",
+          "source_accessed_at": "2026-12-14T09:47:58.958223+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Minor Revision"
+        }
+      ]
+    },
+    {
+      "id": "dual-bd5991b8ca70474b7f11",
+      "canonical_paper_id": "dual-bd5991b8ca70474b7f11",
+      "title": "Cost Shocks and Production Reorganization: Evidence from the GST Reform in India",
+      "authors": [
+        "Kashish Arora",
+        "Boya Peng",
+        "Jing Wu"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "formal_revision",
+      "original_decision_labels": [
+        "Major Revision"
+      ],
+      "decision_text": "Major Revision",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://kashisharora.info/documents/Kashish_CV.pdf",
+      "evidence_excerpt": "Cost Shocks and Production Reorganization: Evidence from the GST Reform in India - Major Revision invited at Management Science",
+      "source_urls": [
+        "https://kashisharora.info/documents/Kashish_CV.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-14",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-14T09:47:58.958223+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://kashisharora.info/documents/Kashish_CV.pdf",
+          "source_accessed_at": "2026-12-14T09:47:58.958223+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Major Revision"
+        }
+      ]
+    },
+    {
+      "id": "dual-bbc7ad201856ffb1c75f",
+      "canonical_paper_id": "dual-bbc7ad201856ffb1c75f",
+      "title": "Beyond Beta Pricing: Stochastic Discount Factor Selection from Euler-Restricted Traded–Nontraded Factor-Return Models",
+      "authors": [
+        "Siddhartha Chib",
+        "Guanhao Feng",
+        "Jingyu He",
+        "Qianshu Zhang"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "formal_revision",
+      "original_decision_labels": [
+        "Major Revision"
+      ],
+      "decision_text": "Major Revision",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.gavinfeng702.com/files/CV-GavinFeng-CityU.pdf",
+      "evidence_excerpt": "Beyond Beta Pricing: Stochastic Discount Factor Selection from Euler-Restricted Traded–Nontraded Factor-Return Models” with Siddhartha Chib, Jingyu He, and Qianshu Zhang*. Sep. 2026. Major Revision, Management Science",
+      "source_urls": [
+        "https://www.gavinfeng702.com/files/CV-GavinFeng-CityU.pdf",
+        "https://www.gavinfeng702.com/files/CV-GavinFeng-Chinese.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T11:20:51.431232+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.gavinfeng702.com/files/CV-GavinFeng-CityU.pdf",
+          "source_accessed_at": "2026-12-21T11:20:51.431232+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Major Revision"
+        },
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.gavinfeng702.com/files/CV-GavinFeng-Chinese.pdf",
+          "source_accessed_at": "2026-12-24T02:47:48.343880+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Major Revision"
+        }
+      ]
+    },
+    {
+      "id": "dual-55e341aabfb5b53c1d0a",
+      "canonical_paper_id": "dual-55e341aabfb5b53c1d0a",
+      "title": "The Effect of Subscription-Only Business Models on Platform Participation",
+      "authors": [
+        "Khwan Kim",
+        "Manav Raj",
+        "Adithya Venkateswaran"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "formal_revision",
+      "original_decision_labels": [
+        "Major Revision",
+        "Major revision"
+      ],
+      "decision_text": "Major Revision",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://khwankim.github.io/CV%20-%20Khwan%20Kim.pdf",
+      "evidence_excerpt": "The Effect of Subscription-Only Business Models on Platform Participation • Major Revision at Management Science",
+      "source_urls": [
+        "https://khwankim.github.io/CV%20-%20Khwan%20Kim.pdf",
+        "https://khwankim.github.io/"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T11:21:01.425457+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://khwankim.github.io/CV%20-%20Khwan%20Kim.pdf",
+          "source_accessed_at": "2026-12-21T11:21:01.425457+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Major Revision"
+        },
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://khwankim.github.io/",
+          "source_accessed_at": "2026-12-21T10:14:51.179542+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Major revision"
+        }
+      ]
+    },
+    {
+      "id": "dual-9d0005be03e849daef75",
+      "canonical_paper_id": "dual-9d0005be03e849daef75",
+      "title": "Small-Scale Mentoring, Large-Scale Impact: Evidence from a Superstar Firm",
+      "authors": [
+        "Colleen Chien",
+        "Jillian Grennan",
+        "Jason Sandvik"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "R&R"
+      ],
+      "decision_text": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.jilliangrennan.com/",
+      "evidence_excerpt": "Small-Scale Mentoring, Large-Scale Impact: Evidence from a Superstar Firm\" (R&R Management Science",
+      "source_urls": [
+        "https://www.jilliangrennan.com/",
+        "https://www.jilliangrennan.com/_files/ugd/277a85_2162f5d0417b4906a8bbfc89433ce493.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T10:10:35.587011+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.jilliangrennan.com/",
+          "source_accessed_at": "2026-12-21T10:10:35.587011+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "R&R"
+        },
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.jilliangrennan.com/_files/ugd/277a85_2162f5d0417b4906a8bbfc89433ce493.pdf",
+          "source_accessed_at": "2026-12-24T02:45:54.126009+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "R&R"
+        }
+      ]
+    },
+    {
+      "id": "dual-bb2f9a1108df2810c3d7",
+      "canonical_paper_id": "dual-bb2f9a1108df2810c3d7",
+      "title": "Navigating the Educational Video Game Paradox",
+      "authors": [
+        "Alexander Jensen",
+        "Sébastien Martin",
+        "Karen Smilowitz"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "formal_revision",
+      "original_decision_labels": [
+        "Major revision"
+      ],
+      "decision_text": "Major revision",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sebastienmartin.info/assets/pdf/sebastien-martin-cv.pdf",
+      "evidence_excerpt": "Navigating the Educational Video Game Paradox | A. Jensen, S. Martin, K. Smilowitz Major revision, Management Science",
+      "source_urls": [
+        "https://sebastienmartin.info/assets/pdf/sebastien-martin-cv.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T02:46:23.663159+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://sebastienmartin.info/assets/pdf/sebastien-martin-cv.pdf",
+          "source_accessed_at": "2026-12-24T02:46:23.663159+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Major revision"
+        }
+      ]
+    },
+    {
+      "id": "dual-7ce226140988d269b8dc",
+      "canonical_paper_id": "dual-7ce226140988d269b8dc",
+      "title": "Relative Monte Carlo for Reinforcement Learning",
+      "authors": [
+        "Audrey Bazerghi",
+        "Sébastien Martin",
+        "Garrett van Ryzin"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "Reject & Resubmit",
+      "decision_classification": "reject_and_resubmit",
+      "original_decision_labels": [
+        "Reject and resubmit"
+      ],
+      "decision_text": "Reject and resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sebastienmartin.info/assets/pdf/sebastien-martin-cv.pdf",
+      "evidence_excerpt": "Relative Monte Carlo for Reinforcement Learning | A. Bazerghi, S. Martin, G. van Ryzin Reject and resubmit, Management Science",
+      "source_urls": [
+        "https://sebastienmartin.info/assets/pdf/sebastien-martin-cv.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T02:46:23.663159+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://sebastienmartin.info/assets/pdf/sebastien-martin-cv.pdf",
+          "source_accessed_at": "2026-12-24T02:46:23.663159+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "MS",
+          "decision_text": "Reject and resubmit"
+        }
+      ]
+    },
+    {
+      "id": "dual-918272352e2896441a97",
+      "canonical_paper_id": "dual-918272352e2896441a97",
+      "title": "Value of Sharing in Routing-Scheduling Operations",
+      "authors": [
+        "Alexandre Jacquillat",
+        "Sébastien Martin",
+        "K. Zhang"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "formal_revision",
+      "original_decision_labels": [
+        "Major revision"
+      ],
+      "decision_text": "Major revision",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sebastienmartin.info/assets/pdf/sebastien-martin-cv.pdf",
+      "evidence_excerpt": "Value of Sharing in Routing-Scheduling Operations | A. Jacquillat, S. Martin, K. Zhang Major revision, Management Science",
+      "source_urls": [
+        "https://sebastienmartin.info/assets/pdf/sebastien-martin-cv.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T02:46:23.663159+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://sebastienmartin.info/assets/pdf/sebastien-martin-cv.pdf",
+          "source_accessed_at": "2026-12-24T02:46:23.663159+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Major revision"
+        }
+      ]
+    },
+    {
+      "id": "dual-780d0c737877b4ce4ac5",
+      "canonical_paper_id": "dual-780d0c737877b4ce4ac5",
+      "title": "Policy Uncertainty, Political Capital, and Firm Risk-Taking",
+      "authors": [
+        "Pat Akey",
+        "Stefan Lewellen"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "RFS",
+      "journal_name": "The Review of Financial Studies",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise and Resubmit",
+        "Revise and resubmit"
+      ],
+      "decision_text": "Revise and Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/view/patakey/research",
+      "evidence_excerpt": "Policy Uncertainty, Political Capital, and Firm Risk-Taking , with Stefan Lewellen Revise and Resubmit at RFS",
+      "source_urls": [
+        "https://sites.google.com/view/patakey/research",
+        "https://sites.google.com/site/stefanlewellen/home"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T10:41:49.224096+00:00",
+      "applicable_views": [
+        "finance"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://sites.google.com/view/patakey/research",
+          "source_accessed_at": "2026-12-21T10:41:49.224096+00:00",
+          "status": "R&R",
+          "journal": "RFS",
+          "decision_text": "Revise and Resubmit"
+        },
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://sites.google.com/site/stefanlewellen/home",
+          "source_accessed_at": "2026-12-21T09:23:31.034891+00:00",
+          "status": "R&R",
+          "journal": "RFS",
+          "decision_text": "Revise and resubmit"
+        }
+      ]
+    },
+    {
+      "id": "dual-3d8ceaccdb07f01332a9",
+      "canonical_paper_id": "dual-3d8ceaccdb07f01332a9",
+      "title": "From Bonds to Dividend Strips: Tracing the Equity Excess Volatility Puzzle",
+      "authors": [
+        "Spencer Andrews",
+        "Andrei S. Gonçalves"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JFE",
+      "journal_name": "Journal of Financial Economics",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise & Resubmit"
+      ],
+      "decision_text": "Revise & Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://andreigoncalves.com/working-papers/",
+      "evidence_excerpt": "From Bonds to Dividend Strips: Tracing the Equity Excess Volatility Puzzle (with Spencer Andrews) * Journal of Financial Economics , Revise & Resubmit",
+      "source_urls": [
+        "https://andreigoncalves.com/working-papers/"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T10:35:22.086217+00:00",
+      "applicable_views": [
+        "finance"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://andreigoncalves.com/working-papers/",
+          "source_accessed_at": "2026-12-21T10:35:22.086217+00:00",
+          "status": "R&R",
+          "journal": "JFE",
+          "decision_text": "Revise & Resubmit"
+        }
+      ]
+    },
+    {
+      "id": "dual-27483d3ebf4db7df3c3d",
+      "canonical_paper_id": "dual-27483d3ebf4db7df3c3d",
+      "title": "Identifying Belief Distortions in the Cross Section of Factor Returns",
+      "authors": [
+        "Juhani T. Linnainmaa",
+        "Yingguang Zhang"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JFE",
+      "journal_name": "Journal of Financial Economics",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise & Resubmit"
+      ],
+      "decision_text": "Revise & Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.consonzhang.com/_files/ugd/dd46a6_2317ca897d0b4a0394a3f05eeea94525.pdf",
+      "evidence_excerpt": "Identifying Belief Distortions in the Cross Section of Factor Returns (with Juhani T. Linnainmaa). - Revise & Resubmit at the Journal of Financial Economics",
+      "source_urls": [
+        "https://www.consonzhang.com/_files/ugd/dd46a6_2317ca897d0b4a0394a3f05eeea94525.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T02:48:46.575447+00:00",
+      "applicable_views": [
+        "finance"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.consonzhang.com/_files/ugd/dd46a6_2317ca897d0b4a0394a3f05eeea94525.pdf",
+          "source_accessed_at": "2026-12-24T02:48:46.575447+00:00",
+          "status": "R&R",
+          "journal": "JFE",
+          "decision_text": "Revise & Resubmit"
+        }
+      ]
+    },
+    {
+      "id": "dual-a7c28622babb308cb9b1",
+      "canonical_paper_id": "dual-a7c28622babb308cb9b1",
+      "title": "How Do Commercial Interests and Resource Accessibility Shape Open-Source LLMs: Evidence from Hugging Face",
+      "authors": [
+        "Yufei Wang",
+        "Peng Huang"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "revise and resubmit"
+      ],
+      "decision_text": "revise and resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://penghuang.com/assets/pdf/cv.pdf",
+      "evidence_excerpt": "How Do Commercial Interests and Resource Accessibility Shape Open-Source LLMs: Evidence from Hugging Face,” under revise and resubmit, Management Science",
+      "source_urls": [
+        "https://penghuang.com/assets/pdf/cv.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T02:51:29.960038+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://penghuang.com/assets/pdf/cv.pdf",
+          "source_accessed_at": "2026-12-24T02:51:29.960038+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "revise and resubmit"
+        }
+      ]
+    },
+    {
+      "id": "dual-eede3b4cec706756c163",
+      "canonical_paper_id": "dual-eede3b4cec706756c163",
+      "title": "Risk Aversion Spillover: Evidence from Financial Markets and Controlled Experiments",
+      "authors": [
+        "Xing Huang",
+        "Nancy Xu"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JFE",
+      "journal_name": "Journal of Financial Economics",
+      "status": "Reject & Resubmit",
+      "decision_classification": "reject_and_resubmit",
+      "original_decision_labels": [
+        "Reject and Resubmit"
+      ],
+      "decision_text": "Reject and Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.nancyxu.net/_files/ugd/efd0b7_8858382d20a04a3db2114fa696574c34.pdf",
+      "evidence_excerpt": "Risk Aversion Spillover: Evidence from Financial Markets and Controlled Experiments” Previously titled “Risk Aversion Propagation” Journal of Financial Economics; Reject and Resubmit",
+      "source_urls": [
+        "https://www.nancyxu.net/_files/ugd/efd0b7_8858382d20a04a3db2114fa696574c34.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T02:52:13.009253+00:00",
+      "applicable_views": [
+        "finance"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.nancyxu.net/_files/ugd/efd0b7_8858382d20a04a3db2114fa696574c34.pdf",
+          "source_accessed_at": "2026-12-24T02:52:13.009253+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "JFE",
+          "decision_text": "Reject and Resubmit"
+        }
+      ]
+    },
+    {
+      "id": "dual-964c9604a2b155eae39c",
+      "canonical_paper_id": "dual-964c9604a2b155eae39c",
+      "title": "DeFi-ying the Fed? Monetary Policy Transmission to Stablecoin Rates",
+      "authors": [
+        "Andrea Barbon",
+        "Jean Barthélemy",
+        "Benoît Nguyen"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "RF",
+      "journal_name": "Review of Finance",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "R&R"
+      ],
+      "decision_text": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://benoitnguyen.github.io/assets/pdf/CV.pdf",
+      "evidence_excerpt": "DeFi-ying the Fed? Monetary Policy Transmission to Stablecoin Rates with A. Barbon and J. Barthelemy (2024) (R&R RoF",
+      "source_urls": [
+        "https://benoitnguyen.github.io/assets/pdf/CV.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T02:54:13.051945+00:00",
+      "applicable_views": [
+        "finance"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://benoitnguyen.github.io/assets/pdf/CV.pdf",
+          "source_accessed_at": "2026-12-24T02:54:13.051945+00:00",
+          "status": "R&R",
+          "journal": "RF",
+          "decision_text": "R&R"
+        }
+      ]
+    },
+    {
+      "id": "dual-de601f938ef00917c369",
+      "canonical_paper_id": "dual-de601f938ef00917c369",
+      "title": "International Climate News",
+      "authors": [
+        "Maria Jose Arteaga-Garavito",
+        "Riccardo Colacito",
+        "Mariano Massimiliano Croce",
+        "Biao Yang"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "RFS",
+      "journal_name": "The Review of Financial Studies",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise and Resubmit"
+      ],
+      "decision_text": "Revise and Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://biao-yang-sjtu.github.io/files/CV.pdf",
+      "evidence_excerpt": "International Climate News [SSRN] Revise and Resubmit, Review of Financial Studies",
+      "source_urls": [
+        "https://biao-yang-sjtu.github.io/files/CV.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T02:57:32.612439+00:00",
+      "applicable_views": [
+        "finance"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://biao-yang-sjtu.github.io/files/CV.pdf",
+          "source_accessed_at": "2026-12-24T02:57:32.612439+00:00",
+          "status": "R&R",
+          "journal": "RFS",
+          "decision_text": "Revise and Resubmit"
+        }
+      ]
+    },
+    {
+      "id": "dual-d909723cab4953c9d37e",
+      "canonical_paper_id": "dual-d909723cab4953c9d37e",
+      "title": "Anomalous Lending and Bank Risks",
+      "authors": [
+        "Mingze Gao",
+        "Iftekhar Hasan",
+        "Buhui Qiu",
+        "Eliza Wu",
+        "Yan Yu"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "Reject & Resubmit",
+      "decision_classification": "reject_and_resubmit",
+      "original_decision_labels": [
+        "Reject & Resubmit"
+      ],
+      "decision_text": "Reject & Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://mingze-gao.com/cv.pdf",
+      "evidence_excerpt": "Anomalous Lending and Bank Risks, with Iftekhar Hasan, Buhui Qiu, Eliza Wu and Yan Yu. • Reject & Resubmit at the Management Science",
+      "source_urls": [
+        "https://mingze-gao.com/cv.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T02:59:00.209121+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://mingze-gao.com/cv.pdf",
+          "source_accessed_at": "2026-12-24T02:59:00.209121+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "MS",
+          "decision_text": "Reject & Resubmit"
+        }
+      ]
+    },
+    {
+      "id": "dual-1b395e14987575ce45ed",
+      "canonical_paper_id": "dual-1b395e14987575ce45ed",
+      "title": "No Fees to Play: Trading Fees, Gamification, and Retail Investor Behavior",
+      "authors": [
+        "Omri Even-Tov",
+        "Shimon Kogan",
+        "Kimberlyn Munevar",
+        "Eric So"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JF",
+      "journal_name": "The Journal of Finance",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise and resubmit"
+      ],
+      "decision_text": "Revise and resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://mays.tamu.edu/wp-content/uploads/2026/05/Kimberlyn-Munevar-CV-202605.pdf",
+      "evidence_excerpt": "No Fees to Play: Trading Fees, Gamification, and Retail Investor Behavior” (with Omri Even-Tov, Shimon Kogan, and Eric So) (Link) - Revise and resubmit at Journal of Finance",
+      "source_urls": [
+        "https://mays.tamu.edu/wp-content/uploads/2026/05/Kimberlyn-Munevar-CV-202605.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T03:02:07.107192+00:00",
+      "applicable_views": [
+        "finance"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://mays.tamu.edu/wp-content/uploads/2026/05/Kimberlyn-Munevar-CV-202605.pdf",
+          "source_accessed_at": "2026-12-24T03:02:07.107192+00:00",
+          "status": "R&R",
+          "journal": "JF",
+          "decision_text": "Revise and resubmit"
+        }
+      ]
+    },
+    {
+      "id": "dual-1095cac9a5a86dc27ca4",
+      "canonical_paper_id": "dual-1095cac9a5a86dc27ca4",
+      "title": "Haggling with a Bot: Human vs. LLM Negotiation in Supply Chain Contracts",
+      "authors": [
+        "Yang Chen",
+        "Rihuan Huang"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "formal_revision",
+      "original_decision_labels": [
+        "Major revision"
+      ],
+      "decision_text": "Major revision",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://rihuan.me/",
+      "evidence_excerpt": "Haggling with a Bot: Human vs. LLM Negotiation in Supply Chain Contracts Yang Chen and Rihuan Huang (alphabetical) · Major revision at Management Science",
+      "source_urls": [
+        "https://rihuan.me/"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T09:22:03.196011+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://rihuan.me/",
+          "source_accessed_at": "2026-12-21T09:22:03.196011+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Major revision"
+        }
+      ]
+    },
+    {
+      "id": "dual-f134494ced7db16b30bf",
+      "canonical_paper_id": "dual-f134494ced7db16b30bf",
+      "title": "Policy-Aligned Estimation of Conditional Average Treatment Effects",
+      "authors": [
+        "Artem Timoshenko",
+        "Caio Waisman"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "formal_revision",
+      "original_decision_labels": [
+        "Major revision"
+      ],
+      "decision_text": "Major revision",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://artemtimoshenko.com/",
+      "evidence_excerpt": "Policy-Aligned Estimation of Conditional Average Treatment Effects Artem Timoshenko , Caio Waisman · Major revision at Management Science",
+      "source_urls": [
+        "https://artemtimoshenko.com/"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T09:07:01.484265+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://artemtimoshenko.com/",
+          "source_accessed_at": "2026-12-21T09:07:01.484265+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Major revision"
+        }
+      ]
+    },
+    {
+      "id": "dual-467f93b85d0c9e024ba1",
+      "canonical_paper_id": "dual-467f93b85d0c9e024ba1",
+      "title": "Privacy vs. Profit: The Economic Costs of Personal Information Protection",
+      "authors": [
+        "Wang Jin",
+        "Sipeng Zeng",
+        "Tianshu Sun"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "formal_revision",
+      "original_decision_labels": [
+        "Major revision"
+      ],
+      "decision_text": "Major revision",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.wangjin.us/",
+      "evidence_excerpt": "Privacy vs. Profit: The Economic Costs of Personal Information Protection With Sipeng Zeng and Tianshu Sun · Major revision, Management Science",
+      "source_urls": [
+        "https://www.wangjin.us/"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T09:26:16.347070+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.wangjin.us/",
+          "source_accessed_at": "2026-12-21T09:26:16.347070+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Major revision"
+        }
+      ]
+    },
+    {
+      "id": "dual-f0b40e56cdfd0e0eef9d",
+      "canonical_paper_id": "dual-f0b40e56cdfd0e0eef9d",
+      "title": "Breaking the Glass Ceiling or Breaking Trust: Female Fraudsters and Crowdfunding Outcomes",
+      "authors": [
+        "Wang Jin",
+        "Liang Chen",
+        "Chenbo Shi"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "formal_revision",
+      "original_decision_labels": [
+        "Major revision"
+      ],
+      "decision_text": "Major revision",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.wangjin.us/",
+      "evidence_excerpt": "Breaking the Glass Ceiling or Breaking Trust: Female Fraudsters and Crowdfunding Outcomes With Liang Chen and Chenbo Shi · Major revision, Management Science",
+      "source_urls": [
+        "https://www.wangjin.us/"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T09:26:16.347070+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.wangjin.us/",
+          "source_accessed_at": "2026-12-21T09:26:16.347070+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Major revision"
+        }
+      ]
+    },
+    {
+      "id": "dual-48dfab52371c57b8d129",
+      "canonical_paper_id": "dual-48dfab52371c57b8d129",
+      "title": "Overbooking with Preferences and Priorities: When Popularity Drives Inequality",
+      "authors": [
+        "Andrei Graur",
+        "Irene Lo",
+        "Katherine Mentzer"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "formal_revision",
+      "original_decision_labels": [
+        "Major Revision"
+      ],
+      "decision_text": "Major Revision",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/view/irene-lo/research",
+      "evidence_excerpt": "Overbooking with Preferences and Priorities: When Popularity Drives Inequality Andrei Graur, Irene Lo & Ka therine Mentzer. Major Revision at Management Science",
+      "source_urls": [
+        "https://sites.google.com/view/irene-lo/research"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T10:50:39.290840+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://sites.google.com/view/irene-lo/research",
+          "source_accessed_at": "2026-12-21T10:50:39.290840+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Major Revision"
+        }
+      ]
+    },
+    {
+      "id": "dual-739a35d0b941e259ca55",
+      "canonical_paper_id": "dual-739a35d0b941e259ca55",
+      "title": "Dynamic Contracting for Payment for Ecosystem Services",
+      "authors": [
+        "Irene Lo",
+        "Anushka Murthy"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "formal_revision",
+      "original_decision_labels": [
+        "Major Revision"
+      ],
+      "decision_text": "Major Revision",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/view/irene-lo/research",
+      "evidence_excerpt": "Dynamic Contracting for Payment for Ecosystem Services Irene Lo & Anushka Murthy. Major Revision at Management Science",
+      "source_urls": [
+        "https://sites.google.com/view/irene-lo/research"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T10:50:39.290840+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://sites.google.com/view/irene-lo/research",
+          "source_accessed_at": "2026-12-21T10:50:39.290840+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Major Revision"
+        }
+      ]
+    },
+    {
+      "id": "dual-d98d1eed52e36e79493c",
+      "canonical_paper_id": "dual-d98d1eed52e36e79493c",
+      "title": "The Economics of AI Foundation Models: Openness, Competition, and Governance",
+      "authors": [
+        "Xiaoyu Wang",
+        "Fasheng Xu",
+        "Wei Chen",
+        "Karen Xie"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "formal_revision",
+      "original_decision_labels": [
+        "major revision",
+        "Major Revision"
+      ],
+      "decision_text": "major revision",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/view/wangxiaoyu/research",
+      "evidence_excerpt": "The Economics of AI Foundation Models: Openness, Competition, and Governance. With Fasheng Xu, Wei Chen, Karen Xie. Under major revision at Management Science",
+      "source_urls": [
+        "https://sites.google.com/view/wangxiaoyu/research",
+        "https://www.fashengxu.com/Fasheng-Xu-CV.pdf?v=0d107978"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T10:47:01.821035+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://sites.google.com/view/wangxiaoyu/research",
+          "source_accessed_at": "2026-12-21T10:47:01.821035+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "major revision"
+        },
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.fashengxu.com/Fasheng-Xu-CV.pdf?v=0d107978",
+          "source_accessed_at": "2026-12-21T11:27:13.418046+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Major Revision"
+        }
+      ]
+    },
+    {
+      "id": "dual-dfbed3cab2cdddf9de00",
+      "canonical_paper_id": "dual-dfbed3cab2cdddf9de00",
+      "title": "The Promise and Perils of Sustainable Supply Chain Finance",
+      "authors": [
+        "Xiaoyu Wang",
+        "Lingxiu Dong",
+        "Fasheng Xu",
+        "Lei Ye"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "formal_revision",
+      "original_decision_labels": [
+        "major revision",
+        "Major Revision"
+      ],
+      "decision_text": "major revision",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/view/wangxiaoyu/research",
+      "evidence_excerpt": "The Promise and Perils of Sustainable Supply Chain Finance. With Lingxiu Dong, Fasheng Xu, Lei Ye. Under major revision at Management Science",
+      "source_urls": [
+        "https://sites.google.com/view/wangxiaoyu/research",
+        "https://www.fashengxu.com/Fasheng-Xu-CV.pdf?v=0d107978"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T10:47:01.821035+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://sites.google.com/view/wangxiaoyu/research",
+          "source_accessed_at": "2026-12-21T10:47:01.821035+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "major revision"
+        },
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.fashengxu.com/Fasheng-Xu-CV.pdf?v=0d107978",
+          "source_accessed_at": "2026-12-21T11:27:13.418046+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Major Revision"
+        }
+      ]
+    },
+    {
+      "id": "dual-570412bda6b27e893921",
+      "canonical_paper_id": "dual-570412bda6b27e893921",
+      "title": "Pricing Human-AI Services: The Role of Observability and Congestion",
+      "authors": [
+        "Shreyas Sekar",
+        "Pnina Feldman",
+        "Ella Segev"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "formal_revision",
+      "original_decision_labels": [
+        "Major Revision"
+      ],
+      "decision_text": "Major Revision",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sekarshre.net/",
+      "evidence_excerpt": "Pricing Human-AI Services: The Role of Observability and Congestion with Pnina Feldman, Ella Segev Major Revision, Management Science",
+      "source_urls": [
+        "https://sekarshre.net/"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T09:23:22.334287+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://sekarshre.net/",
+          "source_accessed_at": "2026-12-21T09:23:22.334287+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Major Revision"
+        }
+      ]
+    },
+    {
+      "id": "dual-285fa40f7f8c56af1bcf",
+      "canonical_paper_id": "dual-285fa40f7f8c56af1bcf",
+      "title": "Engagement Quality Review Partner Assignment and Effectiveness in U.S. Audits",
+      "authors": [
+        "Matt Ege",
+        "Brandon Gipper",
+        "Summer Zhujun Liu",
+        "Lisa Tiplady"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise and Resubmit"
+      ],
+      "decision_text": "Revise and Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://mays.tamu.edu/wp-content/uploads/2023/08/CV_Summer-Liu_Jan-2026_updated.pdf",
+      "evidence_excerpt": "Engagement Quality Review Partner Assignment and Efectiveness in U.S. Audits” with Matt Ege, Brandon Gipper, and Lisa Tiplady. • Revise and Resubmit at Management Science",
+      "source_urls": [
+        "https://mays.tamu.edu/wp-content/uploads/2023/08/CV_Summer-Liu_Jan-2026_updated.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T03:11:02.074100+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://mays.tamu.edu/wp-content/uploads/2023/08/CV_Summer-Liu_Jan-2026_updated.pdf",
+          "source_accessed_at": "2026-12-24T03:11:02.074100+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Revise and Resubmit"
+        }
+      ]
+    },
+    {
+      "id": "dual-1863b6f37ba2f95756b9",
+      "canonical_paper_id": "dual-1863b6f37ba2f95756b9",
+      "title": "Bankrolling Voluntary Carbon Offsets",
+      "authors": [
+        "Jing Hou",
+        "Puping Jiang",
+        "Chengzhang Li",
+        "Fasheng Xu"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "MS",
+      "journal_name": "Management Science",
+      "status": "R&R",
+      "decision_classification": "formal_revision",
+      "original_decision_labels": [
+        "Major Revision",
+        "major revision"
+      ],
+      "decision_text": "Major Revision",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.fashengxu.com/Fasheng-Xu-CV.pdf?v=0d107978",
+      "evidence_excerpt": "Bankrolling Voluntary Carbon Offsets • with Jing Hou, Puping Jiang, Chengzhang Li • Major Revision,Management Science",
+      "source_urls": [
+        "https://www.fashengxu.com/Fasheng-Xu-CV.pdf?v=0d107978",
+        "https://li-chengzhang.github.io/"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T11:27:13.418046+00:00",
+      "applicable_views": [
+        "finance",
+        "management"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.fashengxu.com/Fasheng-Xu-CV.pdf?v=0d107978",
+          "source_accessed_at": "2026-12-21T11:27:13.418046+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "Major Revision"
+        },
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://li-chengzhang.github.io/",
+          "source_accessed_at": "2026-12-21T09:07:54.055260+00:00",
+          "status": "R&R",
+          "journal": "MS",
+          "decision_text": "major revision"
+        }
+      ]
+    },
+    {
+      "id": "dual-84e3a48f6211b40d6949",
+      "canonical_paper_id": "dual-84e3a48f6211b40d6949",
+      "title": "House Price Cycles, Wealth Inequality and Portfolio Reshuffling",
+      "authors": [
+        "Clara Martínez-Toledano"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JF",
+      "journal_name": "The Journal of Finance",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "R&R"
+      ],
+      "decision_text": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/view/claramartinez-toledanotoledano/research",
+      "evidence_excerpt": "House Price Cycles, Wealth Inequality and Portfolio Reshuffling [UPDATED March 2023] R&R at Journal of Finance",
+      "source_urls": [
+        "https://sites.google.com/view/claramartinez-toledanotoledano/research"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "top5",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T03:14:23.534861+00:00",
+      "applicable_views": [
+        "finance"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://sites.google.com/view/claramartinez-toledanotoledano/research",
+          "source_accessed_at": "2026-12-24T03:14:23.534861+00:00",
+          "status": "R&R",
+          "journal": "JF",
+          "decision_text": "R&R"
+        }
+      ]
     }
   ],
   "cross_discipline_refresh": {
@@ -54340,27 +56845,27 @@
     "interpretation": "Observed public author disclosures. Initials and incomplete bylines are flagged; fresh versus dated saved-body reads remain distinct."
   },
   "counts": {
-    "strict_rr": 862,
-    "reject_and_resubmit": 96,
-    "displayed_total": 958,
+    "strict_rr": 905,
+    "reject_and_resubmit": 99,
+    "displayed_total": 1004,
     "strict_by_journal": {
-      "JF": 126,
-      "JFE": 113,
-      "RFS": 193,
-      "RF": 70,
-      "JFQA": 99,
-      "MS": 261
+      "JF": 128,
+      "JFE": 117,
+      "RFS": 196,
+      "RF": 72,
+      "JFQA": 101,
+      "MS": 291
     },
     "reject_by_journal": {
       "JF": 26,
-      "JFE": 8,
+      "JFE": 9,
       "RFS": 5,
       "RF": 3,
       "JFQA": 11,
-      "MS": 43
+      "MS": 45
     }
   },
-  "updated_on": "2026-12-21",
+  "updated_on": "2026-12-24",
   "management_science_shared_refresh": {
     "updated_on": "2026-11-23",
     "new_papers": 63,

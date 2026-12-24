@@ -9,6 +9,7 @@ import EconomicsPaperWatch, { type EconomicsPaperView } from '@/components/pages
 import economics from '../../../content/watchlists/economics-rr.json';
 import accounting from '../../../content/watchlists/accounting-rr.json';
 import management from '../../../content/watchlists/management-rr.json';
+import marketing from '../../../content/watchlists/marketing-rr.json';
 import ExpandedPaperWatch from '@/components/pages/ExpandedPaperWatch';
 
 export const metadata = getPageMetadata('Top5RR', 'Top 5 R&R', 'Author-disclosed revise-and-resubmit working papers in finance, economics, accounting and management.');
@@ -18,5 +19,6 @@ export default function Page() {
   const economicsView = <EconomicsPaperWatch items={economicsItems} date={economics.updated_on} authorCoverage={economics.author_homepage_coverage} sourceWindow={economics.author_discovery_window}/>;
   const accountingView = <ExpandedPaperWatch scope="accounting" label="Accounting" items={accounting.items} date={accounting.updated_on} journalNames={accounting.journal_names}/>;
   const managementView = <ExpandedPaperWatch scope="management" label="Management" items={management.items} date={management.updated_on} journalNames={management.journal_names}/>;
-  return <Top5RRWatch finance={finance} economics={economicsView} accounting={accountingView} management={managementView}/>;
+  const marketingView = <ExpandedPaperWatch scope="marketing" label="Marketing" items={marketing.items} date={marketing.updated_on} journalNames={marketing.journal_names}/>;
+  return <Top5RRWatch finance={finance} economics={economicsView} accounting={accountingView} management={managementView} marketing={marketingView}/>;
 }

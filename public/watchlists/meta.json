@@ -148,12 +148,12 @@
     "candidate_count": 73
   },
   "rr_counts_by_journal": {
-    "JF": 126,
-    "JFE": 113,
-    "RFS": 193,
-    "RF": 70,
-    "JFQA": 99,
-    "MS": 261
+    "JF": 128,
+    "JFE": 117,
+    "RFS": 196,
+    "RF": 72,
+    "JFQA": 101,
+    "MS": 291
   },
   "finance_top5_author_homepage_coverage": {
     "linked_authors": 3968,
@@ -161,7 +161,7 @@
     "percent": 92.26,
     "basis": "Normalized author name groups with publications in JF, JFE, RFS, JFQA or RF; homepage eligibility must match a publication in those journals."
   },
-  "rr_last_run": "2026-12-21",
+  "rr_last_run": "2026-12-24",
   "conference_author_homepage_coverage": {
     "checked_on": "2026-10-14",
     "scope_years": [
@@ -245,11 +245,11 @@
   "postdocs_last_run": "2026-11-30",
   "reject_resubmit_counts_by_journal": {
     "JF": 26,
-    "JFE": 8,
+    "JFE": 9,
     "RFS": 5,
     "RF": 3,
     "JFQA": 11,
-    "MS": 43
+    "MS": 45
   },
   "source_scan_complete": false,
   "source_scan_note": "22 November cross-roster review combined fresh primary-page visits and re-parsing retained bodies with their original dates. Failed, missing and unread sources remain recorded; this release is not a claim that all roster websites were freshly read.",
@@ -327,14 +327,14 @@
     ]
   },
   "economics_rr_counts_by_journal": {
-    "AER": 196,
-    "ECTA": 107,
-    "JPE": 157,
-    "QJE": 66,
-    "RESTUD": 174
+    "AER": 200,
+    "ECTA": 112,
+    "JPE": 159,
+    "QJE": 67,
+    "RESTUD": 179
   },
   "economics_reject_resubmit_counts_by_journal": {
-    "AER": 42,
+    "AER": 44,
     "ECTA": 8,
     "JPE": 22,
     "QJE": 36,
@@ -691,14 +691,14 @@
     "full_author_roster_scan": false,
     "paper_decision_changes": 0
   },
-  "accounting_rr_last_run": "2026-12-21",
+  "accounting_rr_last_run": "2026-12-24",
   "accounting_rr_counts_by_journal": {
-    "TAR": 76,
-    "JAR": 56,
-    "JAE": 41,
-    "CAR": 48,
+    "TAR": 81,
+    "JAR": 57,
+    "JAE": 45,
+    "CAR": 49,
     "RAST": 15,
-    "AOS": 7
+    "AOS": 8
   },
   "accounting_reject_resubmit_counts_by_journal": {
     "TAR": 0,
@@ -708,24 +708,24 @@
     "RAST": 1,
     "AOS": 0
   },
-  "management_rr_last_run": "2026-12-21",
+  "management_rr_last_run": "2026-12-24",
   "management_rr_counts_by_journal": {
     "AMJ": 24,
     "AMR": 10,
-    "ASQ": 18,
-    "OS": 66,
+    "ASQ": 19,
+    "OS": 69,
     "SMJ": 87,
-    "MS": 261
+    "MS": 291
   },
   "management_reject_resubmit_counts_by_journal": {
     "AMJ": 0,
     "AMR": 0,
     "ASQ": 2,
     "OS": 10,
-    "SMJ": 10,
-    "MS": 43
+    "SMJ": 11,
+    "MS": 45
   },
-  "economics_rr_last_run": "2026-12-21",
+  "economics_rr_last_run": "2026-12-24",
   "weekly_rr_refresh": {
     "date": "2026-12-21",
     "base_commit": "1819382ce62c6134885206e22f8649efeba96f87",
@@ -1010,7 +1010,150 @@
       "management": []
     },
     "shared_Management_Science_counted_once_per_view": true,
-    "original_Finance_author_denominator": 4301
+    "original_Finance_author_denominator": 4301,
+    "supplement_2026_12_24": {
+      "date": "2026-12-24",
+      "base_commit": "c36b0148b72152156cc0ae5cea212290a881c6c1",
+      "strict_literal_added": 59,
+      "formal_revision_added": 17,
+      "reject_resubmit_added": 6,
+      "by_view": {
+        "finance": {
+          "added_ids": [
+            "dual-b09f28be940cf4b9c2b2",
+            "dual-4aef4a2948534a824530",
+            "dual-bb222ba42439f2db32e2",
+            "dual-24a7547458d30b05a759",
+            "dual-cbd4808b4ab2137f49cf",
+            "dual-c0baa763f54689d135e8",
+            "dual-afc8ff314f5e5cb67972",
+            "dual-d8cafd15d871f2fe3c94",
+            "dual-e8f491d1b5f7bd79e20c",
+            "dual-a0d85dc1aa08ddb25b14",
+            "dual-d3b900a64e08a026278e",
+            "dual-f132618d9c5f6881d1f3",
+            "dual-4d4128aca747f466b8fe",
+            "dual-7578a04f05da1c7f45dd",
+            "dual-db4f4016f33d888ac349",
+            "dual-3e1fb9396255df1db79c",
+            "dual-885c2b96565d3c2fa6df",
+            "dual-445f5fbde1acdabaf57c",
+            "dual-bd5991b8ca70474b7f11",
+            "dual-bbc7ad201856ffb1c75f",
+            "dual-55e341aabfb5b53c1d0a",
+            "dual-9d0005be03e849daef75",
+            "dual-bb2f9a1108df2810c3d7",
+            "dual-7ce226140988d269b8dc",
+            "dual-918272352e2896441a97",
+            "dual-780d0c737877b4ce4ac5",
+            "dual-3d8ceaccdb07f01332a9",
+            "dual-27483d3ebf4db7df3c3d",
+            "dual-a7c28622babb308cb9b1",
+            "dual-eede3b4cec706756c163",
+            "dual-964c9604a2b155eae39c",
+            "dual-de601f938ef00917c369",
+            "dual-d909723cab4953c9d37e",
+            "dual-1b395e14987575ce45ed",
+            "dual-1095cac9a5a86dc27ca4",
+            "dual-f134494ced7db16b30bf",
+            "dual-467f93b85d0c9e024ba1",
+            "dual-f0b40e56cdfd0e0eef9d",
+            "dual-48dfab52371c57b8d129",
+            "dual-739a35d0b941e259ca55",
+            "dual-d98d1eed52e36e79493c",
+            "dual-dfbed3cab2cdddf9de00",
+            "dual-570412bda6b27e893921",
+            "dual-285fa40f7f8c56af1bcf",
+            "dual-1863b6f37ba2f95756b9",
+            "dual-84e3a48f6211b40d6949"
+          ],
+          "revision_only": 17
+        },
+        "economics": {
+          "added_ids": [
+            "dual-76311e675dbea556f214",
+            "dual-092f823fe75950c368f9",
+            "dual-a91d0fba012ff55c2bb5",
+            "dual-d9df96c074da13fe30fa",
+            "dual-bbc7a6a3133a4c473e59",
+            "dual-e32ccd2c6912a3649d80",
+            "dual-3afc208b0f5dd46318d9",
+            "dual-6cd3a5acbec12500397f",
+            "dual-cee58515173bb68f1a87",
+            "dual-cad16a0a2a62673b6871",
+            "dual-b398debaca055d5a8a3c",
+            "dual-e3d49bc8e38f0bfc162b",
+            "dual-8f1f519e835c906a83a4",
+            "dual-0302e038c4825aa346bf",
+            "dual-0b887683cd731a597b30",
+            "dual-2d4fb298ab6cffde3ed3",
+            "dual-c73bfe7ac84c4d20a2af",
+            "dual-bb87ece0d64a41da4780",
+            "dual-13ebbd9775119e6161bb"
+          ],
+          "revision_only": 0
+        },
+        "accounting": {
+          "added_ids": [
+            "dual-f7d8a40f1d8b2d301815",
+            "dual-f941b9804e77bf23ff76",
+            "dual-51bfa86941b81da78e7b",
+            "dual-966ca465431d57f5b3f3",
+            "dual-982a3637d0e98b31ca7d",
+            "dual-1c44f071db299721fe9e",
+            "dual-ab2ccea1ab8e1b4cecef",
+            "dual-f74a0448f693c4490078",
+            "dual-86a4b1d36302f87e60a6",
+            "dual-d0db7f11c031737bc334",
+            "dual-ebd814b67bbf4c589166",
+            "dual-5c282a98bda55f17c5b4"
+          ],
+          "revision_only": 0
+        },
+        "management": {
+          "added_ids": [
+            "dual-449e6adf2542eb603d0a",
+            "dual-104761b532a60b9b403c",
+            "dual-c0baa763f54689d135e8",
+            "dual-afc8ff314f5e5cb67972",
+            "dual-d8cafd15d871f2fe3c94",
+            "dual-e8f491d1b5f7bd79e20c",
+            "dual-a0d85dc1aa08ddb25b14",
+            "dual-d3b900a64e08a026278e",
+            "dual-f132618d9c5f6881d1f3",
+            "dual-4d4128aca747f466b8fe",
+            "dual-7578a04f05da1c7f45dd",
+            "dual-db4f4016f33d888ac349",
+            "dual-885c2b96565d3c2fa6df",
+            "dual-445f5fbde1acdabaf57c",
+            "dual-bd5991b8ca70474b7f11",
+            "dual-bbc7ad201856ffb1c75f",
+            "dual-55e341aabfb5b53c1d0a",
+            "dual-9d0005be03e849daef75",
+            "dual-bb2f9a1108df2810c3d7",
+            "dual-7ce226140988d269b8dc",
+            "dual-918272352e2896441a97",
+            "dual-9b6ff0e764be68ddeb04",
+            "dual-a7c28622babb308cb9b1",
+            "dual-fa6d774c0c5fbbdd3061",
+            "dual-672417a1c300f90d62ac",
+            "dual-d909723cab4953c9d37e",
+            "dual-1095cac9a5a86dc27ca4",
+            "dual-f134494ced7db16b30bf",
+            "dual-467f93b85d0c9e024ba1",
+            "dual-f0b40e56cdfd0e0eef9d",
+            "dual-48dfab52371c57b8d129",
+            "dual-739a35d0b941e259ca55",
+            "dual-d98d1eed52e36e79493c",
+            "dual-dfbed3cab2cdddf9de00",
+            "dual-570412bda6b27e893921",
+            "dual-285fa40f7f8c56af1bcf",
+            "dual-1863b6f37ba2f95756b9"
+          ],
+          "revision_only": 17
+        }
+      }
+    }
   },
   "reference_snapshot_recovery_pending": true
 }

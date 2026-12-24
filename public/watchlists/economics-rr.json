@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-21",
+  "updated_on": "2026-12-24",
   "author_discovery_window": {
     "start": "2016-11-20",
     "end": "2026-11-20"
@@ -18,18 +18,18 @@
     "RESTUD": "The Review of Economic Studies"
   },
   "counts": {
-    "strict_rr": 700,
-    "reject_and_resubmit": 123,
-    "displayed_total": 823,
+    "strict_rr": 717,
+    "reject_and_resubmit": 125,
+    "displayed_total": 842,
     "strict_by_journal": {
-      "AER": 196,
-      "ECTA": 107,
-      "JPE": 157,
-      "QJE": 66,
-      "RESTUD": 174
+      "AER": 200,
+      "ECTA": 112,
+      "JPE": 159,
+      "QJE": 67,
+      "RESTUD": 179
     },
     "reject_by_journal": {
-      "AER": 42,
+      "AER": 44,
       "ECTA": 8,
       "JPE": 22,
       "QJE": 36,
@@ -32622,6 +32622,1082 @@
       "last_attempted": "2026-12-21",
       "last_checked_at": "2026-12-21T11:28:09.176690+00:00",
       "field": "Environment & Energy",
+      "keywords": []
+    },
+    {
+      "id": "dual-76311e675dbea556f214",
+      "canonical_paper_id": "dual-76311e675dbea556f214",
+      "title": "Automation, AI, and the Intergenerational Transmission of Knowledge",
+      "authors": [
+        "Enrique Ide"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "AER",
+      "journal_name": "American Economic Review",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise & Resubmit"
+      ],
+      "decision_text": "Revise & Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.enriqueide.com/",
+      "evidence_excerpt": "Automation, AI, and the Intergenerational Transmission of Knowledge Updated: June 2026. Revise & Resubmit AER",
+      "source_urls": [
+        "https://www.enriqueide.com/"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "economics",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T09:36:00.531355+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.enriqueide.com/",
+          "source_accessed_at": "2026-12-21T09:36:00.531355+00:00",
+          "status": "R&R",
+          "journal": "AER",
+          "decision_text": "Revise & Resubmit"
+        }
+      ],
+      "field": "Microeconomic Theory & Behavior",
+      "keywords": []
+    },
+    {
+      "id": "dual-092f823fe75950c368f9",
+      "canonical_paper_id": "dual-092f823fe75950c368f9",
+      "title": "Tensor-Train Approximation for High-Dimensional Economic Models",
+      "authors": [
+        "Johannes Brumm",
+        "Jakob Hußmann"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "ECTA",
+      "journal_name": "Econometrica",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "revise and resubmit"
+      ],
+      "decision_text": "revise and resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://johannesbrumm.com/papers",
+      "evidence_excerpt": "Tensor-Train Approximation for High-Dimensional Economic Models (with Jakob Hußmann), revise and resubmit at Econometrica",
+      "source_urls": [
+        "https://johannesbrumm.com/papers"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "economics",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T09:39:53.170228+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://johannesbrumm.com/papers",
+          "source_accessed_at": "2026-12-21T09:39:53.170228+00:00",
+          "status": "R&R",
+          "journal": "ECTA",
+          "decision_text": "revise and resubmit"
+        }
+      ],
+      "field": "Other Economics",
+      "keywords": []
+    },
+    {
+      "id": "dual-a91d0fba012ff55c2bb5",
+      "canonical_paper_id": "dual-a91d0fba012ff55c2bb5",
+      "title": "Effective and Scalable Programs to Facilitate Labor Market Transitions for Women in Technology",
+      "authors": [
+        "Susan Athey",
+        "Emil Palikot"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "AER",
+      "journal_name": "American Economic Review",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise & Resubmit"
+      ],
+      "decision_text": "Revise & Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.emilpalikot.com/resume_academic.pdf",
+      "evidence_excerpt": "Effective and Scalable Programs to Facilitate Labor Market Transitions for Women in Technology with Susan Athey · 2026 · Revise & Resubmit, American Economic Review",
+      "source_urls": [
+        "https://www.emilpalikot.com/resume_academic.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "economics",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T01:28:34.271070+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.emilpalikot.com/resume_academic.pdf",
+          "source_accessed_at": "2026-12-24T01:28:34.271070+00:00",
+          "status": "R&R",
+          "journal": "AER",
+          "decision_text": "Revise & Resubmit"
+        }
+      ],
+      "field": "Labor Economics",
+      "keywords": [
+        "Labor Markets"
+      ]
+    },
+    {
+      "id": "dual-d9df96c074da13fe30fa",
+      "canonical_paper_id": "dual-d9df96c074da13fe30fa",
+      "title": "Bond Market Views of the Fed",
+      "authors": [
+        "Luigi Bocola",
+        "Alessandro Dovis",
+        "Kasper Jørgensen",
+        "Rishabh Kirpalani"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JPE",
+      "journal_name": "Journal of Political Economy",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "R&R",
+        "Revise and Resubmit"
+      ],
+      "decision_text": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.rkirpalani.com/",
+      "evidence_excerpt": "Bond Market Views of the Fed, with Luigi Bocola, Alessandro Dovis, and Kasper Jørgensen [ draft , October 2026] R&R, Journal of Political Economy",
+      "source_urls": [
+        "https://www.rkirpalani.com/",
+        "https://www.rkirpalani.com/s/cv_july2026.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "economics",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T09:46:20.082767+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.rkirpalani.com/",
+          "source_accessed_at": "2026-12-21T09:46:20.082767+00:00",
+          "status": "R&R",
+          "journal": "JPE",
+          "decision_text": "R&R"
+        },
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.rkirpalani.com/s/cv_july2026.pdf",
+          "source_accessed_at": "2026-12-24T02:45:56.826624+00:00",
+          "status": "R&R",
+          "journal": "JPE",
+          "decision_text": "Revise and Resubmit"
+        }
+      ],
+      "field": "Financial Economics",
+      "keywords": []
+    },
+    {
+      "id": "dual-bbc7a6a3133a4c473e59",
+      "canonical_paper_id": "dual-bbc7a6a3133a4c473e59",
+      "title": "The Optimal Allocation of Policy-Making Between Executive Agencies and the Legislature",
+      "authors": [
+        "Alessandro Dovis",
+        "Rishabh Kirpalani",
+        "Guillaume Sublet"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "RESTUD",
+      "journal_name": "The Review of Economic Studies",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "R&R",
+        "Revise and Resubmit"
+      ],
+      "decision_text": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.rkirpalani.com/",
+      "evidence_excerpt": "The Optimal Allocation of Policy-Making Between Executive Agencies and the Legislature, with Alessandro Dovis and Guillaume Sublet [ draft , July 2026] R&R, Review of Economic Studies",
+      "source_urls": [
+        "https://www.rkirpalani.com/",
+        "https://www.rkirpalani.com/s/cv_july2026.pdf",
+        "https://www.alessandrodovis.com/research.html"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "economics",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T09:46:20.082767+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.rkirpalani.com/",
+          "source_accessed_at": "2026-12-21T09:46:20.082767+00:00",
+          "status": "R&R",
+          "journal": "RESTUD",
+          "decision_text": "R&R"
+        },
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.rkirpalani.com/s/cv_july2026.pdf",
+          "source_accessed_at": "2026-12-24T02:45:56.826624+00:00",
+          "status": "R&R",
+          "journal": "RESTUD",
+          "decision_text": "Revise and Resubmit"
+        },
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.alessandrodovis.com/research.html",
+          "source_accessed_at": "2026-12-14T10:03:28.957884+00:00",
+          "status": "R&R",
+          "journal": "RESTUD",
+          "decision_text": "Revise and Resubmit"
+        }
+      ],
+      "field": "Other Economics",
+      "keywords": []
+    },
+    {
+      "id": "dual-e32ccd2c6912a3649d80",
+      "canonical_paper_id": "dual-e32ccd2c6912a3649d80",
+      "title": "Explanations",
+      "authors": [
+        "Thomas Graeber",
+        "Christopher Roth",
+        "Constantin Schesch"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "ECTA",
+      "journal_name": "Econometrica",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise and resubmit"
+      ],
+      "decision_text": "Revise and resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://thomasgraeber.com/",
+      "evidence_excerpt": "Explanations with Chris Roth and Constantin Schesch Revise and resubmit, Econometrica",
+      "source_urls": [
+        "https://thomasgraeber.com/",
+        "http://thomasgraeber.github.io//assets/cv/ThomasGraeber.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "economics",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T09:48:15.406992+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://thomasgraeber.com/",
+          "source_accessed_at": "2026-12-21T09:48:15.406992+00:00",
+          "status": "R&R",
+          "journal": "ECTA",
+          "decision_text": "Revise and resubmit"
+        },
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "http://thomasgraeber.github.io//assets/cv/ThomasGraeber.pdf",
+          "source_accessed_at": "2026-12-21T11:28:25.715144+00:00",
+          "status": "R&R",
+          "journal": "ECTA",
+          "decision_text": "Revise and resubmit"
+        }
+      ],
+      "field": "Other Economics",
+      "keywords": []
+    },
+    {
+      "id": "dual-3afc208b0f5dd46318d9",
+      "canonical_paper_id": "dual-3afc208b0f5dd46318d9",
+      "title": "Good Data and Bad Data: The Welfare Effects of Price Discrimination",
+      "authors": [
+        "Maryam Farboodi",
+        "Nima Haghpanah",
+        "Ali Shourideh"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "AER",
+      "journal_name": "American Economic Review",
+      "status": "Reject & Resubmit",
+      "decision_classification": "reject_and_resubmit",
+      "original_decision_labels": [
+        "Reject & Resubmit",
+        "Reject and Resubmit"
+      ],
+      "decision_text": "Reject & Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.shourideh.com/",
+      "evidence_excerpt": "Good Data and Bad Data: The Welfare Effects of Price Discrimination with Maryam Farboodi and Nima Haghpanah Reject & Resubmit at AER",
+      "source_urls": [
+        "https://www.shourideh.com/",
+        "https://www.andrew.cmu.edu/user/ashourid/papers/CV_2026.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "economics",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T09:31:36.068354+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.shourideh.com/",
+          "source_accessed_at": "2026-12-21T09:31:36.068354+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "AER",
+          "decision_text": "Reject & Resubmit"
+        },
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.andrew.cmu.edu/user/ashourid/papers/CV_2026.pdf",
+          "source_accessed_at": "2026-12-14T10:40:34.938886+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "AER",
+          "decision_text": "Reject and Resubmit"
+        }
+      ],
+      "field": "Industrial Organization",
+      "keywords": [
+        "Price Discrimination"
+      ]
+    },
+    {
+      "id": "dual-6cd3a5acbec12500397f",
+      "canonical_paper_id": "dual-6cd3a5acbec12500397f",
+      "title": "Cities, Heterogeneous Firms, and Trade",
+      "authors": [
+        "Jan David Bakker",
+        "Alvaro Garcia Marin",
+        "Andrei V. Potlogea",
+        "Nico Voigtländer",
+        "Yang Yang"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "QJE",
+      "journal_name": "The Quarterly Journal of Economics",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise and Resubmit"
+      ],
+      "decision_text": "Revise and Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/site/afgarciama/research-1",
+      "evidence_excerpt": "Cities, Heterogeneous Firms, and Trade (with J. David Bakker , A. Potlogea , N. Voigtlander , and Y. Yang, September 2025 ) Revise and Resubmit at the Quarterly Journal of Economics",
+      "source_urls": [
+        "https://sites.google.com/site/afgarciama/research-1"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "economics",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T10:49:21.725223+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://sites.google.com/site/afgarciama/research-1",
+          "source_accessed_at": "2026-12-21T10:49:21.725223+00:00",
+          "status": "R&R",
+          "journal": "QJE",
+          "decision_text": "Revise and Resubmit"
+        }
+      ],
+      "field": "International Economics",
+      "keywords": []
+    },
+    {
+      "id": "dual-cee58515173bb68f1a87",
+      "canonical_paper_id": "dual-cee58515173bb68f1a87",
+      "title": "Technical Change and Entrepreneurship",
+      "authors": [
+        "Sergio Salgado"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "AER",
+      "journal_name": "American Economic Review",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise & resubmit"
+      ],
+      "decision_text": "Revise & resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sergiosalgado.net/",
+      "evidence_excerpt": "Technical Change and Entrepreneurship . Working Paper. Revise & resubmit - American Economic Review",
+      "source_urls": [
+        "https://sergiosalgado.net/",
+        "https://sergiosalgado.net/cv/"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "economics",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T09:47:30.427145+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://sergiosalgado.net/",
+          "source_accessed_at": "2026-12-21T09:47:30.427145+00:00",
+          "status": "R&R",
+          "journal": "AER",
+          "decision_text": "Revise & resubmit"
+        },
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://sergiosalgado.net/cv/",
+          "source_accessed_at": "2026-12-14T10:05:00.116225+00:00",
+          "status": "R&R",
+          "journal": "AER",
+          "decision_text": "Revise & resubmit"
+        }
+      ],
+      "field": "Other Economics",
+      "keywords": []
+    },
+    {
+      "id": "dual-cad16a0a2a62673b6871",
+      "canonical_paper_id": "dual-cad16a0a2a62673b6871",
+      "title": "Plant-to-Table(s and Figures): Processed Manufacturing Data and Measured Misallocation",
+      "authors": [
+        "Hang Kim",
+        "Martin Rotemberg",
+        "T. Kirk White"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "AER",
+      "journal_name": "American Economic Review",
+      "status": "Reject & Resubmit",
+      "decision_classification": "reject_and_resubmit",
+      "original_decision_labels": [
+        "Reject and Resubmit"
+      ],
+      "decision_text": "Reject and Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://wp.nyu.edu/mrotemberg/files/2025/09/martin-rotemberg-cv.pdf",
+      "evidence_excerpt": "Plant-to-Table(s and Figures): Processed Manufacturing Data and Measured Misallocation.” Reject and Resubmit, American Economic Review",
+      "source_urls": [
+        "https://wp.nyu.edu/mrotemberg/files/2025/09/martin-rotemberg-cv.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "economics",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T02:48:52.692446+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://wp.nyu.edu/mrotemberg/files/2025/09/martin-rotemberg-cv.pdf",
+          "source_accessed_at": "2026-12-24T02:48:52.692446+00:00",
+          "status": "Reject & Resubmit",
+          "journal": "AER",
+          "decision_text": "Reject and Resubmit"
+        }
+      ],
+      "field": "Other Economics",
+      "keywords": []
+    },
+    {
+      "id": "dual-b398debaca055d5a8a3c",
+      "canonical_paper_id": "dual-b398debaca055d5a8a3c",
+      "title": "The Robustness Reproducibility of the American Economic Review",
+      "authors": [
+        "Abel Brodeur",
+        "Douglas Campbell",
+        "Anna Dreber",
+        "Magnus Johannesson",
+        "Joseph Kopecky",
+        "Lester Lusher",
+        "Nikita Tsoy"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "AER",
+      "journal_name": "American Economic Review",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise and resubmit"
+      ],
+      "decision_text": "Revise and resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://lrlusher.weebly.com/uploads/1/0/0/4/10048967/cv__16_.pdf",
+      "evidence_excerpt": "The Robustness Reproducibility of the American Economic Review” (with Abel Brodeur, Douglas Campbell, Anna Dreber, Magnus Johannesson, Joseph Kopecky, & Nikita Tsoy) -Revise and resubmit: American Economic Review",
+      "source_urls": [
+        "https://lrlusher.weebly.com/uploads/1/0/0/4/10048967/cv__16_.pdf",
+        "https://lrlusher.weebly.com/research.html"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "economics",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T02:52:55.668312+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://lrlusher.weebly.com/uploads/1/0/0/4/10048967/cv__16_.pdf",
+          "source_accessed_at": "2026-12-24T02:52:55.668312+00:00",
+          "status": "R&R",
+          "journal": "AER",
+          "decision_text": "Revise and resubmit"
+        },
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://lrlusher.weebly.com/research.html",
+          "source_accessed_at": "2026-12-24T03:04:04.903301+00:00",
+          "status": "R&R",
+          "journal": "AER",
+          "decision_text": "Revise and resubmit"
+        }
+      ],
+      "field": "Other Economics",
+      "keywords": []
+    },
+    {
+      "id": "dual-e3d49bc8e38f0bfc162b",
+      "canonical_paper_id": "dual-e3d49bc8e38f0bfc162b",
+      "title": "The long-run effects of immigration: Evidence across a barrier to refugee settlement",
+      "authors": [
+        "Antonio Ciccone",
+        "Jan Sebastian Nimczik"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "RESTUD",
+      "journal_name": "The Review of Economic Studies",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "R&R"
+      ],
+      "decision_text": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://esmt.berlin/sites/default/files/digital-measures/CV_Nimczik-5.pdf",
+      "evidence_excerpt": "The long-run effects of immigration: Evidence across a barrier to refugee settlement, IZA DP No. 15185. R&R Review of Economic Studies",
+      "source_urls": [
+        "https://esmt.berlin/sites/default/files/digital-measures/CV_Nimczik-5.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "economics",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T02:58:01.927884+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://esmt.berlin/sites/default/files/digital-measures/CV_Nimczik-5.pdf",
+          "source_accessed_at": "2026-12-24T02:58:01.927884+00:00",
+          "status": "R&R",
+          "journal": "RESTUD",
+          "decision_text": "R&R"
+        }
+      ],
+      "field": "Labor Economics",
+      "keywords": []
+    },
+    {
+      "id": "dual-8f1f519e835c906a83a4",
+      "canonical_paper_id": "dual-8f1f519e835c906a83a4",
+      "title": "Growth, Firm Scale, and the Energy Intensity of Production",
+      "authors": [
+        "Kathryn McDonald",
+        "Noémie Pinardon-Touati",
+        "Conor Walsh"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "ECTA",
+      "journal_name": "Econometrica",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise and Resubmit"
+      ],
+      "decision_text": "Revise and Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.conor-walsh.com/s/cw_cv-gawg.pdf",
+      "evidence_excerpt": "Growth, Firm Scale, and the Energy Intensity of Production Joint with Kathryn McDonald and No´emie Pinardon-Touati 2026 Econometrica, Revise and Resubmit",
+      "source_urls": [
+        "https://www.conor-walsh.com/s/cw_cv-gawg.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "economics",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T03:00:29.507751+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.conor-walsh.com/s/cw_cv-gawg.pdf",
+          "source_accessed_at": "2026-12-24T03:00:29.507751+00:00",
+          "status": "R&R",
+          "journal": "ECTA",
+          "decision_text": "Revise and Resubmit"
+        }
+      ],
+      "field": "Environment & Energy",
+      "keywords": []
+    },
+    {
+      "id": "dual-0302e038c4825aa346bf",
+      "canonical_paper_id": "dual-0302e038c4825aa346bf",
+      "title": "Cognitive Abilities and the Demand for Bad Policy",
+      "authors": [
+        "Salvatore Nunnari",
+        "Eugenio Proto",
+        "Aldo Rustichini"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "RESTUD",
+      "journal_name": "The Review of Economic Studies",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "R&R"
+      ],
+      "decision_text": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://snunnari.github.io/",
+      "evidence_excerpt": "Cognitive Abilities and the Demand for Bad Policy , with Eugenio Proto and Aldo Rustichini R&R at Review of Economic Studies",
+      "source_urls": [
+        "https://snunnari.github.io/"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "economics",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T03:05:24.586741+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://snunnari.github.io/",
+          "source_accessed_at": "2026-12-24T03:05:24.586741+00:00",
+          "status": "R&R",
+          "journal": "RESTUD",
+          "decision_text": "R&R"
+        }
+      ],
+      "field": "Other Economics",
+      "keywords": []
+    },
+    {
+      "id": "dual-0b887683cd731a597b30",
+      "canonical_paper_id": "dual-0b887683cd731a597b30",
+      "title": "The Implementers of Industrial Policy: Bureaucrats and the Korean Export Miracle",
+      "authors": [
+        "Philipp Barteska",
+        "Jay Euijung Lee"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "RESTUD",
+      "journal_name": "The Review of Economic Studies",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise & Resubmit"
+      ],
+      "decision_text": "Revise & Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.jayeuijunglee.com/research",
+      "evidence_excerpt": "The Implementers of Industrial Policy: Bureaucrats and the Korean Export Miracle (with Philipp Barteska ) Revise & Resubmit , Review of Economic Studies",
+      "source_urls": [
+        "https://www.jayeuijunglee.com/research"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "economics",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T03:06:17.753180+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.jayeuijunglee.com/research",
+          "source_accessed_at": "2026-12-24T03:06:17.753180+00:00",
+          "status": "R&R",
+          "journal": "RESTUD",
+          "decision_text": "Revise & Resubmit"
+        }
+      ],
+      "field": "International Economics",
+      "keywords": [
+        "Industrial Policy"
+      ]
+    },
+    {
+      "id": "dual-2d4fb298ab6cffde3ed3",
+      "canonical_paper_id": "dual-2d4fb298ab6cffde3ed3",
+      "title": "Asymmetric Rationality: Protocol Design and Behavioral Anomalies",
+      "authors": [
+        "Qingmin Liu",
+        "Yuyang Miao"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "ECTA",
+      "journal_name": "Econometrica",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "r & r"
+      ],
+      "decision_text": "r & r",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/site/qingmin/research",
+      "evidence_excerpt": "Asymmetric Rationality: Protocol Design and Behavioral Anomalies r & r e conometrica",
+      "source_urls": [
+        "https://sites.google.com/site/qingmin/research"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "economics",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T03:07:37.338011+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://sites.google.com/site/qingmin/research",
+          "source_accessed_at": "2026-12-24T03:07:37.338011+00:00",
+          "status": "R&R",
+          "journal": "ECTA",
+          "decision_text": "r & r"
+        }
+      ],
+      "field": "Microeconomic Theory & Behavior",
+      "keywords": []
+    },
+    {
+      "id": "dual-c73bfe7ac84c4d20a2af",
+      "canonical_paper_id": "dual-c73bfe7ac84c4d20a2af",
+      "title": "A Cooperative Analysis of Incomplete Information",
+      "authors": [
+        "Qingmin Liu"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "ECTA",
+      "journal_name": "Econometrica",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "r & r"
+      ],
+      "decision_text": "r & r",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/site/qingmin/research",
+      "evidence_excerpt": "A Cooperative Analysis of Incomplete Information r & r e conometrica",
+      "source_urls": [
+        "https://sites.google.com/site/qingmin/research"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "economics",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T03:07:37.338011+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://sites.google.com/site/qingmin/research",
+          "source_accessed_at": "2026-12-24T03:07:37.338011+00:00",
+          "status": "R&R",
+          "journal": "ECTA",
+          "decision_text": "r & r"
+        }
+      ],
+      "field": "Microeconomic Theory & Behavior",
+      "keywords": []
+    },
+    {
+      "id": "dual-bb87ece0d64a41da4780",
+      "canonical_paper_id": "dual-bb87ece0d64a41da4780",
+      "title": "Estimating the Effects of Government Spending Through the Production Network",
+      "authors": [
+        "Alessandro Barattieri",
+        "Matteo Cacciatore",
+        "Nora Traum"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "RESTUD",
+      "journal_name": "The Review of Economic Studies",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "revise and resubmit"
+      ],
+      "decision_text": "revise and resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/view/noratraum/research",
+      "evidence_excerpt": "Estimating the Effects of Government Spending Through the Production Network,\" joint with Alessandro Barattieri and Matteo Cacciatore, revise and resubmit Revie w of Economic Studies",
+      "source_urls": [
+        "https://sites.google.com/view/noratraum/research"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "economics",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T03:10:26.362835+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://sites.google.com/view/noratraum/research",
+          "source_accessed_at": "2026-12-24T03:10:26.362835+00:00",
+          "status": "R&R",
+          "journal": "RESTUD",
+          "decision_text": "revise and resubmit"
+        }
+      ],
+      "field": "Econometrics",
+      "keywords": [
+        "Production Networks"
+      ]
+    },
+    {
+      "id": "dual-13ebbd9775119e6161bb",
+      "canonical_paper_id": "dual-13ebbd9775119e6161bb",
+      "title": "Migration and the Making of the English Middle Class",
+      "authors": [
+        "Vasiliki Fouka",
+        "Theo Serlin"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JPE",
+      "journal_name": "Journal of Political Economy",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "R&R"
+      ],
+      "decision_text": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://sites.google.com/stanford.edu/fouka/research",
+      "evidence_excerpt": "Migration and the Making of the English Middle Class (with Theo Serlin) [ NBER WP ], R&R at the Journal of Political Economy",
+      "source_urls": [
+        "https://sites.google.com/stanford.edu/fouka/research"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "economics",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T03:14:27.573912+00:00",
+      "applicable_views": [
+        "economics"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://sites.google.com/stanford.edu/fouka/research",
+          "source_accessed_at": "2026-12-24T03:14:27.573912+00:00",
+          "status": "R&R",
+          "journal": "JPE",
+          "decision_text": "R&R"
+        }
+      ],
+      "field": "Other Economics",
       "keywords": []
     }
   ],

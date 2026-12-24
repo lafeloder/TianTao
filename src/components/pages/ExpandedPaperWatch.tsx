@@ -13,7 +13,7 @@ const external = { target: '_blank', rel: 'noopener noreferrer' };
 const dateLabel = (date: string) => /^\d{4}-\d{2}-\d{2}$/.test(date || '')
   ? new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(date + 'T00:00:00Z')) : '';
 
-export default function ExpandedPaperWatch({ items, date, scope, label, journalNames }: { items: ExpandedPaperView[]; date: string; scope: 'accounting' | 'management'; label: string; journalNames: Record<string, string> }) {
+export default function ExpandedPaperWatch({ items, date, scope, label, journalNames }: { items: ExpandedPaperView[]; date: string; scope: 'accounting' | 'management' | 'marketing'; label: string; journalNames: Record<string, string> }) {
   const [query, setQuery] = useState('');
   const [journal, setJournal] = useState('');
   const [field, setField] = useState('');

@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-21",
+  "updated_on": "2026-12-24",
   "scope": "accounting",
   "journal_names": {
     "TAR": "The Accounting Review",
@@ -216,7 +216,8 @@
         "Disclosure"
       ],
       "keywords": [
-        "Information Processing"
+        "Information Processing",
+        "Voluntary Disclosure"
       ],
       "evidence_excerpt": " and Yibin Liu R&R, JAR",
       "reference_ids": [
@@ -1238,7 +1239,9 @@
       "fields": [
         "Sustainability"
       ],
-      "keywords": [],
+      "keywords": [
+        "Corporate Responses"
+      ],
       "evidence_excerpt": "eim) [ SSRN ]. Revise and resubmit at the Journal of Accounting Research .",
       "reference_ids": [
         "ssrn:5018769"
@@ -3449,7 +3452,8 @@
         "Other Accounting"
       ],
       "keywords": [
-        "Loan Contracting"
+        "Loan Contracting",
+        "Syndicated Loan"
       ],
       "evidence_excerpt": "g. \" 2nd Round R&R at The Accounting Review . With Peter Pope (Bocconi) and Peeyush Taori (HKU)",
       "reference_ids": [],
@@ -5941,7 +5945,9 @@
       "fields": [
         "Disclosure"
       ],
-      "keywords": [],
+      "keywords": [
+        "Inventor Mobility"
+      ],
       "evidence_excerpt": "ntor Mobility (Revise & Resubmit at Journal of Accounting and Economics )",
       "reference_ids": [
         "openalex:W4410980859",
@@ -7444,7 +7450,9 @@
         "Taxation",
         "Disclosure"
       ],
-      "keywords": [],
+      "keywords": [
+        "Government Transparency"
+      ],
       "evidence_excerpt": ", and N. Li) - R&R at Journal of Accounting Research",
       "reference_ids": [],
       "source_urls": [
@@ -9782,19 +9790,703 @@
         "Disclosure"
       ],
       "keywords": []
+    },
+    {
+      "id": "dual-f7d8a40f1d8b2d301815",
+      "canonical_paper_id": "dual-f7d8a40f1d8b2d301815",
+      "title": "Primum Non Nocere: Financial Reporting Frequency, Hospital Outcomes, and Patient Welfare",
+      "authors": [
+        "Bin Li",
+        "Mohan Venkatachalam",
+        "Xinyi Xie",
+        "Vincent (Qiru) Zhang"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JAE",
+      "journal_name": "Journal of Accounting and Economics",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise and Resubmit"
+      ],
+      "decision_text": "Revise and Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.scu.edu/media/leavey-school-of-business/accounting/documents/VincentZhangCV20260907-for-website.pdf",
+      "evidence_excerpt": "Primum Non Nocere: Financial Reporting Frequency, Hospital Outcomes, and Patient Welfare” – with Bin Li, Mohan Venkatachalam, and Xinyi Xie  1st Round Revise and Resubmit at Journal of Accounting and Economics",
+      "source_urls": [
+        "https://www.scu.edu/media/leavey-school-of-business/accounting/documents/VincentZhangCV20260907-for-website.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "accounting",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T10:16:51.125086+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.scu.edu/media/leavey-school-of-business/accounting/documents/VincentZhangCV20260907-for-website.pdf",
+          "source_accessed_at": "2026-12-21T10:16:51.125086+00:00",
+          "status": "R&R",
+          "journal": "JAE",
+          "decision_text": "Revise and Resubmit"
+        }
+      ],
+      "fields": [
+        "Financial Reporting"
+      ],
+      "keywords": [
+        "Financial Reporting"
+      ]
+    },
+    {
+      "id": "dual-f941b9804e77bf23ff76",
+      "canonical_paper_id": "dual-f941b9804e77bf23ff76",
+      "title": "Media Coverage of Employment Discrimination",
+      "authors": [
+        "Aneesh Raghunandan",
+        "Devin Shanthikumar",
+        "Elizabeth Tori"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "TAR",
+      "journal_name": "The Accounting Review",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise and resubmit",
+        "Revise and Resubmit"
+      ],
+      "decision_text": "Revise and resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.aneeshraghunandan.com/Aneesh_Raghunandan_CV.pdf",
+      "evidence_excerpt": "Media Coverage of Employment Discrimination, with Devin Shanthikumar and Elizabeth Tori  Revise and resubmit, The Accounting Review",
+      "source_urls": [
+        "https://www.aneeshraghunandan.com/Aneesh_Raghunandan_CV.pdf",
+        "https://www.aneeshraghunandan.com/cv"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "accounting",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T10:17:33.772463+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.aneeshraghunandan.com/Aneesh_Raghunandan_CV.pdf",
+          "source_accessed_at": "2026-12-21T10:17:33.772463+00:00",
+          "status": "R&R",
+          "journal": "TAR",
+          "decision_text": "Revise and resubmit"
+        },
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.aneeshraghunandan.com/cv",
+          "source_accessed_at": "2026-12-21T10:14:31.994055+00:00",
+          "status": "R&R",
+          "journal": "TAR",
+          "decision_text": "Revise and Resubmit"
+        }
+      ],
+      "fields": [
+        "Other Accounting"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "dual-51bfa86941b81da78e7b",
+      "canonical_paper_id": "dual-51bfa86941b81da78e7b",
+      "title": "Following the Talent: Analyst Coverage Decisions and Inventor Mobility",
+      "authors": [
+        "Gus De Franco",
+        "Leixing Jiang",
+        "Minjae Kim",
+        "Bohan Song"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JAE",
+      "journal_name": "Journal of Accounting and Economics",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise and Resubmit"
+      ],
+      "decision_text": "Revise and Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://apps.ualberta.ca/directory/person/bsong3/cv",
+      "evidence_excerpt": "Following the Talent: Analyst Coverage Decisions and Inventor Mobility ”, with Gus De Franco, Leixing Jiang, and Minjae Kim • Revise and Resubmit at Journal of Accounting and Economics",
+      "source_urls": [
+        "https://apps.ualberta.ca/directory/person/bsong3/cv"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "accounting",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T11:09:15.644176+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://apps.ualberta.ca/directory/person/bsong3/cv",
+          "source_accessed_at": "2026-12-21T11:09:15.644176+00:00",
+          "status": "R&R",
+          "journal": "JAE",
+          "decision_text": "Revise and Resubmit"
+        }
+      ],
+      "fields": [
+        "Capital Markets"
+      ],
+      "keywords": [
+        "Inventor Mobility"
+      ]
+    },
+    {
+      "id": "dual-966ca465431d57f5b3f3",
+      "canonical_paper_id": "dual-966ca465431d57f5b3f3",
+      "title": "When Managers Publicly Oppose Collective Bargaining: Effects on Worker Productivity and Wages",
+      "authors": [
+        "Martin Wiernsperger",
+        "Xinyu Zhang"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JAR",
+      "journal_name": "Journal of Accounting Research",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "R&R"
+      ],
+      "decision_text": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://apps.business.cornell.edu/faculty-research/faculty/vita/xz687",
+      "evidence_excerpt": "When Managers Publicly Oppose Collective Bargaining: Effects on Worker Productivity and Wages”, R&R at Journal of Accounting Research",
+      "source_urls": [
+        "https://apps.business.cornell.edu/faculty-research/faculty/vita/xz687"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "accounting",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T11:25:36.693127+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://apps.business.cornell.edu/faculty-research/faculty/vita/xz687",
+          "source_accessed_at": "2026-12-21T11:25:36.693127+00:00",
+          "status": "R&R",
+          "journal": "JAR",
+          "decision_text": "R&R"
+        }
+      ],
+      "fields": [
+        "Other Accounting"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "dual-982a3637d0e98b31ca7d",
+      "canonical_paper_id": "dual-982a3637d0e98b31ca7d",
+      "title": "Standardized but Not Comparable: Effects of Standardized ESG Metrics on Retail Investors’ Perceived Competence and Delegation in Investment Decisions",
+      "authors": [
+        "Lauren Frederick",
+        "Kristina M. Rennekamp",
+        "Brian J. White",
+        "Xinyu Zhang"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "TAR",
+      "journal_name": "The Accounting Review",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "R&R"
+      ],
+      "decision_text": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://apps.business.cornell.edu/faculty-research/faculty/vita/xz687",
+      "evidence_excerpt": "Standardized but Not Comparable: Effects of Standardized ESG Metrics on Retail Investors’ Perceived Competence and Delegation in Investment Decisions”, R&R at The Accounting Review",
+      "source_urls": [
+        "https://apps.business.cornell.edu/faculty-research/faculty/vita/xz687"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "accounting",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T11:25:36.693127+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://apps.business.cornell.edu/faculty-research/faculty/vita/xz687",
+          "source_accessed_at": "2026-12-21T11:25:36.693127+00:00",
+          "status": "R&R",
+          "journal": "TAR",
+          "decision_text": "R&R"
+        }
+      ],
+      "fields": [
+        "Capital Markets",
+        "Sustainability"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "dual-1c44f071db299721fe9e",
+      "canonical_paper_id": "dual-1c44f071db299721fe9e",
+      "title": "The Asymmetric Relation between DuPont Components and Future Performance",
+      "authors": [
+        "Benjamin Noordermeer"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "TAR",
+      "journal_name": "The Accounting Review",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "R&R"
+      ],
+      "decision_text": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.bwl.uni-mannheim.de/media/Lehrstuehle/bwl/Area_Accounting_and_Taxation/PDFs/B._Noordermeer_-_Vitae_-_July_2026.pdf",
+      "evidence_excerpt": "The Asymmetric Relation between DuPont Components and Future Performance” 2nd round R&R at The Accounting Review",
+      "source_urls": [
+        "https://www.bwl.uni-mannheim.de/media/Lehrstuehle/bwl/Area_Accounting_and_Taxation/PDFs/B._Noordermeer_-_Vitae_-_July_2026.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "accounting",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T11:30:33.112986+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.bwl.uni-mannheim.de/media/Lehrstuehle/bwl/Area_Accounting_and_Taxation/PDFs/B._Noordermeer_-_Vitae_-_July_2026.pdf",
+          "source_accessed_at": "2026-12-21T11:30:33.112986+00:00",
+          "status": "R&R",
+          "journal": "TAR",
+          "decision_text": "R&R"
+        }
+      ],
+      "fields": [
+        "Other Accounting"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "dual-ab2ccea1ab8e1b4cecef",
+      "canonical_paper_id": "dual-ab2ccea1ab8e1b4cecef",
+      "title": "Corporate Fake News: Determinants, Market Consequences, and Corporate Responses",
+      "authors": [
+        "Dan Li",
+        "Rosy Xu",
+        "Shiyi Zhang"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "TAR",
+      "journal_name": "The Accounting Review",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "R&R"
+      ],
+      "decision_text": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://www.bschool.cuhk.edu.hk/wp-content/uploads/ROSY-XU-May2024.pdf",
+      "evidence_excerpt": "Corporate Fake News: Determinants, Market Consequences, and Corporate Responses with Dan Li and Shiyi Zhang, R&R The Accounting Review",
+      "source_urls": [
+        "https://www.bschool.cuhk.edu.hk/wp-content/uploads/ROSY-XU-May2024.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-21",
+      "topics": [],
+      "source_scope": "accounting",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-21T11:31:00.820499+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://www.bschool.cuhk.edu.hk/wp-content/uploads/ROSY-XU-May2024.pdf",
+          "source_accessed_at": "2026-12-21T11:31:00.820499+00:00",
+          "status": "R&R",
+          "journal": "TAR",
+          "decision_text": "R&R"
+        }
+      ],
+      "fields": [
+        "Other Accounting"
+      ],
+      "keywords": [
+        "Corporate Responses"
+      ]
+    },
+    {
+      "id": "dual-f74a0448f693c4490078",
+      "canonical_paper_id": "dual-f74a0448f693c4490078",
+      "title": "Sequential Voluntary Disclosure",
+      "authors": [
+        "Dian Jiao"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "TAR",
+      "journal_name": "The Accounting Review",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "R&R"
+      ],
+      "decision_text": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://dj2526.com/assets/pdf/Dian_Jiao_CV.pdf",
+      "evidence_excerpt": "Sequential Voluntary Disclosure” [Available on SSRN] - R&R at The Accounting Review",
+      "source_urls": [
+        "https://dj2526.com/assets/pdf/Dian_Jiao_CV.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "accounting",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T02:52:57.371724+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://dj2526.com/assets/pdf/Dian_Jiao_CV.pdf",
+          "source_accessed_at": "2026-12-24T02:52:57.371724+00:00",
+          "status": "R&R",
+          "journal": "TAR",
+          "decision_text": "R&R"
+        }
+      ],
+      "fields": [
+        "Disclosure"
+      ],
+      "keywords": [
+        "Voluntary Disclosure"
+      ]
+    },
+    {
+      "id": "dual-86a4b1d36302f87e60a6",
+      "canonical_paper_id": "dual-86a4b1d36302f87e60a6",
+      "title": "Newspaper Notice as a Government Transparency Mechanism: Evidence from Florida",
+      "authors": [
+        "Kimberlyn Munevar",
+        "Anya Nakhmurina",
+        "Delphine Samuels"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JAE",
+      "journal_name": "Journal of Accounting and Economics",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise and resubmit"
+      ],
+      "decision_text": "Revise and resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://mays.tamu.edu/wp-content/uploads/2026/05/Kimberlyn-Munevar-CV-202605.pdf",
+      "evidence_excerpt": "Newspaper Notice as a Government Transparency Mechanism: Evidence from Florida” (with Anya Nakhmurina and Delphine Samuels) (Link) - Revise and resubmit at Journal of Accounting and Economics",
+      "source_urls": [
+        "https://mays.tamu.edu/wp-content/uploads/2026/05/Kimberlyn-Munevar-CV-202605.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "accounting",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T03:02:07.107192+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://mays.tamu.edu/wp-content/uploads/2026/05/Kimberlyn-Munevar-CV-202605.pdf",
+          "source_accessed_at": "2026-12-24T03:02:07.107192+00:00",
+          "status": "R&R",
+          "journal": "JAE",
+          "decision_text": "Revise and resubmit"
+        }
+      ],
+      "fields": [
+        "Disclosure"
+      ],
+      "keywords": [
+        "Government Transparency"
+      ]
+    },
+    {
+      "id": "dual-d0db7f11c031737bc334",
+      "canonical_paper_id": "dual-d0db7f11c031737bc334",
+      "title": "Debt by Democracy: Bond Referendum Requirements and Municipal Borrowing",
+      "authors": [
+        "June Huang",
+        "Kimberlyn Munevar",
+        "Delphine Samuels"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "JAE",
+      "journal_name": "Journal of Accounting and Economics",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise and resubmit"
+      ],
+      "decision_text": "Revise and resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://mays.tamu.edu/wp-content/uploads/2026/05/Kimberlyn-Munevar-CV-202605.pdf",
+      "evidence_excerpt": "Debt by Democracy: Bond Referendum Requirements and Municipal Borrowing” (with June Huang and Delphine Samuels) (Link) - Revise and resubmit at Journal of Accounting and Economics",
+      "source_urls": [
+        "https://mays.tamu.edu/wp-content/uploads/2026/05/Kimberlyn-Munevar-CV-202605.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "accounting",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T03:02:07.107192+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://mays.tamu.edu/wp-content/uploads/2026/05/Kimberlyn-Munevar-CV-202605.pdf",
+          "source_accessed_at": "2026-12-24T03:02:07.107192+00:00",
+          "status": "R&R",
+          "journal": "JAE",
+          "decision_text": "Revise and resubmit"
+        }
+      ],
+      "fields": [
+        "Capital Markets"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "dual-ebd814b67bbf4c589166",
+      "canonical_paper_id": "dual-ebd814b67bbf4c589166",
+      "title": "Information Dissemination Technologies and Syndicated Loan Structure: Evidence from EDGAR",
+      "authors": [
+        "Simon Cui",
+        "Sabrina Chi",
+        "Hengda Jin",
+        "Edward Owens",
+        "Karen Ton"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "CAR",
+      "journal_name": "Contemporary Accounting Research",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "Revise and Resubmit"
+      ],
+      "decision_text": "Revise and Resubmit",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://mays.tamu.edu/wp-content/uploads/2026/05/CV_Hengda_Jin_05282026.pdf",
+      "evidence_excerpt": "Information Dissemination Technologies and Syndicated Loan Structure: Evidence from EDGAR” (with Simon Cui, Sabrina Chi, Edward Owens, and Karen Ton) - Revise and Resubmit at Contemporary Accounting Research",
+      "source_urls": [
+        "https://mays.tamu.edu/wp-content/uploads/2026/05/CV_Hengda_Jin_05282026.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "accounting",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T03:03:07.117902+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://mays.tamu.edu/wp-content/uploads/2026/05/CV_Hengda_Jin_05282026.pdf",
+          "source_accessed_at": "2026-12-24T03:03:07.117902+00:00",
+          "status": "R&R",
+          "journal": "CAR",
+          "decision_text": "Revise and Resubmit"
+        }
+      ],
+      "fields": [
+        "Disclosure"
+      ],
+      "keywords": [
+        "Syndicated Loan"
+      ]
+    },
+    {
+      "id": "dual-5c282a98bda55f17c5b4",
+      "canonical_paper_id": "dual-5c282a98bda55f17c5b4",
+      "title": "Peer Payoff Externalities in Voluntary Disclosure Choices",
+      "authors": [
+        "Kristen Valentine",
+        "James D. Warren"
+      ],
+      "authors_complete": true,
+      "author_order_asserted": false,
+      "journal": "AOS",
+      "journal_name": "Accounting, Organizations and Society",
+      "status": "R&R",
+      "decision_classification": "literal_rr",
+      "original_decision_labels": [
+        "R&R"
+      ],
+      "decision_text": "R&R",
+      "paper_url": "",
+      "ssrn_url": "",
+      "evidence_url": "https://mays.tamu.edu/wp-content/uploads/2026/09/James-Warren-CV-11-2026.pdf",
+      "evidence_excerpt": "Peer Payoff Externalities in Voluntary Disclosure Choices” with Kristen Valentine (UGA) • R&R (3 rd round) at Accounting, Organizations, and Society",
+      "source_urls": [
+        "https://mays.tamu.edu/wp-content/uploads/2026/09/James-Warren-CV-11-2026.pdf"
+      ],
+      "first_seen": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "topics": [],
+      "source_scope": "accounting",
+      "eligibility": null,
+      "eligibility_status": "approved_combined_author_watchlist",
+      "verification_status": "primary_confirmed",
+      "source_original_attempted_at": "2026-12-24T03:10:19.155632+00:00",
+      "applicable_views": [
+        "accounting"
+      ],
+      "decision_date": null,
+      "decision_basis": "last_explicit_public_author_disclosure",
+      "current_editorial_status_independently_confirmed": false,
+      "weekly_verification_history": [
+        {
+          "reviewed_on": "2026-12-24",
+          "source_url": "https://mays.tamu.edu/wp-content/uploads/2026/09/James-Warren-CV-11-2026.pdf",
+          "source_accessed_at": "2026-12-24T03:10:19.155632+00:00",
+          "status": "R&R",
+          "journal": "AOS",
+          "decision_text": "R&R"
+        }
+      ],
+      "fields": [
+        "Disclosure"
+      ],
+      "keywords": [
+        "Voluntary Disclosure"
+      ]
     }
   ],
   "counts": {
-    "strict_rr": 243,
+    "strict_rr": 255,
     "reject_and_resubmit": 7,
-    "displayed_total": 250,
+    "displayed_total": 262,
     "strict_by_journal": {
-      "TAR": 76,
-      "JAR": 56,
-      "JAE": 41,
-      "CAR": 48,
+      "TAR": 81,
+      "JAR": 57,
+      "JAE": 45,
+      "CAR": 49,
       "RAST": 15,
-      "AOS": 7
+      "AOS": 8
     },
     "reject_by_journal": {
       "TAR": 0,
